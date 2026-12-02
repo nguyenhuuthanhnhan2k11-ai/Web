@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17120b">
+<meta name="description" content="Thử thách chuyên sâu về truyện thần thoại Việt Nam và di sản văn hóa địa phương.">
+<title>Huyền tích Việt · Thử thách thần thoại</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#17120b;--surface:#251d11;--surface-2:#352817;--surface-3:#49371e;
+  --text:#fff4d9;--muted:#c4ad80;--teal:#e2b85f;--teal-dark:#352817;
+  --gold:#ffd27a;--green:#72d6a0;--red:#ff7881;--line:#6b512b;
+  --shadow:0 24px 80px rgba(0,0,0,.34);--radius:22px;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg);overflow-x:hidden}
+body{margin:0;min-height:100vh;min-height:100svh;padding:clamp(0px,2vw,24px);display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(circle at 88% 7%,rgba(166,107,39,.20),transparent 28%),radial-gradient(circle at 5% 92%,rgba(122,81,30,.16),transparent 27%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.app{width:min(100%,1480px);min-height:min(900px,calc(100vh - 36px));background:rgba(37,29,17,.96);border:1px solid rgba(196,173,128,.19);border-radius:28px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.topline{height:5px;flex:none;background:linear-gradient(90deg,var(--teal),#f3ca72 45%,var(--gold))}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:21px 28px 12px;border-bottom:1px solid rgba(196,173,128,.09)}
+.brand{font-size:12px;font-weight:950;letter-spacing:.16em;color:var(--teal)}
+.subject{font-size:11px;letter-spacing:.08em;color:var(--muted);text-align:right}
+main{padding:clamp(16px,2.5vw,36px);flex:1;display:flex;flex-direction:column;width:100%;min-width:0}
+.screen{display:none;flex:1;flex-direction:column;width:100%;min-width:0;animation:appear .28s ease both}.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.cover{justify-content:center;padding:16px 10px 28px}
+.cover-grid{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid rgba(226,184,95,.28);border-radius:999px;background:rgba(226,184,95,.08);color:var(--teal);font-size:10px;font-weight:950;letter-spacing:.13em}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 14px rgba(226,184,95,.8)}
+h1{margin:22px 0 12px;font-size:clamp(48px,8vw,88px);line-height:.91;letter-spacing:-.065em}
+h1 span{display:block;color:var(--teal)}
+.lead{max-width:690px;color:#e7d6b5;font-size:clamp(16px,2vw,19px);line-height:1.7;margin:0}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.meta span{border:1px solid var(--line);border-radius:999px;padding:8px 11px;font-size:11px;color:var(--muted);background:rgba(255,255,255,.025)}
+.coin{width:178px;aspect-ratio:1;border-radius:36px;border:1px solid rgba(255,210,122,.25);background:linear-gradient(145deg,#55320e,#2a210f);display:grid;place-items:center;box-shadow:inset 0 1px rgba(255,255,255,.07),0 18px 40px rgba(0,0,0,.22);transform:rotate(3deg)}
+.coin strong{display:block;font-size:74px;line-height:1;text-align:center;color:var(--gold)}.coin small{display:block;margin-top:8px;text-align:center;color:var(--teal);font-weight:950;letter-spacing:.18em;font-size:11px}
+.primary,.start,.next{border:0;border-radius:13px;padding:14px 19px;font-weight:950;transition:transform .18s ease,filter .18s ease}
+.start{margin-top:28px;background:var(--teal);color:var(--teal-dark);box-shadow:0 9px 28px rgba(226,184,95,.15)}
+.primary{background:var(--gold);color:#2a210f}.next{background:var(--teal);color:var(--teal-dark)}
+.start:hover,.primary:hover,.next:hover,.secondary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.rules{justify-content:center}.section-kicker{color:var(--teal);font-size:11px;font-weight:950;letter-spacing:.15em}
+.rule-title{font-size:clamp(27px,4.6vw,43px);line-height:1.05;letter-spacing:-.045em;margin:14px 0 22px}
+.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:24px}
+.rule{border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(69,49,22,.88),rgba(39,29,15,.9));padding:17px;min-height:125px}
+.rule b{display:block;color:var(--gold);font-size:11px;letter-spacing:.12em;margin-bottom:9px}.rule p{margin:0;color:#e7d6b5;font-size:14px;line-height:1.55}
+.quiz{gap:0;min-width:0}.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 14px}
+.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;width:100%;min-width:0;align-items:start}
+.quiz-prompt,.quiz-answer-panel{min-width:0;width:100%}
+.quiz-answer-panel{display:flex;flex-direction:column;gap:0}
+.question-body{display:grid;gap:12px;width:100%;min-width:0}
+#feedbackArea{width:100%;min-width:0}
+.tag{border:1px solid rgba(226,184,95,.25);background:rgba(226,184,95,.08);color:var(--teal);border-radius:999px;padding:8px 12px;font-size:10px;font-weight:950;letter-spacing:.12em}
+.qcount{font-size:12px;color:var(--muted);font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+.progress{height:7px;border-radius:99px;background:#30200e;overflow:hidden;margin-bottom:18px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),#f5d58a,var(--gold));transition:width .28s ease}
+.statsline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 16px;color:var(--muted);font-size:12px}.statsline strong{color:var(--text);font-variant-numeric:tabular-nums}
+.question-card{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(19px,3.4vw,30px);background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(29,20,10,.97));box-shadow:0 15px 38px rgba(0,0,0,.14)}
+.question-label{color:var(--gold);font-size:10px;font-weight:950;letter-spacing:.15em;margin-bottom:13px}.question-stem{margin:0;color:#fff4d9;font-size:clamp(18px,2.5vw,24px);line-height:1.55;font-weight:730;letter-spacing:-.015em}
+.instruction{margin:18px 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
+.question-body{display:grid;gap:12px}
+.tf-item{border:1px solid var(--line);background:rgba(39,29,15,.8);border-radius:16px;padding:15px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:13px;align-items:center}
+.tf-copy{display:flex;gap:12px;align-items:flex-start;min-width:0}.letter{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:rgba(255,210,122,.11);border:1px solid rgba(255,210,122,.2);color:var(--gold);font-size:12px;font-weight:950}.tf-text{margin:2px 0 0;line-height:1.55;color:#f0e1c2;font-size:14px}
+.tf-actions{display:flex;gap:7px}.choice-btn{min-width:82px;padding:10px 11px;border-radius:11px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font-size:12px;font-weight:900;transition:.16s}.choice-btn.true:hover{border-color:rgba(105,230,165,.65);background:rgba(105,230,165,.1)}.choice-btn.false:hover{border-color:rgba(255,120,129,.65);background:rgba(255,120,129,.1)}
+.tf-item.answered-correct{border-color:rgba(105,230,165,.37)}.tf-item.answered-wrong{border-color:rgba(255,120,129,.4)}.tf-item .choice-btn.selected{opacity:1}.tf-item .choice-btn:disabled{cursor:default;opacity:.35}.tf-item .choice-btn.selected.correct-pick{border-color:rgba(105,230,165,.65);background:rgba(105,230,165,.12);color:var(--green);opacity:1}.tf-item .choice-btn.selected.wrong-pick{border-color:rgba(255,120,129,.6);background:rgba(255,120,129,.12);color:var(--red);opacity:1}
+.statement-feedback{grid-column:1/-1;margin:0 0 0 42px;padding:12px 13px;border-radius:12px;background:rgba(255,255,255,.035);border-left:3px solid var(--line);color:#e7d6b5;font-size:13px;line-height:1.6}.statement-feedback.good{border-left-color:var(--green)}.statement-feedback.bad{border-left-color:var(--red)}.statement-feedback strong{display:block;margin-bottom:4px;color:var(--text);font-size:11px;letter-spacing:.06em}
+.tf-summary{border:1px solid rgba(226,184,95,.27);background:rgba(226,184,95,.07);padding:17px;border-radius:16px}.tf-summary h3{font-size:15px;margin:0 0 7px;color:var(--teal)}.tf-summary p{margin:0;color:#e7d6b5;font-size:13px;line-height:1.6}
+.mc-options{display:grid;grid-template-columns:1fr 1fr;gap:11px}.mc-option{min-height:72px;text-align:left;display:flex;gap:12px;align-items:flex-start;padding:15px;border:1px solid var(--line);border-radius:15px;background:rgba(39,29,15,.88);color:#fff4d9;line-height:1.5;font-size:14px;transition:transform .16s,border-color .16s,background .16s}.mc-option:hover:not(:disabled){transform:translateY(-2px);border-color:rgba(226,184,95,.6);background:rgba(91,63,27,.55)}.mc-option:disabled{cursor:default}.mc-option .letter{width:28px;height:28px}.mc-option.correct-option{border-color:rgba(105,230,165,.6);background:rgba(105,230,165,.1)}.mc-option.wrong-option{border-color:rgba(255,120,129,.55);background:rgba(255,120,129,.08)}.mc-option.muted-option{opacity:.55}
+.feedback{border:1px solid var(--line);border-radius:18px;background:rgba(37,29,17,.94);padding:19px;margin-top:16px}.feedback.good{border-color:rgba(105,230,165,.36)}.feedback.bad{border-color:rgba(255,120,129,.38)}.feedback h3{font-size:19px;margin:0 0 6px}.feedback.good h3{color:var(--green)}.feedback.bad h3{color:var(--red)}.answer-key{font-size:11px;color:var(--gold);font-weight:950;letter-spacing:.08em;margin:0 0 12px}.feedback-intro{color:#f0e1c2;font-size:14px;line-height:1.65;margin:0 0 13px}.rationale-list{display:grid;gap:8px}.rationale{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:10px 11px;border-radius:12px;background:rgba(255,255,255,.035);color:#e7d6b5;font-size:13px;line-height:1.58}.rationale .letter{width:27px;height:27px}.rationale.correct-rationale{border:1px solid rgba(105,230,165,.28)}.rationale strong{color:var(--text)}
+.action-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.secondary{border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:#f0e1c2;padding:12px 15px;font-weight:850;transition:.18s}
+.quiz-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(196,173,128,.1);color:var(--muted);font-size:11px}
+.result{justify-content:center}.result-title{margin:14px 0 8px;font-size:clamp(38px,7vw,62px);letter-spacing:-.055em;line-height:1}.result-title span{color:var(--teal)}.result-copy{max-width:760px;color:#e7d6b5;line-height:1.65}
+.score-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.stat{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:15px}.stat strong{display:block;color:var(--teal);font-size:27px;font-variant-numeric:tabular-nums}.stat span{display:block;margin-top:4px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.1em}
+.review{display:grid;gap:9px;margin-top:18px}.review-title{font-size:16px;margin:12px 0 0}.review-item{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:12px;color:#e7d6b5}.review-item strong{color:var(--green)}.review-item.wrong strong{color:var(--red)}.review-item small{color:var(--muted)}
+.source{margin-top:auto;padding-top:22px;color:#b09a72;font-size:10px;line-height:1.6}.source-notes{margin-top:10px;color:#cbb88f;font-size:11px;line-height:1.6}.source-notes summary{cursor:pointer;color:#e7bf70;font-weight:900;letter-spacing:.08em}.source-notes ul{padding-left:18px}.source-notes a{color:#f1d18a}
+[hidden]{display:none!important}
+/* Landscape/tablet/desktop: keep the long situation on the left and answers on the right. */
+@media (min-width:760px) and (orientation:landscape){
+  .quiz-layout{grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:clamp(18px,2.2vw,30px)}
+  .question-card{height:auto}
+  .tf-item{grid-template-columns:minmax(0,1fr) auto}
+}
+@media (min-width:1180px) and (orientation:landscape){
+  .quiz-layout{grid-template-columns:minmax(340px,.72fr) minmax(0,1.28fr);gap:30px}
+  .question-stem{font-size:clamp(21px,1.65vw,28px)}
+}
+@media(max-width:759px){
+  body{padding:0;place-items:stretch}
+  .app{width:100%;min-height:100vh;min-height:100svh;border:0;border-radius:0}
+  header{padding:16px 18px 11px;gap:10px}
+  .brand{font-size:11px;letter-spacing:.12em}
+  .subject{max-width:52%;font-size:10px;line-height:1.45}
+  main{padding:clamp(15px,4vw,22px)}
+  .cover-grid{grid-template-columns:1fr;gap:12px}
+  .coin{width:112px;border-radius:25px;margin-top:14px}
+  .coin strong{font-size:48px}
+  .cover{padding:12px 2px 20px}
+  .rule-grid{grid-template-columns:1fr}
+  .rule{min-height:0}
+  .quiz-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+  .tf-item{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tf-actions{display:flex;padding-left:0;width:100%}
+  .tf-actions .choice-btn{flex:1;min-height:44px}
+  .statement-feedback{margin-left:0}
+  .mc-options{grid-template-columns:1fr}
+  .score-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .review-item{grid-template-columns:65px minmax(0,1fr)}
+  .review-item small{grid-column:2}
+  .question-card{padding:clamp(16px,4vw,22px)}
+  .question-stem{font-size:clamp(18px,4.8vw,22px);line-height:1.5;overflow-wrap:anywhere}
+  .quiz-head{align-items:center}
+  .quiz-foot{align-items:flex-start}
+  .source{padding-top:18px}
+}
+@media(max-width:380px){
+  header{padding-inline:14px}
+  main{padding:14px}
+  .tag{font-size:9px;padding:7px 9px}
+  .qcount{font-size:11px}
+  .choice-btn{font-size:11px;padding:10px 7px}
+  .statsline{font-size:11px}
+  .review-item{grid-template-columns:1fr;gap:5px}
+  .review-item small{grid-column:1}
+}
+@media (max-height:520px) and (orientation:landscape){
+  body{padding:0;place-items:stretch}
+  .app{width:100%;min-height:100vh;min-height:100svh;border-radius:0}
+  header{padding:10px 18px 8px}
+  main{padding:12px 18px}
+  .quiz-head{margin-bottom:8px}
+  .progress{margin-bottom:10px}
+  .statsline{margin-bottom:10px}
+  .question-card{padding:15px}
+  .instruction{margin:10px 0}
+  .tf-item{padding:10px}
+  .quiz-foot{margin-top:10px;padding-top:8px}
+}
+
+/* Five-second, lightweight first-load screen. Only opacity/transform are animated. */
+.app-loader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));background:radial-gradient(circle at 50% 20%,rgba(226,184,95,.15),transparent 38%),radial-gradient(circle at 85% 90%,rgba(255,210,122,.10),transparent 32%),#17120b;opacity:1;visibility:visible;transition:opacity .45s ease,visibility .45s ease}
+.app-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-card{width:min(100%,480px);padding:clamp(24px,5vw,42px);border:1px solid rgba(196,173,128,.18);border-radius:26px;background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(29,20,10,.98));box-shadow:0 24px 80px rgba(0,0,0,.4);text-align:center}
+.loader-emblem{width:70px;height:70px;margin:0 auto 20px;display:grid;place-items:center;border-radius:22px;border:1px solid rgba(255,210,122,.36);background:linear-gradient(145deg,#73501e,#30200e);color:var(--gold);font-size:36px;font-weight:950;box-shadow:0 12px 34px rgba(0,0,0,.2);animation:loaderFloat 1.8s ease-in-out infinite}
+.loader-kicker{color:var(--teal);font-size:10px;font-weight:950;letter-spacing:.15em;line-height:1.6}
+.loader-title{margin-top:10px;color:var(--text);font-size:clamp(30px,7vw,46px);font-weight:950;letter-spacing:-.055em;line-height:1.05}
+.loader-title span{color:var(--teal)}
+.loader-caption{margin:13px 0 22px;color:var(--muted);font-size:14px;line-height:1.5}
+.loader-track{height:9px;width:100%;overflow:hidden;border-radius:99px;background:#49371e;border:1px solid rgba(255,255,255,.06)}
+.loader-track span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--teal),#f5d58a,var(--gold));box-shadow:0 0 18px rgba(226,184,95,.32);transition:width .12s linear}
+.loader-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;color:#c4ad80;font-size:10px;font-weight:900;letter-spacing:.1em}
+.loader-meta strong{color:var(--gold);font-size:13px;font-variant-numeric:tabular-nums}
+.loader-note{margin-top:24px;color:#b09a72;font-size:9px;font-weight:900;letter-spacing:.17em}
+@keyframes loaderFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* RESPONSIVE PATCH · portrait-safe, landscape-first, desktop-wide. */
+html, body { width:100%; max-width:100%; }
+body { overflow-x:clip; }
+.app, main, .screen, .quiz-layout, .quiz-prompt, .quiz-answer-panel,
+.question-card, .question-body, #feedbackArea, .tf-item, .tf-copy,
+.mc-options, .feedback, .review { min-width:0; max-width:100%; }
+.quiz-layout { grid-template-columns:minmax(0,1fr); }
+.question-stem, .tf-text, .mc-option, .feedback, .rationale,
+.instruction, .source { overflow-wrap:anywhere; word-break:normal; }
+.orientation-hint {
+  display:none; align-items:flex-start; gap:9px; margin:0 0 12px;
+  padding:10px 12px; border:1px solid rgba(226,184,95,.22);
+  border-radius:12px; background:rgba(226,184,95,.06);
+  color:#c4ad80; font-size:11px; line-height:1.5;
+}
+.orientation-hint span { flex:none; color:var(--teal); font-size:17px; line-height:1; }
+
+/* On touch devices in portrait, never let a desktop-site viewport force two narrow columns. */
+@media (pointer:coarse) and (orientation:portrait) {
+  body { display:block; padding:0; }
+  .app { width:100%; min-height:100vh; min-height:100svh; margin:0; border:0; border-radius:0; }
+  .quiz-layout { display:grid; grid-template-columns:minmax(0,1fr) !important; gap:14px; }
+  .quiz-prompt, .quiz-answer-panel { width:100%; }
+  .question-card { width:100%; padding:clamp(16px,4vw,24px); }
+  .question-stem { font-size:clamp(18px,3.2vw,24px); line-height:1.52; }
+  .tf-item { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .tf-actions { width:100%; }
+  .tf-actions .choice-btn { flex:1; min-height:44px; }
+  .statement-feedback { margin-left:0; }
+  .mc-options { grid-template-columns:minmax(0,1fr); }
+  .orientation-hint { display:flex; }
+}
+
+/* Phone held horizontally: scenario left, answers right, both columns allowed to shrink safely. */
+@media (pointer:coarse) and (orientation:landscape) and (min-width:600px) {
+  body { padding:0; display:block; }
+  .app { width:100%; min-height:100vh; min-height:100svh; margin:0; border:0; border-radius:0; }
+  .quiz-layout { grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr) !important; gap:clamp(12px,2vw,22px); }
+  .question-stem { font-size:clamp(16px,2.1vw,22px); }
+  .tf-item { grid-template-columns:minmax(0,1fr) auto; gap:9px; }
+  .choice-btn { min-width:64px; }
+  .mc-options { grid-template-columns:minmax(0,1fr); }
+  .orientation-hint { display:none; }
+}
+
+/* Laptop and desktop: balanced horizontal composition with readable minimum columns. */
+@media (min-width:900px) and (orientation:landscape) {
+  body { padding:clamp(10px,1.5vw,24px); }
+  .app { width:min(100%,1480px); min-height:min(920px,calc(100svh - 2 * clamp(10px,1.5vw,24px))); }
+  .quiz-layout { grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr) !important; gap:clamp(18px,2.4vw,34px); }
+  .question-stem { font-size:clamp(20px,1.7vw,28px); }
+  .mc-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+/* Horizontal loader on wide screens; portrait phones retain a compact vertical loader. */
+@media (min-width:620px) and (orientation:landscape) {
+  .loader-card { display:grid; grid-template-columns:82px minmax(0,1fr); column-gap:22px; row-gap:0; width:min(100%,680px); text-align:left; align-items:center; }
+  .loader-emblem { grid-column:1; grid-row:1 / span 5; width:70px; height:70px; margin:0; }
+  .loader-kicker, .loader-title, .loader-caption, .loader-track, .loader-meta, .loader-note { grid-column:2; }
+  .loader-title { font-size:clamp(32px,4vw,46px); }
+  .loader-caption { margin:10px 0 16px; }
+  .loader-meta { margin-top:10px; }
+  .loader-note { margin-top:15px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .app-loader, .loader-emblem, .screen, .progress span { animation:none !important; transition:none !important; }
+}
+
+
+/* ANCIENT GOLD THEME · keep the original responsive layout and reduced-motion contract. */
+:root{color-scheme:dark;--bg:#17120b;--surface:#251d11;--surface-2:#352817;--surface-3:#49371e;--text:#fff4d9;--muted:#c4ad80;--teal:#e2b85f;--teal-dark:#2b1c08;--gold:#f3ca72;--green:#72d6a0;--red:#e77c70;--line:#6b512b;--shadow:0 26px 90px rgba(0,0,0,.52)}
+body{background:radial-gradient(ellipse at 75% 8%,rgba(176,124,39,.22),transparent 34%),radial-gradient(ellipse at 12% 92%,rgba(104,63,20,.28),transparent 36%),#17120b}
+.app{background:rgba(30,22,12,.97);border-color:rgba(231,190,105,.28)}
+.topline{background:linear-gradient(90deg,#6f4718,#e0b45a,#fff0b3,#a86e23)}
+.brand,.section-kicker,.loader-kicker{color:#f0c66e}
+.eyebrow,.tag{border-color:rgba(230,186,94,.38);background:rgba(226,184,95,.1);color:#f2cb79}
+.dot{background:#e8bc63;box-shadow:0 0 14px rgba(232,188,99,.75)}
+h1 span,.loader-title span{color:#e8bb63}
+.coin{border-color:rgba(238,195,102,.4);background:radial-gradient(circle at 35% 28%,#73501e,#2c1d0c 72%);box-shadow:inset 0 1px rgba(255,255,255,.12),0 20px 55px rgba(0,0,0,.45)}
+.coin strong{color:#f8d88e;text-shadow:0 3px 22px rgba(245,192,91,.28)}
+.start{background:linear-gradient(135deg,#f7d98f,#c18a38);color:#2a1a08;box-shadow:0 10px 30px rgba(207,151,60,.22)}
+.primary,.next{background:linear-gradient(135deg,#f6d78b,#c18b3c);color:#2b1c08}
+.question-card,.rule{background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(39,28,13,.98));border-color:rgba(224,182,94,.28)}
+.tf-item,.feedback,.mc-option,.stat,.review-item{background:rgba(39,29,15,.9);border-color:rgba(201,158,78,.25)}
+.letter{background:rgba(229,185,93,.12);border-color:rgba(229,185,93,.28);color:#f0ca79}
+.progress{background:#49371e}.progress span{background:linear-gradient(90deg,#9d6827,#f1ca75,#fff0b6)}
+.choice-btn,.secondary{background:#3a2b17;border-color:#73572c;color:#fff0cf}
+.loader-emblem{background:linear-gradient(145deg,#74501f,#2c1d0c);border-color:rgba(242,201,113,.55);color:#f5d58a}
+.loader-card{background:linear-gradient(145deg,rgba(70,49,21,.97),rgba(29,20,10,.99));border-color:rgba(230,188,104,.3)}
+.loader-track{background:#4b371b}.loader-track span{background:linear-gradient(90deg,#9d6827,#f1ca75,#fff0b6)}
+/* Press / hold: spring-like liquid response without continuous layout work. */
+button,.coin,.tf-item,.mc-option{ -webkit-tap-highlight-color:transparent; }
+.liquid{position:relative;isolation:isolate;overflow:hidden;transform:translateZ(0);transition:transform .34s cubic-bezier(.2,1.55,.35,1),box-shadow .3s ease,filter .25s ease}
+.liquid::after{content:"";position:absolute;inset:-35%;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.4),rgba(255,255,255,.08) 18%,transparent 42%);transition:opacity .22s ease;z-index:-1}
+.liquid:active,.liquid.is-pressed{transform:scale(1.045);filter:brightness(1.12);box-shadow:0 12px 32px rgba(235,190,98,.2)}
+.liquid:active::after,.liquid.is-pressed::after{opacity:1}
+/* Full-screen radial reveal: dark blurred surroundings clear as the gold reveal expands. */
+.myth-transition{position:fixed;inset:0;z-index:12000;pointer-events:none;visibility:hidden;overflow:hidden;--tx:50vw;--ty:50vh;--r:0px}
+.myth-transition.active{visibility:visible}
+.myth-transition .veil{position:absolute;inset:-24px;background:rgba(34,31,26,.84);backdrop-filter:blur(22px) saturate(.55);-webkit-backdrop-filter:blur(22px) saturate(.55);opacity:0;transition:opacity 1.05s cubic-bezier(.22,.72,.22,1)}
+.myth-transition .reveal{position:absolute;left:var(--tx);top:var(--ty);width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%) scale(.01);background:radial-gradient(circle at 34% 28%,#fff0b9 0,#f0ca78 30%,#a66b27 73%,#55320e 100%);box-shadow:0 0 0 2px rgba(255,229,163,.5),0 0 70px rgba(234,183,88,.42);will-change:transform}
+.myth-transition.active .veil{opacity:1}
+.myth-transition.active .reveal{animation:mythExpand 1.48s cubic-bezier(.22,.72,.18,1) forwards}
+.myth-transition.clearing .veil{opacity:0;transition:opacity .78s cubic-bezier(.22,.72,.22,1)}
+@keyframes mythExpand{0%{transform:translate(-50%,-50%) scale(.01);border-radius:50%}42%{transform:translate(-50%,-50%) scale(calc(var(--scale)*.56));border-radius:47%}76%{transform:translate(-50%,-50%) scale(calc(var(--scale)*.94));border-radius:49%}92%{transform:translate(-50%,-50%) scale(calc(var(--scale)*1.015));border-radius:48%}100%{transform:translate(-50%,-50%) scale(var(--scale));border-radius:50%}}
+
+
+
+/* DYNAMIC MOTION-INSPIRED GLASS: translucent surface, rim light, spring press and soft blur. */
+button,.coin,.mc-option,.choice-btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.liquid{
+  position:relative;isolation:isolate;overflow:hidden;transform:translateZ(0);
+  border:1px solid rgba(255,239,199,.25)!important;
+  background:linear-gradient(145deg,rgba(255,248,228,.15),rgba(124,87,34,.12))!important;
+  -webkit-backdrop-filter:blur(17px) saturate(1.28);
+  backdrop-filter:blur(17px) saturate(1.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 -1px 0 rgba(116,76,27,.18),0 7px 22px rgba(0,0,0,.16);
+  transition:transform .48s cubic-bezier(.2,1.35,.3,1),box-shadow .38s ease,border-color .3s ease,filter .3s ease,background .3s ease;
+  will-change:transform;
+}
+.liquid::before{
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:0;
+  background:linear-gradient(125deg,rgba(255,255,255,.23),transparent 34%,rgba(246,203,119,.08) 72%,rgba(255,255,255,.12));
+  opacity:.72;transition:opacity .3s ease;
+}
+.liquid::after{
+  content:"";position:absolute;inset:-45%;pointer-events:none;z-index:0;opacity:0;
+  background:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.48),rgba(255,224,160,.15) 18%,transparent 48%);
+  transition:opacity .35s ease;
+}
+.liquid>*{position:relative;z-index:1}
+.liquid:hover{border-color:rgba(255,231,178,.48)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 26px rgba(0,0,0,.22)}
+.liquid:active,.liquid.is-pressed{
+  transform:scale(1.055);
+  filter:brightness(1.09) saturate(1.08);
+  border-color:rgba(255,244,214,.62)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 14px 34px rgba(0,0,0,.27),0 0 0 3px rgba(230,185,91,.10);
+}
+.liquid:active::before,.liquid.is-pressed::before{opacity:1}
+.liquid:active::after,.liquid.is-pressed::after{opacity:1}
+.choice-btn.selected,.mc-option.correct-option,.mc-option.wrong-option{backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35)}
+.choice-btn.correct-pick,.mc-option.correct-option{
+  background:linear-gradient(135deg,rgba(45,142,82,.62),rgba(22,91,52,.46))!important;
+  border-color:rgba(135,242,170,.72)!important;color:#edfff2!important;
+}
+.choice-btn.wrong-pick,.mc-option.wrong-option{
+  background:linear-gradient(135deg,rgba(166,58,49,.62),rgba(105,35,31,.46))!important;
+  border-color:rgba(255,153,143,.72)!important;color:#fff1ee!important;
+}
+
+/* Feedback grows with its typewriter text; green for correct and red for incorrect. */
+.statement-feedback,.feedback-intro{
+  width:fit-content;max-width:100%;min-width:min(100%,180px);
+  padding:12px 14px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.14);
+  -webkit-backdrop-filter:blur(18px) saturate(1.25);
+  backdrop-filter:blur(18px) saturate(1.25);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 24px rgba(0,0,0,.14);
+  overflow-wrap:anywhere;
+}
+.statement-feedback.good,.feedback.good .feedback-intro{
+  color:#e5ffed;background:linear-gradient(135deg,rgba(35,128,76,.48),rgba(20,77,49,.35));
+  border-color:rgba(123,235,164,.42);
+}
+.statement-feedback.bad,.feedback.bad .feedback-intro{
+  color:#fff0ed;background:linear-gradient(135deg,rgba(153,55,48,.48),rgba(93,31,29,.36));
+  border-color:rgba(255,143,132,.42);
+}
+.feedback-intro{line-height:1.72;margin:0 0 13px}
+.feedback.good,.feedback.bad{background:rgba(40,30,17,.76);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2)}
+.typewriter-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(hover:none){.liquid:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 7px 22px rgba(0,0,0,.16)}}
+@media(prefers-reduced-motion:reduce){.myth-transition,.liquid,.feedback-intro,.statement-feedback{animation:none!important;transition:none!important}.myth-transition{display:none}}
+
+
+
+/* ================================================================
+   ANCIENT GOLD / CELESTIAL ARCHIVE — V3 VISUAL + MOTION SYSTEM
+   CSS-only decoration; animation work stays on transform and opacity.
+   ================================================================ */
+:root{
+  --bg:#100b06;--surface:#1d150b;--surface-2:#302211;--surface-3:#4a3417;
+  --text:#fff5df;--muted:#cbb58b;--teal:#e7bd67;--teal-dark:#281a08;
+  --gold:#ffe2a0;--line:rgba(224,184,105,.32);
+  --shadow:0 28px 100px rgba(0,0,0,.56);
+}
+html,body{background-color:#100b06}
+body{
+  background:
+    radial-gradient(ellipse at 50% -12%,rgba(192,135,48,.20),transparent 43%),
+    radial-gradient(ellipse at 100% 58%,rgba(113,67,20,.14),transparent 34%),
+    radial-gradient(ellipse at 0% 100%,rgba(87,52,15,.18),transparent 40%),#100b06;
+}
+.app{
+  background:linear-gradient(155deg,rgba(36,25,12,.985),rgba(19,13,7,.99));
+  border:1px solid rgba(224,184,105,.32);
+  box-shadow:0 30px 110px rgba(0,0,0,.58),inset 0 1px rgba(255,238,195,.08);
+}
+.topline{height:4px;background:linear-gradient(90deg,#704719 0%,#c18a39 23%,#fff0ba 50%,#c18a39 77%,#704719 100%);box-shadow:0 1px 18px rgba(236,190,102,.2)}
+header{padding:19px clamp(18px,3vw,34px) 15px;background:linear-gradient(180deg,rgba(255,225,160,.035),transparent);border-bottom-color:rgba(225,186,111,.13)}
+.brand{display:flex;align-items:center;gap:10px;color:#f6d38b}
+.brand::before{content:"✦";display:grid;place-items:center;width:24px;height:24px;border:1px solid rgba(242,203,126,.42);border-radius:8px;color:#ffe2a0;background:linear-gradient(145deg,rgba(242,198,111,.2),rgba(104,67,22,.12));box-shadow:0 0 18px rgba(234,185,90,.12)}
+.subject{color:#bda77d;line-height:1.55}
+main{padding:clamp(18px,3vw,42px)}
+.screen{animation:none}
+.screen.is-entering>*{animation:archiveMaterialize .72s cubic-bezier(.2,1.3,.32,1) both}
+.screen.is-entering>*:nth-child(1){animation-delay:0ms}
+.screen.is-entering>*:nth-child(2){animation-delay:65ms}
+.screen.is-entering>*:nth-child(3){animation-delay:120ms}
+.screen.is-entering>*:nth-child(4){animation-delay:175ms}
+@keyframes archiveMaterialize{
+  0%{opacity:0;transform:translateY(19px) scale(.955);filter:blur(6px)}
+  72%{opacity:1;transform:translateY(-2px) scale(1.012);filter:blur(0)}
+  100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+.cover{position:relative;isolation:isolate}
+.cover::before{content:"";position:absolute;z-index:-1;right:4%;top:12%;width:min(36vw,420px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(236,193,108,.11);box-shadow:0 0 0 22px rgba(236,193,108,.018),0 0 0 54px rgba(236,193,108,.014),inset 0 0 70px rgba(236,193,108,.045);pointer-events:none}
+.eyebrow,.tag{background:linear-gradient(120deg,rgba(243,202,119,.13),rgba(110,71,24,.1));border-color:rgba(241,202,124,.38);color:#f4d18b;box-shadow:inset 0 1px rgba(255,255,255,.09)}
+.dot{background:#ffe0a0;box-shadow:0 0 12px rgba(255,211,127,.95),0 0 24px rgba(240,181,75,.5)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,8.3vw,94px);letter-spacing:-.055em;text-shadow:0 10px 38px rgba(0,0,0,.22)}
+h1 span{color:#e7b85e;text-shadow:0 0 36px rgba(226,176,81,.12)}
+.lead{color:#dfcfad;max-width:760px;line-height:1.76}
+.meta span{background:linear-gradient(145deg,rgba(255,233,184,.055),rgba(111,75,28,.08));border-color:rgba(218,174,91,.26);color:#cdb88d}
+.coin{position:relative;background:radial-gradient(circle at 34% 25%,#76501d,#38230d 57%,#1e1409 100%);border-color:rgba(244,203,123,.5);box-shadow:inset 0 1px rgba(255,255,255,.22),inset 0 -18px 40px rgba(0,0,0,.22),0 24px 65px rgba(0,0,0,.42),0 0 48px rgba(221,169,75,.1)}
+.coin::before,.coin::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,225,160,.24);border-radius:28px;pointer-events:none}
+.coin::after{inset:20px;border-color:rgba(255,225,160,.13);border-radius:22px}
+.coin strong{font-family:Georgia,serif;color:#ffe3a2;text-shadow:0 0 26px rgba(255,207,117,.45)}
+.coin small{color:#e9bd68}
+.start,.primary,.next{
+  position:relative;overflow:hidden;border:1px solid rgba(255,238,194,.48);
+  background:linear-gradient(120deg,#ffe5a2 0%,#e5b65d 48%,#b87d2b 100%);
+  color:#2b1b08;box-shadow:inset 0 1px rgba(255,255,255,.48),0 10px 32px rgba(189,132,46,.22);
+  letter-spacing:.015em;
+}
+.start::after,.primary::after,.next::after{content:"";position:absolute;top:-80%;left:-35%;width:24%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);opacity:0;transition:transform .7s ease,opacity .3s ease}
+.start:hover::after,.primary:hover::after,.next:hover::after{opacity:1;transform:translateX(520%) rotate(25deg)}
+.rule{background:linear-gradient(145deg,rgba(80,56,23,.76),rgba(30,21,11,.92));border-color:rgba(221,179,97,.25);box-shadow:inset 0 1px rgba(255,255,255,.045),0 10px 30px rgba(0,0,0,.12)}
+.rule b{color:#f2cf86}
+.quiz-head{margin-bottom:13px}
+.qcount{padding:8px 11px;border:1px solid rgba(225,184,102,.23);border-radius:999px;background:rgba(255,228,175,.045);color:#ddc697;letter-spacing:.04em}
+.count-number{display:inline-block;color:#ffe2a0;font-variant-numeric:tabular-nums}
+.progress{
+  position:relative;height:11px;margin:2px 10px 18px;border-radius:999px;overflow:visible;
+  background:linear-gradient(180deg,rgba(255,239,205,.12),rgba(20,13,6,.7));
+  border:1px solid rgba(228,187,108,.26);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),0 1px rgba(255,255,255,.04);
+  isolation:isolate;
+}
+.progress::before{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(4.3478% - 1px),rgba(255,229,174,.13) calc(4.3478% - 1px),rgba(255,229,174,.13) 4.3478%);pointer-events:none;z-index:2;opacity:.38}
+.progress > .progress-meteor{display:block;width:auto;height:auto;background:none;border:0;box-shadow:none}
+.progress > .progress-toggle{display:grid;width:23px;height:23px;background:radial-gradient(circle at 34% 25%,#fff8dc,#f0c66e 48%,#9e651e 100%);border:1px solid rgba(255,242,204,.9);box-shadow:0 0 0 3px rgba(230,184,95,.12),0 2px 10px rgba(0,0,0,.42),0 0 18px rgba(255,214,127,.52)}
+.progress > .progress-fill{display:block;position:absolute;left:0;top:0;height:100%;width:0;background:linear-gradient(90deg,#8f5b20 0%,#d69d43 32%,#f5d17e 72%,#fff0b8 100%);}border-radius:inherit;background:linear-gradient(90deg,#8f5b20 0%,#d69d43 32%,#f5d17e 72%,#fff0b8 100%);box-shadow:0 0 14px rgba(240,190,94,.55),0 0 28px rgba(218,156,58,.2);transition:width .95s cubic-bezier(.18,1.2,.28,1);z-index:1;overflow:hidden}
+.progress-fill::after{content:"";position:absolute;inset:-60% -20%;background:linear-gradient(90deg,transparent 35%,rgba(255,255,255,.78) 50%,transparent 65%);transform:translateX(-120%);animation:progressShimmer 2.6s ease-in-out infinite}
+@keyframes progressShimmer{0%,20%{transform:translateX(-120%)}78%,100%{transform:translateX(120%)}}
+.progress-meteor{position:absolute;z-index:4;left:0;top:50%;transform:translate(-50%,-50%);font-size:18px;line-height:1;color:#fff3c6;text-shadow:0 0 7px #fff,0 0 16px #f5c66f,0 0 28px #d18d2d;pointer-events:none;transition:left .95s cubic-bezier(.18,1.2,.28,1)}
+.progress-meteor::after{content:"";position:absolute;right:65%;top:50%;width:28px;height:2px;transform:translateY(-50%) rotate(-10deg);transform-origin:right center;background:linear-gradient(90deg,transparent,rgba(255,222,150,.9));filter:blur(.4px)}
+.progress-toggle{position:absolute;z-index:5;left:0;top:50%;width:23px;height:23px;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,242,204,.9);background:radial-gradient(circle at 34% 25%,#fff8dc,#f0c66e 48%,#9e651e 100%);box-shadow:0 0 0 3px rgba(230,184,95,.12),0 2px 10px rgba(0,0,0,.42),0 0 18px rgba(255,214,127,.52);transition:left .95s cubic-bezier(.18,1.2,.28,1),box-shadow .4s ease;pointer-events:none}
+.progress-toggle i{width:6px;height:6px;border-radius:50%;background:#805018;box-shadow:0 0 0 2px rgba(255,248,220,.5)}
+.progress.is-complete .progress-toggle{box-shadow:0 0 0 5px rgba(255,224,153,.16),0 0 28px rgba(255,212,123,.9);animation:completeOrb 1.2s cubic-bezier(.2,1.35,.32,1) both}
+.progress.is-complete .progress-meteor{color:#fff9df;text-shadow:0 0 10px white,0 0 24px #ffd77e,0 0 40px #d28c2b}
+@keyframes completeOrb{0%{transform:translate(-50%,-50%) scale(1)}45%{transform:translate(-50%,-50%) scale(1.5)}100%{transform:translate(-50%,-50%) scale(1)}}
+.statsline{align-items:center;margin-bottom:18px;color:#cbb58b}
+.score-chip{position:relative;display:inline-flex;align-items:center;gap:9px;padding:7px 12px 7px 11px;border:1px solid rgba(235,193,111,.28);border-radius:999px;background:linear-gradient(135deg,rgba(255,237,195,.09),rgba(94,61,20,.13));box-shadow:inset 0 1px rgba(255,255,255,.08),0 5px 18px rgba(0,0,0,.16)}
+.score-label{font-size:9px;font-weight:950;letter-spacing:.13em;color:#c9ae79}
+.score-chip strong{color:#ffe4a6;font-size:14px;letter-spacing:.015em;text-shadow:0 0 14px rgba(255,213,133,.16)}
+.score-spark{font-size:11px;color:#f5cf82;text-shadow:0 0 10px rgba(255,220,150,.6)}
+.question-card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(77,53,22,.94),rgba(31,21,10,.98));border-color:rgba(231,190,106,.34);box-shadow:inset 0 1px rgba(255,240,202,.075),0 18px 48px rgba(0,0,0,.24)}
+.question-card::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#e7bd67,#fff0bd,#b77d2c,transparent);opacity:.75}
+.question-label{color:#f2cd82}
+.question-stem{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.58;letter-spacing:-.012em;color:#fff2d4}
+.instruction{color:#cbb58b;line-height:1.68}
+.tf-item,.mc-option{background:linear-gradient(145deg,rgba(66,47,21,.8),rgba(31,22,12,.91));border-color:rgba(216,174,94,.27);box-shadow:inset 0 1px rgba(255,255,255,.04),0 8px 22px rgba(0,0,0,.12)}
+.tf-item{transition:border-color .28s ease,background .28s ease,box-shadow .28s ease}
+.tf-item.answered-correct{background:linear-gradient(145deg,rgba(38,99,60,.2),rgba(31,22,12,.92));border-color:rgba(132,218,157,.5)}
+.tf-item.answered-wrong{background:linear-gradient(145deg,rgba(119,48,40,.19),rgba(31,22,12,.92));border-color:rgba(240,130,118,.5)}
+.letter{background:linear-gradient(145deg,rgba(244,205,126,.18),rgba(108,71,24,.12));border-color:rgba(241,202,124,.32);color:#f6d58f}
+.choice-btn,.secondary{background:linear-gradient(145deg,rgba(255,240,207,.1),rgba(107,75,30,.17));border-color:rgba(228,187,108,.35);color:#fff0cf}
+.mc-option{border-radius:17px;padding:16px;line-height:1.6}
+.mc-option:hover:not(:disabled){border-color:rgba(255,223,155,.7);background:linear-gradient(145deg,rgba(104,75,31,.55),rgba(37,25,12,.94))}
+.feedback,.tf-summary{border-color:rgba(226,185,104,.28);background:linear-gradient(145deg,rgba(52,38,19,.9),rgba(28,20,11,.96));box-shadow:inset 0 1px rgba(255,255,255,.06),0 12px 34px rgba(0,0,0,.2)}
+.feedback-enter{animation:archiveMaterialize .62s cubic-bezier(.2,1.35,.32,1) both}
+.feedback h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.statement-feedback,.feedback-intro{border-radius:15px;box-shadow:inset 0 1px rgba(255,255,255,.15),0 8px 24px rgba(0,0,0,.18)}
+.feedback.good .feedback-intro,.statement-feedback.good{background:linear-gradient(135deg,rgba(28,112,65,.48),rgba(17,66,39,.34));border-color:rgba(128,226,157,.5)}
+.feedback.bad .feedback-intro,.statement-feedback.bad{background:linear-gradient(135deg,rgba(143,49,42,.48),rgba(79,27,24,.36));border-color:rgba(255,143,132,.48)}
+.quiz-foot{border-top:1px solid rgba(225,183,100,.14);padding-top:12px;color:#bca67d}
+/* Cinematic loader */
+.app-loader{z-index:10000;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,rgba(178,121,39,.2),transparent 38%),radial-gradient(circle at 10% 90%,rgba(123,76,21,.2),transparent 34%),#0d0905;transition:opacity .58s cubic-bezier(.2,.8,.2,1),visibility .58s}
+.app-loader::before,.app-loader::after{content:"";position:absolute;inset:8%;border:1px solid rgba(230,185,98,.075);border-radius:50%;transform:scale(.75);animation:loaderOrbit 12s linear infinite;pointer-events:none}
+.app-loader::after{inset:16%;transform:scale(.9) rotate(45deg);border-style:dashed;animation-duration:22s;animation-direction:reverse}
+@keyframes loaderOrbit{to{transform:rotate(360deg) scale(.95)}}
+.loader-aura{position:absolute;width:min(70vw,620px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(240,188,92,.13),rgba(166,103,30,.055) 38%,transparent 70%);filter:blur(8px);animation:auraBreathe 3.8s ease-in-out infinite}
+@keyframes auraBreathe{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.08);opacity:1}}
+.loader-card{position:relative;z-index:1;width:min(100%,510px);padding:clamp(27px,5vw,46px);border:1px solid rgba(239,198,117,.34);border-radius:30px;background:linear-gradient(150deg,rgba(60,42,19,.94),rgba(20,14,7,.98));box-shadow:inset 0 1px rgba(255,241,204,.12),0 32px 100px rgba(0,0,0,.62),0 0 70px rgba(198,135,43,.09);text-align:center;overflow:hidden}
+.loader-card::before{content:"";position:absolute;inset:0 12% auto;height:1px;background:linear-gradient(90deg,transparent,#fff0b8,transparent);opacity:.75}
+.loader-crest{position:relative;width:92px;height:92px;margin:0 auto 23px;display:grid;place-items:center}
+.crest-ring{position:absolute;inset:4px;border:1px solid rgba(246,207,130,.45);border-radius:28px;transform:rotate(45deg);box-shadow:0 0 24px rgba(225,171,78,.12),inset 0 0 18px rgba(225,171,78,.08)}
+.crest-ring-b{inset:13px;border-radius:23px;transform:rotate(0deg);border-color:rgba(255,232,177,.26)}
+.crest-star{font-size:48px;color:#ffe4a5;text-shadow:0 0 20px rgba(255,219,144,.72),0 0 48px rgba(208,143,48,.4);animation:crestPulse 2.2s ease-in-out infinite}
+.crest-orbit{position:absolute;right:6px;top:7px;color:#fff0bd;font-size:19px;text-shadow:0 0 12px #e8b85f;animation:orbitStar 4s linear infinite}
+@keyframes crestPulse{0%,100%{transform:scale(.94) rotate(-7deg)}50%{transform:scale(1.08) rotate(7deg)}}
+@keyframes orbitStar{to{transform:rotate(360deg) translateX(-5px) rotate(-360deg)}}
+.loader-kicker{color:#e9c477;font-size:10px;letter-spacing:.22em}
+.loader-title{margin-top:12px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,7vw,43px);font-weight:800;letter-spacing:.025em;line-height:1.1;color:#fff2d4}
+.loader-title span{display:block;color:#e6b85f;font-size:.9em;letter-spacing:.12em;margin-top:5px}
+.loader-caption{max-width:370px;margin:15px auto 26px;color:#cbb58b;font-size:13px;line-height:1.7}
+.loader-track-wrap{margin-top:4px}
+.loader-track{position:relative;height:8px;overflow:visible;border:1px solid rgba(255,226,164,.22);background:#211608;box-shadow:inset 0 2px 4px rgba(0,0,0,.55)}
+.loader-track span{position:relative;overflow:hidden;background:linear-gradient(90deg,#8d591e,#d49b43,#ffe6a1);box-shadow:0 0 16px rgba(238,186,90,.38);transition:width .16s linear}
+.loader-track > .loader-comet{display:block;width:auto;height:auto;background:none;border:0;box-shadow:none}
+.loader-comet{position:absolute;left:0;top:50%;transform:translate(-50%,-50%);font-style:normal;color:#fff6d7;font-size:17px;text-shadow:0 0 9px #fff,0 0 18px #f4c36c;transition:left .16s linear}
+.loader-meta{margin-top:13px;color:#bfa97c;font-size:9px;letter-spacing:.15em}
+.loader-meta strong{color:#ffe2a0;font-size:14px}
+.loader-seal-row{display:flex;align-items:center;justify-content:center;gap:13px;margin:24px auto 0;color:#e6bd70}
+.loader-seal-row span{width:52px;height:1px;background:linear-gradient(90deg,transparent,rgba(230,189,112,.6))}
+.loader-seal-row span:last-child{transform:scaleX(-1)}
+.loader-seal-row b{font-size:12px;font-weight:400;text-shadow:0 0 12px #e7b85e}
+.loader-note{margin-top:13px;color:#9e885e;font-size:8px;letter-spacing:.2em}
+/* Small iOS-26-inspired materialization bounce after the radial reveal has cleared. */
+@media(prefers-reduced-motion:no-preference){
+  .question-stem{transform-origin:50% 60%}
+  .tf-item,.mc-option,.rule,.feedback{transform-origin:50% 50%}
+  .tf-item:active,.mc-option:active,.choice-btn:active,.start:active,.primary:active,.next:active{transition:transform .12s cubic-bezier(.2,1.5,.3,1)}
+}
+@media(max-width:560px){
+  header{padding:15px 17px 12px}.brand{font-size:10px;letter-spacing:.13em}.subject{font-size:9px;max-width:52%;}
+  main{padding:17px 16px 22px}.cover{padding:18px 1px 22px}.cover-grid{gap:18px}.cover::before{right:-16%;top:10%;width:74vw}
+  .quiz-head{align-items:center}.tag{font-size:9px;padding:8px 10px}.qcount{font-size:10px;padding:7px 9px}
+  .progress{margin-left:9px;margin-right:9px;margin-bottom:15px}.progress-toggle{width:21px;height:21px}.progress-meteor{font-size:16px}
+  .statsline{font-size:10px}.score-chip{gap:6px;padding:6px 9px}.score-label{font-size:8px}.score-chip strong{font-size:12px}
+  .question-card{border-radius:21px}.question-stem{font-size:clamp(18px,4.7vw,22px);line-height:1.62}
+  .loader-card{border-radius:25px}.loader-crest{width:78px;height:78px;margin-bottom:18px}.crest-star{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  .screen.is-entering>*{animation:none!important}.progress-fill,.progress-toggle,.progress-meteor{transition:none!important}
+  .progress-fill::after,.app-loader::before,.app-loader::after,.loader-aura,.crest-star,.crest-orbit{animation:none!important}
+}
+
+
+/* Preserve the warm gold action hierarchy above the generic glass interaction surface. */
+.start.liquid,.primary.liquid,.next.liquid{
+  background:linear-gradient(120deg,#ffe5a2 0%,#e5b65d 48%,#b87d2b 100%)!important;
+  color:#2b1b08!important;border-color:rgba(255,238,194,.62)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.5),0 10px 32px rgba(189,132,46,.25)!important;
+}
+.start.liquid::before,.primary.liquid::before,.next.liquid::before{opacity:.45}
+.start.liquid:active,.primary.liquid:active,.next.liquid:active{filter:brightness(1.08) saturate(1.06)}
+
+
+/* iOS 27-inspired shooting-star progress: no toggle/orb. The white-hot head leads a warm golden particle trail. */
+.progress{
+  position:relative; height:4px; margin:3px 12px 18px; border:0; border-radius:999px;
+  overflow:visible; background:rgba(255,255,255,.12);
+  box-shadow:0 1px 2px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.08);
+  isolation:isolate;
+}
+.progress::before{display:none!important;content:none!important}
+.progress > .progress-fill{
+  position:absolute;left:0;top:0;height:100%;width:0;display:block;border-radius:999px;
+  overflow:visible;z-index:1;
+  background:linear-gradient(90deg,#9b6728 0%,#d39a3d 42%,#f2cf82 78%,#fff 100%);
+  box-shadow:0 0 5px rgba(246,205,126,.35),0 0 12px rgba(255,228,174,.22);
+  transition:width 1.05s cubic-bezier(.2,.78,.22,1);
+}
+.progress-fill::after{
+  content:"";position:absolute;right:0;top:50%;width:clamp(42px,9vw,74px);height:3px;
+  transform:translate(0,-50%);border-radius:999px;
+  background:linear-gradient(90deg,transparent 0%,rgba(202,139,43,.08) 12%,rgba(225,171,76,.5) 52%,rgba(255,237,193,.9) 88%,#fff 100%);
+  filter:blur(1px);opacity:.9;pointer-events:none;
+}
+.progress-meteor{
+  position:absolute;z-index:4;left:0;top:50%;width:1px;height:1px;display:block;
+  transform:translate(-50%,-50%);pointer-events:none;
+  transition:left 1.05s cubic-bezier(.2,.78,.22,1);
+  color:transparent;font-size:0;line-height:0;
+}
+.progress-meteor::before{
+  content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle,#fff 0 24%,#fffdf2 36%,#fff0c4 58%,rgba(255,222,151,.25) 76%,transparent 100%);
+  box-shadow:0 0 4px 2px rgba(255,255,255,.95),0 0 10px 4px rgba(255,239,202,.8),0 0 19px 7px rgba(255,204,111,.52);
+}
+.progress-meteor::after{
+  content:"";position:absolute;right:1px;top:50%;width:clamp(44px,10vw,82px);height:3px;
+  transform:translateY(-50%);transform-origin:right center;border-radius:100%;
+  background:linear-gradient(90deg,transparent 0%,rgba(182,115,32,.02) 10%,rgba(209,146,52,.24) 42%,rgba(246,205,128,.78) 76%,#fff 100%);
+  filter:blur(.75px);box-shadow:0 0 7px rgba(245,199,111,.45);
+}
+.meteor-spark{position:absolute;display:block;border-radius:50%;pointer-events:none}
+.meteor-spark-a{left:-23px;top:-7px;width:2px;height:2px;background:#fff7df;box-shadow:0 0 5px 2px rgba(255,235,185,.75);animation:meteorTwinkle 1.25s ease-in-out infinite}
+.meteor-spark-b{left:-43px;top:5px;width:1.5px;height:1.5px;background:#ffe6ad;box-shadow:0 0 5px 2px rgba(255,212,135,.65);animation:meteorTwinkle .9s .22s ease-in-out infinite}
+.meteor-spark-c{left:-61px;top:-4px;width:1px;height:1px;background:#fff;box-shadow:0 0 4px 1px rgba(255,239,204,.65);animation:meteorTwinkle 1.5s .4s ease-in-out infinite}
+@keyframes meteorTwinkle{0%,100%{opacity:.28;transform:scale(.65)}45%{opacity:1;transform:scale(1.55)}}
+.progress.is-complete .progress-meteor::before{box-shadow:0 0 7px 3px #fff,0 0 15px 7px rgba(255,241,205,.95),0 0 28px 12px rgba(255,203,105,.75)}
+.progress.is-complete .progress-fill{box-shadow:0 0 8px rgba(255,238,196,.65),0 0 20px rgba(239,185,88,.42)}
+.progress.is-complete .progress-meteor{animation:meteorFinish 1.05s cubic-bezier(.2,1.35,.32,1) both}
+@keyframes meteorFinish{0%{filter:brightness(1);transform:translate(-50%,-50%) scale(1)}42%{filter:brightness(1.65);transform:translate(-50%,-50%) scale(1.55)}100%{filter:brightness(1);transform:translate(-50%,-50%) scale(1)}}
+.progress-toggle,#progressToggle{display:none!important}
+@media(prefers-reduced-motion:reduce){.progress > .progress-fill,.progress-meteor{transition:none!important}.meteor-spark{animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="app-loader" id="appLoader" role="status" aria-live="polite" aria-label="Đang mở cánh cửa thần thoại Việt Nam">
+  <div class="loader-aura" aria-hidden="true"></div>
+  <div class="loader-card">
+    <div class="loader-crest" aria-hidden="true">
+      <span class="crest-ring crest-ring-a"></span><span class="crest-ring crest-ring-b"></span>
+      <span class="crest-star">✦</span><span class="crest-orbit">✧</span>
+    </div>
+    <div class="loader-kicker">THƯ TỊCH · DI SẢN · HUYỀN TÍCH</div>
+    <div class="loader-title">HUYỀN TÍCH <span>VIỆT NAM</span></div>
+    <p class="loader-caption">Đang khai mở cánh cửa dẫn vào thế giới thần thoại và ký ức dân gian Việt.</p>
+    <div class="loader-track-wrap">
+      <div class="loader-track" role="progressbar" aria-label="Tiến độ tải" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loaderTrack"><span id="loaderFill"></span><i class="loader-comet" aria-hidden="true">✦</i></div>
+      <div class="loader-meta"><span id="loaderStatus">ĐANG KHỞI TẠO THƯ TỊCH</span><strong id="loaderPercent">0%</strong></div>
+    </div>
+    <div class="loader-seal-row"><span></span><b>✧</b><span></span></div>
+    <div class="loader-note">MỖI HUYỀN TÍCH · MỘT DẤU ẤN VĂN HÓA</div>
+  </div>
+</div>
+<noscript><p style="position:fixed;z-index:10001;inset:auto 16px 16px;background:#352817;color:#fff4d9;padding:14px;border-radius:12px">Vui lòng bật JavaScript để sử dụng bài trắc nghiệm.</p></noscript>
+<div class="app" id="appRoot" aria-hidden="true" inert>
+  <div class="topline" aria-hidden="true"></div>
+  <header>
+    <div class="brand">HUYỀN TÍCH VIỆT</div>
+    <div class="subject">GIÁO DỤC ĐỊA PHƯƠNG · VĂN HÓA DÂN GIAN</div>
+  </header>
+  <main>
+    <section class="screen cover active" id="welcome" aria-labelledby="mainTitle">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> HÀNH TRÌNH DI SẢN · 23 CÂU</div>
+          <h1 id="mainTitle">KHÁM PHÁ <span>THẦN THOẠI.</span></h1>
+          <p class="lead">Bước vào thế giới thần linh, mô-típ sáng thế, ký ức cộng đồng và những huyền tích gắn với cảnh quan Việt Nam. Mỗi câu hỏi đòi hỏi đọc kỹ tư liệu, đối chiếu dị bản và lập luận như một người nghiên cứu văn hóa dân gian.</p>
+          <div class="meta"><span>13 câu đúng – sai</span><span>10 câu trắc nghiệm</span><span>Chuyên sâu học sinh giỏi</span></div>
+          <button class="start" id="goRules" type="button">BẮT ĐẦU THỬ THÁCH <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="coin" aria-label="Biểu tượng đồng tiền và mười câu hỏi"><div><strong>✧</strong><small>VIỆT CỔ</small></div></div>
+      </div>
+      <div class="source">Chủ đề: Thần thoại Việt Nam · Giáo dục địa phương. Ba tình huống đúng–sai đầu tiên được giữ theo nội dung bạn cung cấp; 20 câu chuyên sâu mới mở rộng năng lực phân tích, so sánh và vận dụng.</div>
+      <details class="source-notes"><summary>TƯ LIỆU NGHIÊN CỨU &amp; GHI CHÚ NGUỒN</summary><p>Phần mở rộng tham khảo nghiên cứu về Sơn Tinh – Thủy Tinh, quan hệ thần thoại – truyền thuyết, thần tự nhiên và thực hành tín ngưỡng; các câu hỏi phân biệt dữ kiện văn bản với diễn giải học thuật.</p><ul><li><a href="https://nguvan.hnue.edu.vn/Nghi%C3%AAn-c%E1%BB%A9u/V%C4%83n-h%E1%BB%8Dc-d%C3%A2n-gian/p/1772" target="_blank" rel="noopener">ĐH Sư phạm Hà Nội: Từ truyền thuyết đi vào chính sử – Sơn Tinh, Thủy Tinh</a></li><li><a href="https://nguvan.hnue.edu.vn/Nghi%C3%AAn-c%E1%BB%A9u/V%C4%83n-h%E1%BB%8Dc-Vi%E1%BB%87t-Nam-trung-%C4%91%E1%BA%A1i/p/360" target="_blank" rel="noopener">ĐH Sư phạm Hà Nội: Mẫu gốc Sơn Tinh – Thủy Tinh và quá trình truyền thuyết hóa</a></li><li><a href="https://www.vanhoahoc.edu.vn/nghien-cuu/van-hoa-viet-nam/van-hoa-nhan-thuc/3309-nguyen-huy-binh-tu-nhien-than-den-nhan-than-va-van-de-truyen-thuyet-hoa-than-thoai.html" target="_blank" rel="noopener">Nguyễn Huy Bỉnh: Từ nhiên thần đến nhân thần</a></li><li><a href="https://khoavanhoc-ngonngu.edu.vn/dao-tao/2537-thn-thoi-cac-dan-tc-vit-nam-th-loi-va-bn-cht.html" target="_blank" rel="noopener">Thần thoại các dân tộc Việt Nam: thể loại và bản chất</a></li><li><a href="https://dsvh.gov.vn/bao-vat-quoc-gia-1758" target="_blank" rel="noopener">Cục Di sản văn hóa: Danh mục bảo vật quốc gia</a></li></ul><p><strong>Ghi chú:</strong> Những đoạn tư liệu địa phương do bạn cung cấp được giữ làm ngữ liệu bài tập; chưa gán chúng cho một tỉnh cụ thể khi chưa có nguồn xác minh địa danh.</p></details>
+    </section>
+
+    <section class="screen rules" id="rules" aria-labelledby="rulesTitle">
+      <div class="section-kicker">CẤU TRÚC THỬ THÁCH</div>
+      <h2 class="rule-title" id="rulesTitle">ĐỌC TƯ LIỆU. ĐỐI CHIẾU DỊ BẢN. LẬP LUẬN CÓ CĂN CỨ.</h2>
+      <div class="rule-grid">
+        <article class="rule"><b>01 · 13 CÂU ĐÚNG – SAI</b><p>Gồm 3 tình huống bạn cung cấp và 10 tình huống chuyên sâu mới. Mỗi câu có bốn nhận định A–D.</p></article>
+        <article class="rule"><b>02 · 10 CÂU TRẮC NGHIỆM</b><p>Mỗi câu có bốn phương án gần nhau về độ dài và mức độ khái quát. Hệ thống giải thích cả bốn lựa chọn.</p></article>
+        <article class="rule"><b>03 · THANG ĐIỂM 10</b><p>5 điểm cho 52 nhận định đúng–sai và 5 điểm cho 10 câu trắc nghiệm. Tổng điểm được chuẩn hóa trên thang 10.</p></article>
+        <article class="rule"><b>04 · PHẢN HỒI LẬP LUẬN</b><p>Mỗi lựa chọn được phản hồi trực tiếp bằng phần giải thích xuất hiện theo nhịp chữ, giúp bạn đối chiếu căn cứ của từng nhận định.</p></article>
+      </div>
+      <button class="primary" id="startQuiz" type="button">VÀO CÂU 1 <span aria-hidden="true">→</span></button>
+      <div class="source">Lưu ý: 3 câu đúng–sai đầu tiên giữ nội dung bạn cung cấp. Mười câu đúng–sai và mười câu trắc nghiệm tiếp theo là nội dung mở rộng, tập trung vào tư duy học sinh giỏi và phương pháp đọc tư liệu dân gian.</div>
+    </section>
+
+    <section class="screen quiz" id="quiz" aria-label="Phần làm bài">
+      <div class="orientation-hint" role="note" aria-label="Gợi ý hiển thị">
+        <span aria-hidden="true">↻</span> Xoay ngang điện thoại để xem tình huống và phần trả lời cạnh nhau. Nếu giữ máy dọc, nội dung sẽ tự xếp thành một cột rộng.
+      </div>
+      <div class="quiz-head">
+        <div class="tag" id="topicTag">ĐÚNG – SAI · TÌNH HUỐNG</div>
+        <div class="qcount" id="qCount">CÂU 01 / 23</div>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Tiến độ làm bài" aria-valuemin="0" aria-valuemax="23" aria-valuenow="0" id="progressTrack" style="--progress-pct:0%">
+        <span id="progressBar" class="progress-fill"></span>
+        <span class="progress-meteor" id="progressMeteor" aria-hidden="true">
+          <i class="meteor-spark meteor-spark-a"></i>
+          <i class="meteor-spark meteor-spark-b"></i>
+          <i class="meteor-spark meteor-spark-c"></i>
+        </span>
+      </div>
+      <div class="statsline"><span id="typeHint">PHẦN I · ĐÚNG – SAI</span><span class="score-chip"><span class="score-label">ĐIỂM SỐ</span><strong id="scoreNow" data-numeric-value="0">0 / 10</strong><span class="score-spark" aria-hidden="true">✦</span></span></div>
+      <div class="quiz-layout">
+        <section class="quiz-prompt" aria-label="Tình huống và câu hỏi">
+          <article class="question-card">
+            <div class="question-label" id="questionLabel">TÌNH HUỐNG</div>
+            <p class="question-stem" id="questionText"></p>
+          </article>
+          <p class="instruction" id="instructionText"></p>
+        </section>
+        <section class="quiz-answer-panel" aria-label="Phần trả lời">
+          <div class="question-body" id="questionBody"></div>
+          <div id="feedbackArea" aria-live="polite"></div>
+        </section>
+      </div>
+      <div class="quiz-foot"><span id="subProgress">Đã hoàn thành 0/23 câu</span><span>Đọc giải thích trước khi sang câu kế tiếp</span></div>
+    </section>
+
+    <section class="screen result" id="result" aria-labelledby="resultTitle">
+      <div class="section-kicker">HOÀN THÀNH THỬ THÁCH</div>
+      <h2 class="result-title" id="resultTitle">KẾT QUẢ <span>CỦA BẠN.</span></h2>
+      <p class="result-copy" id="resultCopy"></p>
+      <div class="score-grid">
+        <div class="stat"><strong id="finalScore">0/10</strong><span>TỔNG ĐIỂM</span></div>
+        <div class="stat"><strong id="tfCorrect">0/52</strong><span>NHẬN ĐỊNH ĐÚNG</span></div>
+        <div class="stat"><strong id="mcCorrect">0/10</strong><span>CÂU LỰA CHỌN ĐÚNG</span></div>
+      </div>
+      <h3 class="review-title">TỔNG KẾT TỪNG CÂU</h3>
+      <div class="review" id="reviewList"></div>
+      <div class="action-row"><button class="secondary" id="restart" type="button">LÀM LẠI TỪ ĐẦU ↻</button></div>
+      <div class="source">Mục tiêu là đọc hiểu di sản, nhận diện mô-típ, đánh giá nguồn tư liệu và lập luận có căn cứ. Kết quả dùng để tự ôn tập, không thay thế đánh giá chính thức của giáo viên.</div>
+    </section>
+  </main>
+</div>
+
+<div class="myth-transition" id="mythTransition" aria-hidden="true"><div class="veil"></div><div class="reveal"></div></div>
+<script>
+'use strict';
+
+/*
+ * DATA CONTRACT
+ * - kind: 'tf' => một tình huống gồm đúng 4 nhận định A-D.
+ * - kind: 'mc' => một câu có đúng 4 lựa chọn A-D và một đáp án đúng.
+ * - Mỗi nhận định TF có answer (boolean) + why (giải thích riêng).
+ * - Mỗi phương án MC có rationale để giải thích cả phương án đúng và sai.
+ */
+const TF_POINTS_PER_STATEMENT = 5 / 52;
+const MC_POINTS = 0.5;
+const QUESTIONS = [
+  {
+    id:'tf-local-01',kind:'tf',tag:'KHAI THIÊN LẬP ĐỊA · CẢNH QUAN',label:'TƯ LIỆU 01 · VỊ THẦN KIẾN TẠO',
+    q:'Đọc đoạn trích: “Thuở ấy, trời đất còn hỗn độn, mờ mịt, chưa có muôn loài cũng chưa phân chia rõ núi sông, đồng bãi. Có vị thần khổng lồ vươn vai đứng dậy, đội trời lên cao rồi dùng sức mình đào đất, đắp đá tạo thành những dãy núi sừng sững, khơi dòng cho nước chảy thành sông ngòi, suối khe. Từ đó, vùng đất mới dần hiện rõ hình hài, cỏ cây tươi tốt, mở đường cho con người tìm đến lập bản, dựng làng.” (Lược trích theo mô-típ thần thoại khai thiên lập địa, tạo lập cảnh quan địa phương)',
+    statements:[
+      {text:'Đoạn trích phản ánh cách lý giải của cư dân xưa về quá trình hình thành núi non, sông ngòi tại địa phương.',answer:true,why:'Đúng. Trật tự kể đi từ trạng thái hỗn độn đến việc phân định trời đất, tạo núi và dẫn nước. Cảnh quan địa phương được đặt vào một lịch sử khởi nguyên có tác nhân thần linh; đây là cách tư duy thần thoại, không phải bản mô tả địa chất.'},
+      {text:'Hình tượng vị thần khổng lồ mang vẻ đẹp kỳ vĩ, tượng trưng cho sức mạnh và khát vọng chinh phục tự nhiên của con người cổ đại.',answer:true,why:'Đúng. Tầm vóc phi thường và hành động cải biến đất, nước làm cho sức lao động và ước vọng tổ chức không gian sống được phóng đại thành hành động thần linh. Cách đọc biểu tượng này không đòi hỏi coi nhân vật là người có thật.'},
+      {text:'Cách giải thích sự hình thành địa hình trong đoạn trích dựa hoàn toàn trên kiến thức địa chất học hiện đại.',answer:false,why:'Sai. Đoạn trích giải thích tự nhiên bằng tác nhân siêu nhiên và hình tượng hóa. Không có thuật ngữ, phương pháp đo đạc hay cơ chế địa chất để xem đây là tri thức khoa học hiện đại.'},
+      {text:'Qua câu chuyện, người xưa muốn khẳng định thiên nhiên và vùng đất quê hương được tạo dựng từ công sức lớn lao, đáng được trân trọng.',answer:true,why:'Đúng. Cảnh quan không chỉ được tạo ra để giải thích núi sông mà còn trở thành điều kiện cho sự sống và định cư. Mối liên hệ này làm cho câu chuyện có ý nghĩa đối với ký ức về quê hương.'}
+    ]
+  },
+  {
+    id:'tf-local-02',kind:'tf',tag:'THẦN NÔNG NGHIỆP · TÍN NGƯỠNG',label:'TƯ LIỆU 02 · THẦN BẢO TRỢ SẢN XUẤT',
+    q:'Đọc đoạn trích: “Nhớ ơn vị thần đã có công dạy dân cách dẫn nước vào ruộng, thuần hóa cây trồng và ngăn dòng lũ dữ, người dân trong vùng lập đền thờ ngay bên chân núi thiêng. Hằng năm, cứ vào dịp đầu xuân, cả cộng đồng lại nô nức mở hội, dâng lễ vật từ chính sản vật quê hương để cầu cho mưa thuận gió hòa, mùa màng bội thu, xóm làng bình yên.” (Trích tài liệu tìm hiểu di sản văn hóa dân gian địa phương)',
+    statements:[
+      {text:'Vị thần được nhắc đến trong đoạn trích thuộc nhóm thần bảo trợ đời sống sản xuất nông nghiệp của cư dân địa phương.',answer:true,why:'Đúng. Dẫn thủy nhập điền, thuần hóa cây trồng và ngăn lũ đều gắn với điều kiện sản xuất lúa nước. Nhân vật được nhận diện qua chức năng văn hóa được cộng đồng gán cho.'},
+      {text:'Truyện thần thoại địa phương chỉ tồn tại dưới dạng lời kể truyền miệng, hoàn toàn tách rời khỏi đời sống tín ngưỡng và lễ hội.',answer:false,why:'Sai. Truyện kể dân gian có thể gắn với đền thờ, nghi lễ, lễ hội, phong tục và di tích. Không thể khẳng định chúng chỉ tồn tại như lời kể tách biệt khỏi đời sống cộng đồng.'},
+      {text:'Lễ hội đầu xuân trong đoạn trích thể hiện đạo lý ‘uống nước nhớ nguồn’ và tinh thần gắn kết cộng đồng.',answer:true,why:'Đúng. Cộng đồng tưởng niệm vị thần có công với sản xuất, cùng dâng sản vật quê hương và cầu mong mùa màng bình an. Những thực hành ấy thể hiện sự tri ân và cố kết cộng đồng.'},
+      {text:'Việc bảo tồn các ngôi đền thờ thần và lễ hội truyền thống góp phần giữ gìn bản sắc văn hóa riêng của mỗi vùng miền.',answer:true,why:'Đúng. Di sản sống có giá trị khi được hiểu đúng nguồn gốc, chủ thể thực hành và biến đổi theo thời gian. Không thể suy rộng một nghi lễ của một nơi thành phong tục giống hệt mọi địa phương.'}
+    ]
+  },
+  {
+    id:'tf-local-03',kind:'tf',tag:'THẦN RỪNG · THẦN SUỐI · SINH THÁI',label:'TƯ LIỆU 03 · QUAN HỆ NGƯỜI VÀ TỰ NHIÊN',
+    q:'Đọc đoạn trích: “Thần rừng và thần suối từng giao ước với dân bản: chỉ cần con người biết lấy gỗ vừa đủ dựng nhà, giữ cho nguồn nước đầu nguồn luôn trong sạch thì cây cối sẽ mãi xanh tươi, muông thú sinh sôi. Trái lại, nếu tàn phá rừng già, lấp dòng suối thiêng, thiên nhiên sẽ nổi giận giáng xuống hạn hán và lũ quét.” (Lược trích truyện kể dân gian về ứng xử với tự nhiên)',
+    statements:[
+      {text:'Câu chuyện gửi gắm thông điệp về mối quan hệ gắn bó, hài hòa giữa con người với môi trường tự nhiên.',answer:true,why:'Đúng. Rừng cung cấp vật liệu, suối cung cấp nước; khai thác có giới hạn giúp duy trì điều kiện sống. Quan hệ ấy được kể bằng ngôn ngữ giao ước thiêng.'},
+      {text:'Yếu tố ‘thiên nhiên nổi giận’ thực chất phản ánh nhận thức sơ khai của người xưa về hậu quả của việc khai thác tài nguyên quá mức.',answer:true,why:'Đúng. Câu chuyện dùng cơ chế đạo đức thần thoại để nhấn mạnh hệ quả của việc xâm phạm cân bằng sinh thái. Đây là cách diễn giải biểu tượng, không phải mô hình dự báo thiên tai.'},
+      {text:'Trong bối cảnh hiện đại, những câu chuyện thần thoại như trên không còn giá trị giáo dục đối với thế hệ trẻ.',answer:false,why:'Sai. Hình thức giải thích thuộc thế giới quan dân gian nhưng thông điệp về khai thác có giới hạn, bảo vệ đầu nguồn và trách nhiệm cộng đồng vẫn có thể được thảo luận trong hiện tại.'},
+      {text:'Học sinh có thể lan tỏa giá trị của truyện thần thoại địa phương thông qua việc sưu tầm, vẽ tranh minh họa hoặc làm video giới thiệu cảnh quan quê hương.',answer:true,why:'Đúng. Sưu tầm cần ghi nguồn người kể, nơi lưu truyền và dị bản; xác minh giúp tránh biến mô-típ chung thành một “sự thật địa phương” chưa được chứng minh.'}
+    ]
+  },
+  {
+    id:'tf-04',kind:'tf',tag:'THẦN THOẠI SÁNG THẾ · THẦN TRỤ TRỜI',label:'CHUYÊN SÂU 04 · MÔ-TÍP KHỞI NGUYÊN',
+    q:'Một bản kể về Thần Trụ Trời mô tả thuở ban đầu trời đất dính liền, vị thần dựng cột chống trời rồi phá cột để tạo ra núi non, gò đống. Khi đối chiếu bản kể này với một dị bản khác có chi tiết khác biệt, nhóm học sinh cần xác định giá trị của mô-típ thay vì mặc định mọi chi tiết đều bất biến.',
+    statements:[
+      {text:'Trục ý nghĩa nổi bật của mô-típ là giải thích sự phân chia không gian vũ trụ từ trạng thái hỗn mang ban đầu.',answer:true,why:'Đúng. Hành động dựng cột và phân tách trời đất tạo ra trật tự vũ trụ; đó là logic sáng thế thường gặp trong thần thoại.'},
+      {text:'Sự khác nhau giữa hai dị bản tự nó đủ chứng minh một bản chắc chắn là nguyên gốc còn bản kia là sai lệch.',answer:false,why:'Sai. Truyền miệng tạo ra biến thể theo người kể, môi trường và thời điểm. Muốn xác định quan hệ văn bản cần tư liệu, lịch sử sưu tầm và phương pháp so sánh, không thể chỉ dựa vào khác biệt.'},
+      {text:'Có thể xem cột chống trời vừa là vật thể trong cốt truyện vừa là hình tượng biểu đạt thao tác kiến tạo trật tự.',answer:true,why:'Đúng. Vật thể thần kỳ đảm nhiệm chức năng cốt truyện và mang ý nghĩa biểu tượng. Hai tầng này bổ sung nhau, không loại trừ nhau.'},
+      {text:'Nếu câu chuyện giải thích núi đồi bằng việc phá cột, điều đó có nghĩa cư dân xưa đã quan sát và mô tả chính xác quá trình kiến tạo địa chất.',answer:false,why:'Sai. Câu chuyện phản ánh cách hình dung khởi nguyên bằng tư duy thần thoại. Có thể nghiên cứu nó như tư liệu về trí tưởng tượng và quan niệm cổ, không đồng nhất với địa chất học.'}
+    ]
+  },
+  {
+    id:'tf-05',kind:'tf',tag:'NGUỒN GỐC CỘNG ĐỒNG · ÂU CƠ LẠC LONG QUÂN',label:'CHUYÊN SÂU 05 · BIỂU TƯỢNG CỘI NGUỒN',
+    q:'Truyện Lạc Long Quân – Âu Cơ kể về cuộc gặp gỡ của hai nhân vật có nguồn gốc khác biệt, sinh ra bọc trăm trứng và chia con lên rừng xuống biển. Khi vận dụng câu chuyện trong giáo dục bản sắc, cần phân biệt ý nghĩa biểu tượng với kết luận sinh học hoặc khảo cổ học.',
+    statements:[
+      {text:'Hình tượng bọc trăm trứng có thể biểu đạt quan niệm cộng đồng về một cội nguồn chung.',answer:true,why:'Đúng. Mô-típ sinh nở kỳ lạ tạo biểu tượng về quan hệ huyết thống và sự thống nhất của cộng đồng người Việt trong trí nhớ văn hóa.'},
+      {text:'Chi tiết chia con lên rừng xuống biển có thể gợi cách hình dung sự phân bố cư dân trên nhiều không gian sinh thái.',answer:true,why:'Đúng. Câu chuyện liên kết nguồn gốc chung với sự hiện diện ở các vùng địa hình khác nhau. Đây là ý nghĩa văn hóa có thể phân tích, không phải bản đồ di cư có tọa độ.'},
+      {text:'Con số một trăm trong mô-típ nhất thiết phải được hiểu như số liệu dân số chính xác của một sự kiện lịch sử.',answer:false,why:'Sai. Số lượng trong truyện dân gian có thể mang tính ước lệ, biểu tượng và cấu trúc hóa ý niệm cộng đồng. Không có căn cứ để chuyển trực tiếp thành số liệu lịch sử.'},
+      {text:'Dạy truyện như biểu tượng đoàn kết không đòi hỏi khẳng định mọi cư dân hiện nay có cùng một dòng sinh học đơn tuyến.',answer:true,why:'Đúng. Bản sắc văn hóa và biểu tượng cội nguồn không đồng nhất với kết luận di truyền học. Cần tránh biến biểu tượng văn hóa thành mệnh đề sinh học tuyệt đối.'}
+    ]
+  },
+  {
+    id:'tf-06',kind:'tf',tag:'SƠN TINH · THỦY TINH · TRUYỀN THUYẾT HÓA',label:'CHUYÊN SÂU 06 · THỂ LOẠI VÀ LỚP Ý NGHĨA',
+    q:'Sơn Tinh – Thủy Tinh thường được kể trong chuỗi truyện thời Hùng Vương. Nghiên cứu văn học dân gian cho thấy truyện có yếu tố thần thoại, được truyền thuyết hóa và gắn với kinh nghiệm chống lũ của cư dân vùng đồng bằng Bắc Bộ.',
+    statements:[
+      {text:'Có thể phân tích đồng thời lớp kỳ ảo thần linh và lớp ký ức cộng đồng về cuộc đấu tranh với lũ lụt.',answer:true,why:'Đúng. Hai lớp ý nghĩa cùng tồn tại trong câu chuyện; phân tích một lớp không buộc phải phủ nhận lớp còn lại.'},
+      {text:'Việc truyện được ghi chép trong văn bản trung đại chứng minh toàn bộ diễn biến thần kỳ đã xảy ra đúng như mô tả.',answer:false,why:'Sai. Ghi chép cho biết câu chuyện đã được lưu truyền và tiếp nhận trong một bối cảnh văn bản nhất định; nó không tự động xác nhận tính thực chứng của yếu tố kỳ ảo.'},
+      {text:'Nếu gọi truyện là truyền thuyết có yếu tố thần thoại thì đó là cách mô tả quá trình biến đổi thể loại, không nhất thiết là mâu thuẫn.',answer:true,why:'Đúng. Thể loại dân gian có thể giao thoa và biến đổi. Nghiên cứu có thể nhận diện lớp thần thoại trong một cốt truyện đã mang chức năng truyền thuyết.'},
+      {text:'Cách giải thích duy nhất có thể chấp nhận là cuộc chiến giữa hai vị thần hoàn toàn không liên quan đến môi trường cư trú.',answer:false,why:'Sai. Cách đọc đó bỏ qua liên hệ được nhiều nghiên cứu chỉ ra giữa hình tượng nước dâng, núi cao và kinh nghiệm ứng phó lũ lụt.'}
+    ]
+  },
+  {
+    id:'tf-07',kind:'tf',tag:'THẦN THOẠI CÁC DÂN TỘC · ĐẺ ĐẤT ĐẺ NƯỚC',label:'CHUYÊN SÂU 07 · DI SẢN MƯỜNG',
+    q:'Sử thi thần thoại “Đẻ đất đẻ nước” của người Mường lưu giữ nhiều truyện kể về sự hình thành thế giới, muôn vật và trật tự đời sống. Khi khảo sát, cần chú ý hình thức diễn xướng, vai trò người thực hành và bối cảnh nghi lễ.',
+    statements:[
+      {text:'Một tác phẩm thần thoại có thể tồn tại trong hình thức diễn xướng chứ không chỉ như văn bản in để đọc cá nhân.',answer:true,why:'Đúng. Các hình thức mo, lời kể và trình diễn là môi trường lưu truyền quan trọng; văn bản hóa chỉ ghi lại một phần đời sống tác phẩm.'},
+      {text:'Nếu nội dung được ghi chép thành sách thì vai trò của người thực hành và cộng đồng lưu truyền không còn cần thiết khi nghiên cứu.',answer:false,why:'Sai. Bản ghi không thay thế toàn bộ ngữ cảnh diễn xướng. Người kể, nghi lễ, ngôn ngữ và cộng đồng tiếp nhận góp phần tạo nghĩa.'},
+      {text:'So sánh thần thoại giữa các dân tộc cần tôn trọng hệ thuật ngữ, bối cảnh và cách tự gọi của chính cộng đồng đó.',answer:true,why:'Đúng. So sánh có ích khi tránh áp đặt một mô hình duy nhất lên mọi truyền thống. Tên gọi, vai trò thần linh và chức năng nghi lễ cần được đặt trong bối cảnh.'},
+      {text:'Một mô-típ tương tự xuất hiện ở hai dân tộc đủ để kết luận hai cộng đồng có cùng một bản kể nguyên thủy.',answer:false,why:'Sai. Tương đồng mô-típ có thể do giao lưu, tương đồng trải nghiệm hoặc cấu trúc kể phổ biến. Muốn kết luận quan hệ nguồn gốc cần thêm chứng cứ lịch sử và ngôn ngữ.'}
+    ]
+  },
+  {
+    id:'tf-08',kind:'tf',tag:'THẦN TỰ NHIÊN · NHIÊN THẦN VÀ NHÂN THẦN',label:'CHUYÊN SÂU 08 · PHÂN LOẠI NHÂN VẬT',
+    q:'Trong nhiều cộng đồng, núi, sông, rừng, nước, mưa hoặc động vật có thể được linh thiêng hóa; một số nhân vật có nguồn gốc con người cũng được cộng đồng thờ phụng và kể lại bằng những chi tiết kỳ vĩ.',
+    statements:[
+      {text:'Phân biệt nhiên thần và nhân thần có thể dựa vào nguồn gốc hình tượng và chức năng thờ phụng trong truyền thống cụ thể.',answer:true,why:'Đúng. Đây là một hướng phân loại hữu ích, nhưng cần xem xét sự biến đổi và giao thoa giữa các lớp tín ngưỡng.'},
+      {text:'Một nhân vật được thờ ở đền nhất thiết phải bắt nguồn từ một sự kiện lịch sử đã được kiểm chứng đầy đủ.',answer:false,why:'Sai. Thờ phụng không tự nó xác nhận tiểu sử thực chứng. Nhân vật có thể kết hợp ký ức lịch sử, huyền thoại, biểu tượng và sự bồi đắp qua nhiều thời kỳ.'},
+      {text:'Khi một hiện tượng tự nhiên được nhân cách hóa, truyện kể có thể phản ánh cách cộng đồng tổ chức tri thức và ứng xử với môi trường.',answer:true,why:'Đúng. Nhân cách hóa biến hiện tượng khó kiểm soát thành nhân vật có ý chí, qua đó giúp cộng đồng kể, ghi nhớ và truyền đạt quy tắc ứng xử.'},
+      {text:'Nhiên thần và nhân thần luôn tách biệt tuyệt đối, không thể chuyển hóa hoặc dung hợp trong đời sống tín ngưỡng.',answer:false,why:'Sai. Nghiên cứu văn hóa dân gian ghi nhận quá trình nhân thần hóa nhiên thần, truyền thuyết hóa nhân vật và nhiều hình thức dung hợp.'}
+    ]
+  },
+  {
+    id:'tf-09',kind:'tf',tag:'DỊ BẢN · PHƯƠNG PHÁP SƯU TẦM',label:'CHUYÊN SÂU 09 · ĐỌC TƯ LIỆU CÓ PHÊ PHÁN',
+    q:'Một nhóm học sinh thu thập ba bản kể về cùng một vị thần ở ba làng. Tên gọi, thứ tự sự kiện và nghi thức liên quan không hoàn toàn giống nhau; một bản được chép trong sách địa chí, hai bản do người cao tuổi kể lại.',
+    statements:[
+      {text:'Cần ghi rõ người cung cấp, thời điểm, địa điểm, ngôn ngữ và hoàn cảnh thu thập của từng bản kể.',answer:true,why:'Đúng. Thông tin xuất xứ giúp đánh giá điều kiện lưu truyền và giới hạn của tư liệu, đồng thời cho phép người khác kiểm tra lại.'},
+      {text:'Bản được in trong sách đương nhiên có giá trị tuyệt đối cao hơn mọi bản kể truyền miệng.',answer:false,why:'Sai. Văn bản in có thể hữu ích nhưng cũng có quá trình biên tập và lựa chọn. Bản kể truyền miệng lưu giữ những lớp thông tin khác; cần đánh giá theo mục đích và nguồn gốc.'},
+      {text:'Những khác biệt giữa các bản có thể phản ánh lịch sử tiếp nhận, nhu cầu cộng đồng và sự thích ứng của truyện theo thời gian.',answer:true,why:'Đúng. Dị bản không nhất thiết là lỗi; chúng có thể cho thấy câu chuyện sống trong nhiều môi trường xã hội khác nhau.'},
+      {text:'Muốn tạo một bản giới thiệu thống nhất, nhóm có thể tự ghép chi tiết của ba bản mà không cần đánh dấu phần nào thuộc dị bản nào.',answer:false,why:'Sai. Ghép tư liệu không ghi chú sẽ tạo ra một bản tổng hợp giả như nguyên bản. Nếu biên soạn bản kể tổng hợp, phải công khai nguyên tắc và nguồn từng chi tiết.'}
+    ]
+  },
+  {
+    id:'tf-10',kind:'tf',tag:'THẦN THOẠI VÀ LỊCH SỬ · GIỚI HẠN CHỨNG CỨ',label:'CHUYÊN SÂU 10 · TƯ DUY LIÊN NGÀNH',
+    q:'Một học sinh dùng truyện thần thoại để tìm hiểu lịch sử cư trú, sau đó đối chiếu với địa danh, di tích, tư liệu khảo cổ và nghiên cứu ngôn ngữ. Em cần xác định rõ loại kết luận nào được tư liệu hỗ trợ.',
+    statements:[
+      {text:'Truyện thần thoại là nguồn tư liệu quan trọng để tìm hiểu thế giới quan và trí tưởng tượng của cộng đồng lưu truyền.',answer:true,why:'Đúng. Dù không phải biên niên sử theo nghĩa hiện đại, thần thoại phản ánh cách cộng đồng hình dung nguồn gốc, tự nhiên, xã hội và trật tự thiêng.'},
+      {text:'Một chi tiết thần kỳ trùng với địa danh hiện có đủ để xác nhận toàn bộ sự kiện trong truyện là sự kiện lịch sử.',answer:false,why:'Sai. Địa danh có thể gợi liên hệ nhưng không đủ xác nhận mọi diễn biến. Cần đối chiếu nhiều loại chứng cứ độc lập và đánh giá niên đại.'},
+      {text:'Kết hợp văn bản dân gian với khảo cổ học có thể mở rộng câu hỏi nghiên cứu, nhưng mỗi loại tư liệu cần được đọc theo phương pháp riêng.',answer:true,why:'Đúng. Khảo cổ học nghiên cứu dấu tích vật chất; văn bản dân gian nghiên cứu cấu trúc kể và ký ức văn hóa. Chúng có thể bổ sung nhưng không thay thế lẫn nhau.'},
+      {text:'Nếu tư liệu dân gian không trùng khớp hoàn toàn với kết quả khảo cổ, có thể loại bỏ tư liệu dân gian khỏi nghiên cứu.',answer:false,why:'Sai. Khác biệt có thể cho thấy hai nguồn phản ánh những bình diện khác nhau. Cần điều chỉnh câu hỏi nghiên cứu, không vội loại bỏ một nguồn.'}
+    ]
+  },
+  {
+    id:'tf-11',kind:'tf',tag:'DI SẢN PHI VẬT THỂ · CỘNG ĐỒNG',label:'CHUYÊN SÂU 11 · BẢO TỒN VÀ PHÁT HUY',
+    q:'Một địa phương muốn làm video giới thiệu truyện thần thoại gắn với núi thiêng và lễ hội. Ban tổ chức dự định dùng hình ảnh đền, lời kể của nghệ nhân, cảnh quan và tư liệu từ bảo tàng.',
+    statements:[
+      {text:'Việc xin phép người kể và ghi nhận cách họ muốn được giới thiệu là một phần của thực hành tôn trọng chủ thể di sản.',answer:true,why:'Đúng. Cộng đồng và người thực hành không chỉ là nguồn dữ liệu mà còn là chủ thể nắm giữ, diễn giải và trao truyền di sản.'},
+      {text:'Có thể thay lời kể tại địa phương bằng một bản kể phổ biến trên mạng mà không cần kiểm tra sự tương thích.',answer:false,why:'Sai. Bản kể trên mạng có thể thuộc vùng khác hoặc đã biên tập. Cần xác minh nguồn và tránh gán nhầm cho địa phương.'},
+      {text:'Video hấp dẫn vẫn cần chú thích đâu là tư liệu ghi nhận, đâu là hình ảnh minh họa hoặc tái hiện sáng tạo.',answer:true,why:'Đúng. Minh bạch giúp người xem phân biệt chứng cứ với diễn giải nghệ thuật, giảm nguy cơ tạo thông tin sai.'},
+      {text:'Bảo tồn di sản chỉ đạt hiệu quả khi giữ nguyên mọi thực hành và không cho phép cộng đồng điều chỉnh cách truyền dạy.',answer:false,why:'Sai. Di sản sống có thể biến đổi trong khuôn khổ cộng đồng tiếp tục thực hành và trao truyền. Bảo tồn không đồng nghĩa đóng băng văn hóa.'}
+    ]
+  },
+  {
+    id:'tf-12',kind:'tf',tag:'MÔ-TÍP THẦN KỲ · Ý NGHĨA BIỂU TƯỢNG',label:'CHUYÊN SÂU 12 · ĐỌC HÌNH TƯỢNG',
+    q:'Trong một truyện kể, vị thần có thể mang vóc dáng khổng lồ, sức mạnh vượt người thường, điều khiển mưa gió hoặc tạo ra địa hình. Những đặc điểm ấy được lặp lại trong nhiều bản kể nhưng không nhất thiết có cùng một ý nghĩa ở mọi cộng đồng.',
+    statements:[
+      {text:'Tầm vóc phi thường thường góp phần đánh dấu khoảng cách giữa thần linh và con người trong thế giới nghệ thuật.',answer:true,why:'Đúng. Kích thước và năng lực siêu nhiên là phương tiện tạo tính thiêng, quyền năng và quy mô vũ trụ cho nhân vật.'},
+      {text:'Một biểu tượng thần linh chỉ có thể mang một nghĩa cố định, bất kể bối cảnh kể và cộng đồng tiếp nhận.',answer:false,why:'Sai. Biểu tượng có thể đa nghĩa và biến đổi theo bối cảnh. Cần căn cứ vào cốt truyện, nghi lễ, địa phương và lịch sử tiếp nhận.'},
+      {text:'Có thể phân tích hành động của thần như một cách phóng đại năng lực tập thể hoặc khát vọng của cộng đồng.',answer:true,why:'Đúng. Hình tượng thần linh có thể kết tinh kinh nghiệm, ước vọng và nỗi lo của cộng đồng thành hành động kỳ vĩ.'},
+      {text:'Nếu nhân vật có sức mạnh siêu nhiên thì mọi hành động của nhân vật đều phải được đánh giá như chuẩn mực đạo đức hiện đại.',answer:false,why:'Sai. Cần phân tích nhân vật trong hệ giá trị và cấu trúc truyện của bối cảnh văn hóa, đồng thời có thể đối thoại với hiện tại một cách có phê phán.'}
+    ]
+  },
+  {
+    id:'tf-13',kind:'tf',tag:'LIÊN HỆ ĐỊA PHƯƠNG · KIẾN TẠO TRI THỨC',label:'CHUYÊN SÂU 13 · VẬN DỤNG NGHIÊN CỨU',
+    q:'Lớp học xây dựng bản đồ số về các truyện thần thoại và truyện kể có yếu tố thần linh tại địa phương. Mỗi điểm trên bản đồ có tên địa danh, tóm tắt dị bản, nguồn kể, hình ảnh và ghi chú về mức độ xác thực.',
+    statements:[
+      {text:'Bản đồ nên phân biệt địa điểm được truyện nhắc đến với địa điểm hiện đang lưu giữ di tích hoặc thực hành lễ hội.',answer:true,why:'Đúng. Hai loại địa điểm có thể trùng hoặc không trùng; phân biệt giúp tránh suy luận địa lý thiếu căn cứ.'},
+      {text:'Nếu nhiều trang mạng cùng lặp lại một thông tin, điều đó đủ chứng minh thông tin có nguồn gốc độc lập và đáng tin cậy.',answer:false,why:'Sai. Nhiều trang có thể sao chép cùng một nguồn. Cần truy ngược nguồn gốc ban đầu và đánh giá độ độc lập của chứng cứ.'},
+      {text:'Ghi nhãn “chưa xác minh” cho một chi tiết là biểu hiện của phương pháp làm tư liệu thận trọng, không phải thiếu sót.',answer:true,why:'Đúng. Công khai giới hạn chứng cứ làm tăng độ tin cậy và tạo hướng nghiên cứu tiếp theo.'},
+      {text:'Để bản đồ sinh động, học sinh có thể đặt tên thần linh hoặc sự tích mới cho một địa danh chưa có tư liệu.',answer:false,why:'Sai. Sáng tác cần được ghi rõ là hư cấu hoặc minh họa. Không được trình bày nội dung sáng tác như tri thức dân gian đã được xác nhận.'}
+    ]
+  },
+  {
+    id:'mc-01',kind:'mc',tag:'PHƯƠNG PHÁP NGHIÊN CỨU · DỊ BẢN',label:'PHÂN TÍCH 01 · CHỌN KẾT LUẬN CÓ CĂN CỨ',
+    q:'Một nhóm có hai bản kể về vị thần tạo núi. Bản A do người cao tuổi ở làng X kể, bản B in trong sách giới thiệu du lịch của huyện. Hai bản có cùng mô-típ nhưng khác tên thần và địa điểm. Kết luận nào chặt chẽ nhất?',
+    options:[
+      {text:'Hai bản chắc chắn kể về hai vị thần khác nhau vì tên gọi và địa điểm không trùng nhau.',rationale:'Chưa đủ căn cứ. Tên và địa điểm khác có thể phản ánh dị bản, cách gọi hoặc quá trình địa phương hóa; cần đối chiếu sâu hơn.'},
+      {text:'Hai bản có thể thuộc một hệ mô-típ được địa phương hóa; cần truy nguồn, bối cảnh kể và quan hệ giữa các bản trước khi kết luận.',rationale:'Đúng nhất. Kết luận này ghi nhận điểm tương đồng nhưng không xóa khác biệt, đồng thời xác định bước kiểm chứng cần thiết.'},
+      {text:'Bản in có giá trị cao hơn nên có thể dùng làm bản chuẩn, còn bản kể miệng chỉ có giá trị tham khảo.',rationale:'Không thuyết phục. Hình thức in không tự động bảo đảm tính nguyên gốc hoặc chính xác; bản kể miệng cũng là tư liệu cần ghi nhận.'},
+      {text:'Có thể ghép tên thần ở bản A với địa điểm ở bản B để tạo một bản kể thống nhất cho học sinh.',rationale:'Không phù hợp nếu không chú thích. Ghép chi tiết sẽ tạo bản tổng hợp do người biên soạn tạo ra, không phải dị bản đã được cộng đồng lưu truyền.'}
+    ],answer:1,explanation:'Tương đồng mô-típ là điểm xuất phát cho so sánh, không phải bằng chứng đủ để đồng nhất nhân vật hay nguồn gốc. Phải giữ riêng xuất xứ từng bản, rồi mới xem xét giao lưu, địa phương hóa và biến đổi.'
+  },
+  {
+    id:'mc-02',kind:'mc',tag:'THẦN THOẠI · NHẬN DIỆN THỂ LOẠI',label:'PHÂN TÍCH 02 · RANH GIỚI THỂ LOẠI',
+    q:'Một truyện kể giải thích vì sao trời và đất tách rời, nhân vật trung tâm là thần khổng lồ tạo lập núi sông. Một học sinh xếp truyện vào nhóm thần thoại. Lý do nào có sức thuyết phục nhất?',
+    options:[
+      {text:'Truyện có nhân vật phi thường nên mọi văn bản có nhân vật phi thường đều là thần thoại.',rationale:'Sai vì lấy một dấu hiệu đơn lẻ làm tiêu chí tuyệt đối; truyền thuyết và cổ tích cũng có nhân vật kỳ ảo.'},
+      {text:'Truyện được kể từ lâu đời nên tự động thuộc thần thoại, không cần xét nội dung.',rationale:'Sai. Tuổi đời của lời kể không đủ xác định thể loại; cần xem chức năng giải thích, thế giới quan và cấu trúc nhân vật.'},
+      {text:'Truyện tập trung lý giải nguồn gốc và trật tự vũ trụ bằng hoạt động sáng tạo của thần linh.',rationale:'Đúng. Chức năng giải thích khởi nguyên vũ trụ và nhân vật thần linh là căn cứ thể loại phù hợp.'},
+      {text:'Truyện có thể liên hệ một địa danh cụ thể nên chắc chắn là truyền thuyết lịch sử.',rationale:'Sai. Địa danh có thể xuất hiện trong thần thoại địa phương; sự hiện diện của địa danh không tự quyết định thể loại.'}
+    ],answer:2,explanation:'Cần dựa vào chức năng và thế giới nghệ thuật của truyện, không dựa riêng vào độ lâu đời, địa danh hay sự xuất hiện của yếu tố kỳ ảo.'
+  },
+  {
+    id:'mc-03',kind:'mc',tag:'SƠN TINH · THỦY TINH · ĐỌC ĐA TẦNG',label:'PHÂN TÍCH 03 · MỘT CỐT TRUYỆN, NHIỀU LỚP NGHĨA',
+    q:'Khi phân tích Sơn Tinh – Thủy Tinh, một học sinh cho rằng truyện vừa có cuộc tranh tài cầu hôn vừa gợi cuộc đấu tranh chống lũ. Cách đánh giá nào hợp lý nhất?',
+    options:[
+      {text:'Hai cách đọc loại trừ nhau; chỉ một cách có thể được dùng trong nghiên cứu nghiêm túc.',rationale:'Sai. Truyện dân gian có thể tích lũy nhiều lớp nghĩa trong quá trình lưu truyền và tiếp nhận.'},
+      {text:'Lớp chống lũ là cách đọc duy nhất vì mọi chi tiết thần kỳ đều chỉ là ẩn dụ thời tiết.',rationale:'Quá giản lược. Cần xem xét cả cấu trúc cốt truyện, nhân vật, phong tục và lịch sử tiếp nhận.'},
+      {text:'Lớp cầu hôn là toàn bộ ý nghĩa, nên liên hệ với môi trường cư trú chỉ là áp đặt hiện đại.',rationale:'Không đầy đủ. Cách đọc này bỏ qua những chi tiết nước dâng, núi cao và kinh nghiệm chống lũ được nghiên cứu đề cập.'},
+      {text:'Có thể đặt hai lớp nghĩa trong quan hệ bổ sung, đồng thời chỉ rõ đâu là dữ kiện văn bản và đâu là diễn giải.',rationale:'Đúng nhất. Cách tiếp cận đa tầng thừa nhận độ phức hợp nhưng vẫn yêu cầu phân biệt chứng cứ với giả thuyết diễn giải.'}
+    ],answer:3,explanation:'Nghiên cứu không cần ép truyện vào một nghĩa duy nhất. Cần chứng minh từng lớp nghĩa bằng chi tiết và bối cảnh, đồng thời tránh biến giả thuyết thành sự thật chắc chắn.'
+  },
+  {
+    id:'mc-04',kind:'mc',tag:'ÂU CƠ · LẠC LONG QUÂN · BIỂU TƯỢNG',label:'PHÂN TÍCH 04 · CỘI NGUỒN VÀ BẢN SẮC',
+    q:'Một bài thuyết trình dùng mô-típ bọc trăm trứng để nói về ý niệm đồng bào. Nhận định nào tránh được việc diễn giải quá mức?',
+    options:[
+      {text:'Mô-típ là biểu tượng văn hóa về cội nguồn chung; không nên chuyển con số ước lệ thành số liệu dân số hay kết luận di truyền.',rationale:'Đúng. Nhận định giữ được ý nghĩa cộng đồng và giới hạn chứng cứ của truyện.'},
+      {text:'Mô-típ xác nhận một sự kiện sinh học đã được ghi chép chính xác trong thời kỳ khởi nguyên.',rationale:'Sai. Truyện thần thoại không phải hồ sơ sinh học hoặc dữ liệu dân số.'},
+      {text:'Mô-típ chứng minh mọi nhóm cư dân đều có lịch sử di cư giống nhau và cùng một tuyến đường.',rationale:'Sai. Biểu tượng cội nguồn không cung cấp bản đồ di cư chi tiết cho mọi cộng đồng.'},
+      {text:'Mô-típ chỉ có giá trị văn chương, không có liên hệ với cách cộng đồng hình dung quan hệ xã hội.',rationale:'Sai. Câu chuyện thường được tiếp nhận như biểu tượng về quan hệ cộng đồng và ý niệm đồng bào.'}
+    ],answer:0,explanation:'Cần phân biệt biểu tượng văn hóa với mệnh đề thực chứng. Giá trị của mô-típ nằm ở cách cộng đồng hình dung sự gắn kết, không nằm ở việc đọc theo nghĩa đen.'
+  },
+  {
+    id:'mc-05',kind:'mc',tag:'THẦN THOẠI ĐỊA PHƯƠNG · XÁC MINH',label:'PHÂN TÍCH 05 · TRÁNH GÁN GHÉP DI SẢN',
+    q:'Một bài đăng khẳng định “ngọn núi gần trường là nơi vị thần trong truyện Thần Trụ Trời đặt chân xuống”, nhưng không nêu nguồn. Cách xử lý học thuật phù hợp nhất là gì?',
+    options:[
+      {text:'Dùng khẳng định đó làm dữ kiện vì địa điểm gần trường khiến câu chuyện có vẻ hợp lý.',rationale:'Không đủ căn cứ. Sự gần gũi địa lý không xác minh nguồn gốc truyện.'},
+      {text:'Loại bỏ hoàn toàn mọi liên hệ giữa thần thoại và địa danh vì các truyện thần thoại không gắn với địa phương.',rationale:'Sai. Nhiều truyện kể có quá trình địa phương hóa và gắn với cảnh quan, nhưng cần tư liệu xác nhận.'},
+      {text:'Truy tìm nguồn gốc bài đăng, hỏi người lưu truyền, kiểm tra địa chí và ghi rõ mức độ xác minh trước khi giới thiệu.',rationale:'Đúng. Đây là quy trình kiểm chứng nguồn, đối chiếu lời kể và phân biệt thông tin đã xác nhận với giả thuyết.'},
+      {text:'Tự viết thêm chi tiết để kết nối ngọn núi với nhân vật, miễn là câu chuyện hấp dẫn và dễ nhớ.',rationale:'Sai nếu trình bày như tư liệu dân gian. Sáng tác có thể làm minh họa nhưng phải ghi rõ là hư cấu.'}
+    ],answer:2,explanation:'GDĐP cần liên hệ thực tế nhưng không được biến suy đoán thành di sản. Nguồn kể, địa chí, di tích và ý kiến cộng đồng cần được kiểm tra chéo.'
+  },
+  {
+    id:'mc-06',kind:'mc',tag:'ĐẺ ĐẤT ĐẺ NƯỚC · VĂN HÓA MƯỜNG',label:'PHÂN TÍCH 06 · DIỄN XƯỚNG VÀ NGỮ CẢNH',
+    q:'Khi tìm hiểu “Đẻ đất đẻ nước”, nhóm học sinh chỉ đọc bản trích trong sách giáo khoa rồi kết luận đã nắm đầy đủ tác phẩm. Nhận xét nào phản biện chính xác nhất?',
+    options:[
+      {text:'Kết luận hợp lý vì văn bản in luôn giữ nguyên mọi đặc điểm của một tác phẩm diễn xướng.',rationale:'Sai. Văn bản hóa có thể lược bỏ giọng điệu, người thực hành, nghi lễ và bối cảnh diễn xướng.'},
+      {text:'Cần xem bản in là một nguồn tiếp cận, đồng thời tìm hiểu bối cảnh mo, người thực hành và cộng đồng lưu truyền.',rationale:'Đúng. Cách làm này đặt văn bản vào môi trường văn hóa rộng hơn.'},
+      {text:'Chỉ cần nghe một bản diễn xướng hiện nay là có thể khôi phục chính xác hình thức nguyên thủy.',rationale:'Sai. Bản diễn xướng hiện tại cũng có lịch sử biến đổi; không thể mặc định là bản nguyên thủy.'},
+      {text:'Nên bỏ qua ngữ cảnh nghi lễ vì nghiên cứu văn học chỉ quan tâm đến nội dung câu chữ.',rationale:'Sai. Với tác phẩm gắn diễn xướng và nghi lễ, ngữ cảnh là dữ liệu quan trọng để hiểu chức năng và ý nghĩa.'}
+    ],answer:1,explanation:'Một tác phẩm dân gian có thể tồn tại như thực hành cộng đồng. Bản in hữu ích nhưng không đại diện trọn vẹn cho mọi phương diện của tác phẩm.'
+  },
+  {
+    id:'mc-07',kind:'mc',tag:'NHIÊN THẦN · NHÂN THẦN · BIẾN ĐỔI',label:'PHÂN TÍCH 07 · PHÂN LOẠI CÓ ĐIỀU KIỆN',
+    q:'Một vị thần ban đầu được kể là linh hồn của dòng sông, về sau được gắn với một nhân vật có công khai phá vùng đất và được thờ ở đền. Cách phân tích nào phù hợp nhất?',
+    options:[
+      {text:'Phải chọn duy nhất một nhãn và loại bỏ mọi chi tiết còn lại vì hai nguồn gốc không thể cùng tồn tại.',rationale:'Sai. Hình tượng tín ngưỡng có thể dung hợp và biến đổi qua nhiều lớp.'},
+      {text:'Có thể xem đây là dấu hiệu của quá trình dung hợp hoặc nhân thần hóa, nhưng cần khảo sát lịch sử thờ phụng và các bản kể.',rationale:'Đúng. Cách diễn giải mở nhưng có điều kiện, gắn với yêu cầu kiểm chứng tư liệu.'},
+      {text:'Việc có đền thờ chứng minh vị thần chắc chắn là một nhân vật lịch sử được xác minh.',rationale:'Sai. Đền thờ cho thấy thực hành tín ngưỡng, không tự động chứng minh tiểu sử lịch sử.'},
+      {text:'Nguồn gốc tự nhiên của thần khiến mọi câu chuyện về nhân vật khai phá đều là bổ sung sai lệch.',rationale:'Không đủ căn cứ. Các lớp truyện có thể được bồi đắp và tái diễn giải trong lịch sử cộng đồng.'}
+    ],answer:1,explanation:'Hình tượng thần linh không nhất thiết đứng yên trong một phân loại. Nghiên cứu cần truy dấu sự biến đổi qua văn bản, nghi lễ, di tích và ký ức cộng đồng.'
+  },
+  {
+    id:'mc-08',kind:'mc',tag:'PHƯƠNG PHÁP LIÊN NGÀNH · KHẢO CỔ',label:'PHÂN TÍCH 08 · GIỚI HẠN CỦA CHỨNG CỨ',
+    q:'Một nhóm thấy hoa văn trên trống đồng có hình người, chim và sinh hoạt cộng đồng, rồi khẳng định hình ảnh ấy minh họa chính xác một cảnh trong truyện thần thoại đang học. Bước đánh giá nào cần thiết nhất?',
+    options:[
+      {text:'Xác định niên đại, bối cảnh khảo cổ và đặc điểm hình tượng; sau đó mới nêu giả thuyết liên hệ với truyện, không khẳng định đồng nhất nếu thiếu chứng cứ.',rationale:'Đúng. Cần tách mô tả hiện vật khỏi diễn giải biểu tượng và kiểm tra niên đại, ngữ cảnh.'},
+      {text:'Chấp nhận kết luận vì cả trống đồng và thần thoại đều thuộc văn hóa cổ nên chắc chắn phản ánh cùng sự kiện.',rationale:'Sai. Cùng thuộc một bối cảnh rộng không chứng minh quan hệ trực tiếp giữa hiện vật và cốt truyện.'},
+      {text:'Bỏ qua niên đại vì hình ảnh nghệ thuật không chịu ảnh hưởng của thời điểm tạo tác.',rationale:'Sai. Niên đại và bối cảnh là yếu tố then chốt khi diễn giải hiện vật.'},
+      {text:'Chỉ cần tìm một hình ảnh tương tự trên mạng là đủ xác nhận cách giải thích.',rationale:'Sai. Tương đồng thị giác không thay thế phân tích chuyên môn và nguồn hiện vật.'}
+    ],answer:0,explanation:'Di sản vật thể có thể gợi mở câu hỏi về thế giới quan, nhưng cần phân biệt quan sát, giả thuyết và kết luận. Không thể dùng một hình ảnh tương tự làm bằng chứng trực tiếp cho toàn bộ truyện.'
+  },
+  {
+    id:'mc-09',kind:'mc',tag:'PHÂN TÍCH VĂN BẢN · LẬP LUẬN',label:'PHÂN TÍCH 09 · PHẢN BIỆN KẾT LUẬN',
+    q:'Một bạn viết: “Thần thoại mô tả thần linh tạo ra sông núi, vì vậy người xưa không có hiểu biết thực tế về thiên nhiên.” Phản biện nào có cơ sở nhất?',
+    options:[
+      {text:'Đồng ý, vì tư duy thần thoại và quan sát kinh nghiệm không thể cùng tồn tại trong một cộng đồng.',rationale:'Sai. Con người có thể vừa quan sát quy luật tự nhiên trong đời sống vừa lý giải khởi nguyên bằng hệ biểu tượng thiêng.'},
+      {text:'Bác bỏ hoàn toàn, vì mọi chi tiết trong thần thoại đều là tri thức khoa học được mã hóa.',rationale:'Sai. Không nên đảo ngược cực đoan; thần thoại không phải khoa học hiện đại.'},
+      {text:'Chỉ cần chứng minh một chi tiết địa lý đúng là có thể xem toàn bộ truyện như tài liệu khoa học.',rationale:'Sai. Một chi tiết phù hợp không biến toàn bộ cấu trúc thần thoại thành mô tả khoa học.'},
+      {text:'Cần phân biệt chức năng giải thích biểu tượng của truyện với tri thức kinh nghiệm mà cư dân có thể tích lũy trong lao động và quan sát.',rationale:'Đúng. Phản biện tránh đối lập giả tạo giữa trí tưởng tượng thần thoại và kinh nghiệm thực tiễn.'}
+    ],answer:3,explanation:'Thần thoại cho biết cách cộng đồng kiến tạo ý nghĩa về thế giới; nó không chứng minh cộng đồng thiếu quan sát thực tế. Cần phân biệt các dạng tri thức và chức năng của chúng.'
+  },
+  {
+    id:'mc-10',kind:'mc',tag:'GDĐP · THIẾT KẾ SẢN PHẨM DI SẢN',label:'PHÂN TÍCH 10 · VẬN DỤNG VÀ SÁNG TẠO',
+    q:'Lớp muốn tạo triển lãm số “Thần thoại trong cảnh quan quê em”. Nguồn tư liệu hiện có gồm một bản kể truyền miệng chưa rõ niên đại, một ngôi đền đang được cộng đồng thờ phụng và một bài đăng mạng xã hội không dẫn nguồn. Phương án tổ chức nào đáng tin cậy nhất?',
+    options:[
+      {text:'Dùng bài đăng mạng xã hội làm lời dẫn chính vì dễ tiếp cận, sau đó bổ sung chi tiết từ trí tưởng tượng để tạo mạch kể liền lạc.',rationale:'Sai. Bài đăng không rõ nguồn và chi tiết sáng tác không thể được trình bày như tư liệu đã xác minh.'},
+      {text:'Chỉ giới thiệu ngôi đền, bỏ bản kể vì truyền miệng không thể kiểm tra và không có giá trị nghiên cứu.',rationale:'Sai. Lời kể truyền miệng là nguồn tư liệu cần ghi nhận và thẩm định, không nên loại bỏ mặc định.'},
+      {text:'Ghi âm lời kể có sự đồng thuận, xác minh người kể và dị bản, khảo sát thông tin di tích, loại bài đăng chưa rõ nguồn khỏi phần chứng cứ và chú thích rõ phần minh họa.',rationale:'Đúng. Phương án này phân tầng nguồn, tôn trọng chủ thể di sản và minh bạch giữa chứng cứ với sáng tạo.'},
+      {text:'Ghép ba nguồn thành một câu chuyện duy nhất rồi giới thiệu như truyền thống thống nhất của địa phương.',rationale:'Sai. Ghép nguồn không ghi chú làm mất xuất xứ và tạo cảm giác có một bản kể thống nhất chưa được chứng minh.'}
+    ],answer:2,explanation:'Sản phẩm GDĐP vừa cần hấp dẫn vừa phải có trách nhiệm với di sản. Phải phân biệt tư liệu sơ cấp, thông tin di tích, nguồn chưa xác minh và phần sáng tạo minh họa.'}
+];
+
+const TOTAL_QUESTIONS = QUESTIONS.length;
+const TF_QUESTION_COUNT = QUESTIONS.filter(q => q.kind === 'tf').length;
+const MC_QUESTION_COUNT = QUESTIONS.filter(q => q.kind === 'mc').length;
+const TF_STATEMENT_COUNT = QUESTIONS.filter(q => q.kind === 'tf').reduce((n,q)=>n+q.statements.length,0);
+
+const $ = id => document.getElementById(id);
+const state = {
+  index: 0,
+  score: 0,
+  tfCorrect: 0,
+  mcCorrect: 0,
+  answers: [],
+  locked: false
+};
+
+/* Escape content before inserting question text or explanations into HTML. */
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[ch]);
+}
+/* Keep quarter-point scores readable and avoid floating-point noise such as 0.749999. */
+function formatScore(value) {
+  const normalized = Number(value.toFixed(2));
+  return normalized.toLocaleString('vi-VN', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+}
+/* Switch between the welcome, rules, quiz and result screens without reloading the page. */
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(screen => {
+    screen.classList.toggle('active', screen.id === id);
+    screen.classList.remove('is-entering');
+  });
+  const active = $(id);
+  if (active && id !== 'quiz' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    active.classList.add('is-entering');
+    window.setTimeout(() => active.classList.remove('is-entering'), 980);
+  }
+}
+
+let transitionBusy = false;
+function runMetaballTransition(action, sourceElement) {
+  const overlay = $('mythTransition');
+  if (!overlay || matchMedia('(prefers-reduced-motion: reduce)').matches) { action(); return; }
+  if (transitionBusy) return;
+  transitionBusy = true;
+  const rect = sourceElement?.getBoundingClientRect?.();
+  const x = rect ? rect.left + rect.width / 2 : innerWidth / 2;
+  const y = rect ? rect.top + rect.height / 2 : innerHeight / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth-x), Math.max(y, innerHeight-y)) * 1.25;
+  overlay.style.setProperty('--tx', `${x}px`);
+  overlay.style.setProperty('--ty', `${y}px`);
+  overlay.style.setProperty('--scale', String(radius / 6));
+  overlay.classList.remove('clearing');
+  overlay.classList.add('active');
+  window.setTimeout(() => { action(); overlay.classList.add('clearing'); }, 1480);
+  window.setTimeout(() => { overlay.classList.remove('active','clearing'); transitionBusy = false; }, 2260);
+}
+
+
+
+/* Type feedback gradually. Text nodes are appended in small batches to keep layout work bounded. */
+function typeFeedback(target, message) {
+  if (!target) return;
+  const text = String(message);
+  target.textContent = '';
+  target.classList.add('typewriter-copy');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    target.textContent = text;
+    return;
+  }
+  let index = 0;
+  let pending = 0;
+  const step = () => {
+    const char = text[index] || '';
+    const next = Math.min(text.length, index + 1);
+    target.textContent += text.slice(index, next);
+    index = next;
+    if (index < text.length) {
+      const pause = /[.!?;:]/.test(char) ? 155 : /[,，]/.test(char) ? 82 : char === ' ' ? 16 : 27;
+      pending = window.setTimeout(step, pause);
+    }
+  };
+  step();
+}
+
+const praiseLines = ['Chính xác! Bạn đã nhìn ra mối liên hệ mà nhiều người dễ bỏ sót.','Lập luận tốt. Bạn đã phân biệt được dữ kiện và tầng ý nghĩa biểu tượng.','Rất sắc! Cách đọc của bạn bám sát tư liệu, không suy diễn quá mức.','Tốt lắm! Bạn đã nhận ra điểm then chốt trong cấu trúc lập luận.','Chuẩn xác. Đây là kiểu tư duy cần có khi nghiên cứu văn hóa dân gian.'];
+
+let scoreFrame = 0;
+function updateScore() {
+  const output = $('scoreNow');
+  if (!output) return;
+  const from = Number(output.dataset.numericValue || 0);
+  const to = Number(state.score || 0);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  cancelAnimationFrame(scoreFrame);
+  if (reduce || Math.abs(to - from) < 0.0001) {
+    output.textContent = `${formatScore(to)} / 10`;
+    output.dataset.numericValue = String(to);
+    return;
+  }
+  const started = performance.now();
+  const duration = 680;
+  const tick = now => {
+    const t = Math.min(1, (now - started) / duration);
+    const eased = 1 - Math.pow(1 - t, 4);
+    const value = from + (to - from) * eased;
+    output.textContent = `${formatScore(value)} / 10`;
+    output.dataset.numericValue = String(value);
+    if (t < 1) scoreFrame = requestAnimationFrame(tick);
+    else output.dataset.numericValue = String(to);
+  };
+  output.animate([
+    { transform: 'translateY(7px) scale(.94)', opacity: .35, filter: 'blur(3px)' },
+    { transform: 'translateY(-2px) scale(1.055)', opacity: 1, filter: 'blur(0)' },
+    { transform: 'translateY(0) scale(1)', opacity: 1, filter: 'blur(0)' }
+  ], { duration: 620, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  scoreFrame = requestAnimationFrame(tick);
+}
+/* Progress counts completed questions, not partial clicks inside a four-statement TF question. */
+function updateProgress() {
+  const done = state.answers.reduce((count, answer, index) => {
+    if (!answer) return count;
+    const q = QUESTIONS[index];
+    const completed = q.kind === 'tf' ? answer.items.every(Boolean) : true;
+    return count + (completed ? 1 : 0);
+  }, 0);
+  const percent = done / TOTAL_QUESTIONS * 100;
+  const track = $('progressTrack');
+  track.style.setProperty('--progress-pct', `${percent}%`);
+  $('progressBar').style.width = `${percent}%`;
+  $('progressMeteor').style.left = `${percent}%`;
+  track.setAttribute('aria-valuenow', String(done));
+  $('subProgress').textContent = `Đã hoàn thành ${done}/${TOTAL_QUESTIONS} câu`;
+  track.classList.toggle('is-complete', done === TOTAL_QUESTIONS);
+  const previous = Number(track.dataset.completed || 0);
+  if (done > previous && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const meteor = $('progressMeteor');
+    meteor.animate([
+      { transform: 'translate(-50%,-50%) scale(.72)', opacity: .55, filter: 'brightness(1)' },
+      { transform: 'translate(-50%,-50%) scale(1.22)', opacity: 1, filter: 'brightness(1.5)' },
+      { transform: 'translate(-50%,-50%) scale(1)', opacity: 1, filter: 'brightness(1)' }
+    ], { duration: 720, easing: 'cubic-bezier(.18,1.35,.28,1)' });
+  }
+  track.dataset.completed = String(done);
+}
+/* Reset all session state so a restart begins with a clean score and empty answer history. */
+function startQuiz() {
+  state.index = 0; state.score = 0; state.tfCorrect = 0; state.mcCorrect = 0;
+  state.answers = Array(TOTAL_QUESTIONS).fill(null); state.locked = false;
+  updateScore(); updateProgress();
+  runMetaballTransition(() => { showScreen('quiz'); renderQuestion();  }, document.activeElement);
+}
+/* Render one question according to its data type; the question bank remains separate from UI logic. */
+function renderQuestion() {
+  const q = QUESTIONS[state.index];
+  state.locked = false;
+  $('topicTag').textContent = q.kind === 'tf' ? 'ĐÚNG – SAI · TÌNH HUỐNG' : 'NHIỀU LỰA CHỌN · PHÂN TÍCH';
+  $('qCount').innerHTML = `CÂU <span class="count-number">${String(state.index + 1).padStart(2, '0')}</span> / ${TOTAL_QUESTIONS}`;
+  const counterNumber = $('qCount').querySelector('.count-number');
+  if (counterNumber && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    counterNumber.animate([
+      { opacity: 0, transform: 'translateY(8px) scale(.82)', filter: 'blur(4px)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.08)', filter: 'blur(0)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)', filter: 'blur(0)' }
+    ], { duration: 560, easing: 'cubic-bezier(.2,1.4,.32,1)' });
+  }
+  const tfIndex = QUESTIONS.slice(0, state.index + 1).filter(item => item.kind === 'tf').length;
+  const mcIndex = QUESTIONS.slice(0, state.index + 1).filter(item => item.kind === 'mc').length;
+  $('typeHint').textContent = q.kind === 'tf' ? `PHẦN I · CÂU ${tfIndex}/${TF_QUESTION_COUNT} · ĐÚNG – SAI` : `PHẦN II · CÂU ${mcIndex}/${MC_QUESTION_COUNT} · TRẮC NGHIỆM`;
+  $('questionLabel').textContent = q.label;
+  $('questionText').textContent = q.q;
+  $('instructionText').textContent = q.kind === 'tf'
+    ? 'Đánh giá riêng từng nhận định A–D. Sau mỗi lần chọn, hệ thống sẽ hiện đáp án chuẩn và giải thích cho chính nhận định đó.'
+    : 'Chọn một phương án chính xác nhất. Sau khi trả lời, hãy đọc phần phân tích cả bốn phương án để hiểu vì sao các lựa chọn còn lại chưa phù hợp.';
+  $('feedbackArea').innerHTML = '';
+  const body = $('questionBody');
+  body.innerHTML = '';
+  if (q.kind === 'tf') renderTrueFalse(q, body);
+  else renderMultipleChoice(q, body);
+  updateScore();
+  updateProgress();
+  animateQuestionEntry();
+}
+function animateQuestionEntry() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const sequence = [
+    ['.quiz-head', 0], ['.progress', 45], ['.statsline', 85],
+    ['.question-card', 125], ['.instruction', 175]
+  ];
+  sequence.forEach(([selector, delay]) => {
+    const el = document.querySelector(`#quiz ${selector}`);
+    if (!el) return;
+    el.animate([
+      { opacity: 0, transform: 'translateY(17px) scale(.975)', filter: 'blur(5px)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.012)', filter: 'blur(0)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)', filter: 'blur(0)' }
+    ], { duration: 660, delay, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  });
+  const stem = $('questionText');
+  if (stem) stem.animate([
+    { opacity: 0, transform: 'translateY(9px) scale(.988)' },
+    { opacity: 1, transform: 'translateY(-2px) scale(1.014)' },
+    { opacity: 1, transform: 'translateY(0) scale(1)' }
+  ], { duration: 590, delay: 205, easing: 'cubic-bezier(.2,1.38,.32,1)' });
+  document.querySelectorAll('#questionBody .tf-item, #questionBody .mc-option').forEach((el, index) => {
+    el.animate([
+      { opacity: 0, transform: 'translateY(14px) scale(.975)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.012)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)' }
+    ], { duration: 570, delay: 210 + index * 48, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  });
+}
+/* Build four independent A-D rows; the shared delegated click listener handles all of them. */
+function renderTrueFalse(q, container) {
+  q.statements.forEach((statement, statementIndex) => {
+    const row = document.createElement('article');
+    row.className = 'tf-item';
+    row.dataset.statement = String(statementIndex);
+    row.innerHTML = `
+      <div class="tf-copy">
+        <span class="letter" aria-hidden="true">${'ABCD'[statementIndex]}</span>
+        <p class="tf-text">${escapeHTML(statement.text)}</p>
+      </div>
+      <div class="tf-actions" role="group" aria-label="Đánh giá nhận định ${'ABCD'[statementIndex]}">
+        <button type="button" class="choice-btn true" data-value="true">✓ ĐÚNG</button>
+        <button type="button" class="choice-btn false" data-value="false">✕ SAI</button>
+      </div>
+      <div class="statement-feedback" aria-live="polite" hidden></div>`;
+    container.appendChild(row);
+  });
+}
+/* Score each statement once, lock its two buttons, then show the answer and its own explanation. */
+function handleTrueFalseClick(event) {
+  const button = event.target.closest('button[data-value]');
+  if (!button || state.locked) return;
+  const row = button.closest('.tf-item');
+  if (!row || row.dataset.answered === 'true') return;
+  const q = QUESTIONS[state.index];
+  const statementIndex = Number(row.dataset.statement);
+  const statement = q.statements[statementIndex];
+  const chosen = button.dataset.value === 'true';
+  const correct = chosen === statement.answer;
+  const answerRecord = state.answers[state.index] || {kind: 'tf', items: Array(4).fill(null), earned: 0};
+  answerRecord.items[statementIndex] = {chosen, correct, expected: statement.answer};
+  if (correct) {
+    answerRecord.earned += TF_POINTS_PER_STATEMENT;
+    state.score += TF_POINTS_PER_STATEMENT;
+    state.tfCorrect += 1;
+  }
+  state.answers[state.index] = answerRecord;
+  row.dataset.answered = 'true';
+  row.classList.add(correct ? 'answered-correct' : 'answered-wrong');
+  row.querySelectorAll('button').forEach(optionButton => {
+    optionButton.disabled = true;
+    if (optionButton === button) {
+      optionButton.classList.add('selected', correct ? 'correct-pick' : 'wrong-pick');
+    }
+    if (optionButton.dataset.value === String(statement.answer)) {
+      optionButton.classList.add('selected');
+      if (correct) optionButton.classList.add('correct-pick');
+    }
+  });
+  const feedback = row.querySelector('.statement-feedback');
+  feedback.hidden = false;
+  feedback.classList.add(correct ? 'good' : 'bad', 'feedback-enter');
+  feedback.innerHTML = `<strong>${correct ? '✓ BẠN ĐÃ ĐÁNH GIÁ ĐÚNG' : '✕ CHƯA CHÍNH XÁC'} · ĐÁP ÁN: ${statement.answer ? 'ĐÚNG' : 'SAI'}</strong><div class="feedback-intro typewriter-copy"></div>`;
+  typeFeedback(feedback.querySelector('.feedback-intro'), (correct ? praiseLines[Math.floor(Math.random()*praiseLines.length)] + ' ' : 'Chưa chính xác. ') + statement.why);
+  updateScore();
+  updateProgress();
+  const completed = answerRecord.items.every(Boolean);
+  if (completed) showTrueFalseSummary(q, answerRecord);
+}
+/* Show the per-question score only after all four statements have been classified. */
+function showTrueFalseSummary(q, answerRecord) {
+  if ($('tfSummary')) return;
+  const summary = document.createElement('section');
+  summary.id = 'tfSummary';
+  summary.className = 'tf-summary';
+  const correctCount = answerRecord.items.filter(item => item.correct).length;
+  summary.innerHTML = `<h3>ĐÃ HOÀN THÀNH 4/4 NHẬN ĐỊNH</h3>
+    <p>Bạn làm đúng <strong>${correctCount}/4</strong> nhận định, nhận được <strong>${formatScore(answerRecord.earned)} điểm</strong> ở câu này. Hãy đối chiếu lại từng lời giải ở trên trước khi chuyển tiếp.</p>
+    <div class="action-row"><span></span><button class="next" id="nextQuestion" type="button">${state.index === TOTAL_QUESTIONS - 1 ? 'XEM KẾT QUẢ →' : 'CÂU TIẾP THEO →'}</button></div>`;
+  $('questionBody').appendChild(summary);
+  $('nextQuestion').addEventListener('click', nextQuestion, {once: true});
+}
+/* Render four MC options in source order so the answer key and A-D rationales stay aligned. */
+function renderMultipleChoice(q, container) {
+  const options = document.createElement('div');
+  options.className = 'mc-options';
+  q.options.forEach((option, optionIndex) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'mc-option';
+    button.dataset.option = String(optionIndex);
+    button.innerHTML = `<span class="letter" aria-hidden="true">${'ABCD'[optionIndex]}</span><span>${escapeHTML(option.text)}</span>`;
+    options.appendChild(button);
+  });
+  container.appendChild(options);
+  options.addEventListener('click', event => {
+    const button = event.target.closest('button[data-option]');
+    if (!button || state.locked) return;
+    answerMultipleChoice(q, Number(button.dataset.option), options);
+  }, {once: true});
+}
+/* Lock the MC question, award one point at most, and explain all four options immediately. */
+function answerMultipleChoice(q, selectedIndex, optionsContainer) {
+  if (state.locked) return;
+  state.locked = true;
+  const correct = selectedIndex === q.answer;
+  const earned = correct ? MC_POINTS : 0;
+  state.score += earned;
+  if (correct) state.mcCorrect += 1;
+  state.answers[state.index] = {kind: 'mc', selected: selectedIndex, correct, earned};
+  optionsContainer.querySelectorAll('.mc-option').forEach((button, index) => {
+    button.disabled = true;
+    if (index === q.answer) button.classList.add('correct-option');
+    else if (index === selectedIndex) button.classList.add('wrong-option');
+    else button.classList.add('muted-option');
+  });
+  updateScore();
+  updateProgress();
+  const panel = document.createElement('section');
+  panel.className = `feedback ${correct ? 'good' : 'bad'} feedback-enter`;
+  panel.innerHTML = `
+    <h3>${correct ? '✓ CHÍNH XÁC!' : '✕ CHƯA CHÍNH XÁC!'}</h3>
+    <p class="answer-key">ĐÁP ÁN ĐÚNG: ${'ABCD'[q.answer]} · ${earned ? '+0,5 ĐIỂM' : '+0 ĐIỂM'}</p>
+    <p class="feedback-intro">${escapeHTML(q.explanation)}</p>
+    <div class="rationale-list">${q.options.map((option, index) => `
+      <div class="rationale ${index === q.answer ? 'correct-rationale' : ''}">
+        <span class="letter">${'ABCD'[index]}</span>
+        <div><strong>${index === q.answer ? 'Phương án đúng. ' : 'Phương án chưa phù hợp. '}</strong>${escapeHTML(option.rationale)}</div>
+      </div>`).join('')}
+    </div>
+    <div class="action-row"><span></span><button class="next" id="nextQuestion" type="button">${state.index === TOTAL_QUESTIONS - 1 ? 'XEM KẾT QUẢ →' : 'CÂU TIẾP THEO →'}</button></div>`;
+  $('feedbackArea').appendChild(panel);
+  typeFeedback(panel.querySelector('.feedback-intro'), (correct ? praiseLines[Math.floor(Math.random()*praiseLines.length)] + ' ' : 'Hãy đối chiếu lập luận. ') + q.explanation);
+  $('nextQuestion').addEventListener('click', nextQuestion, {once: true});
+}
+/* Navigation is allowed only after the current question has a complete answer record. */
+function nextQuestion() {
+  if (!state.answers[state.index] || transitionBusy) return;
+  runMetaballTransition(() => {
+    if (state.index < TOTAL_QUESTIONS - 1) { state.index += 1; state.locked = false; renderQuestion();  }
+    else finishQuiz();
+  }, document.activeElement);
+}
+/* Aggregate all TF statements and MC questions, then build the complete review. */
+function finishQuiz() {
+  showScreen('result');
+  $('finalScore').textContent = `${formatScore(state.score)}/10`;
+  $('tfCorrect').textContent = `${state.tfCorrect}/${TF_STATEMENT_COUNT}`;
+  $('mcCorrect').textContent = `${state.mcCorrect}/${MC_QUESTION_COUNT}`;
+  const title = state.score >= 9 ? 'Xuất sắc!' : state.score >= 8 ? 'Rất tốt!' : state.score >= 6.5 ? 'Nền tảng vững!' : state.score >= 5 ? 'Có tiến bộ!' : 'Hãy ôn lại từng lời giải!';
+  $('resultCopy').textContent = `${title} Bạn đạt ${formatScore(state.score)} trên 10 điểm. Phần đúng – sai có ${state.tfCorrect}/${TF_STATEMENT_COUNT} nhận định chính xác; phần trắc nghiệm có ${state.mcCorrect}/${MC_QUESTION_COUNT} câu đúng. Hãy xem bảng tổng kết để biết nội dung nào cần củng cố.`;
+  $('reviewList').innerHTML = QUESTIONS.map((q, index) => {
+    const answer = state.answers[index];
+    const correct = q.kind === 'tf' ? answer.items.every(item => item && item.correct) : answer.correct;
+    const summary = q.kind === 'tf'
+      ? `Đúng ${answer.items.filter(item => item.correct).length}/4 nhận định · đáp án chuẩn ${q.statements.map((item, i) => `${'ABCD'[i]}:${item.answer ? 'Đ' : 'S'}`).join(' / ')}`
+      : `Bạn chọn ${'ABCD'[answer.selected]} · đáp án đúng ${'ABCD'[q.answer]}`;
+    return `<div class="review-item ${correct ? '' : 'wrong'}"><strong>${correct ? '✓ ĐẠT' : '✕ ÔN LẠI'}</strong><span>Câu ${String(index + 1).padStart(2, '0')} · ${escapeHTML(q.tag)}</span><small>${escapeHTML(summary)} · ${formatScore(answer.earned)}/${formatScore(q.kind === 'tf' ? 4*TF_POINTS_PER_STATEMENT : MC_POINTS)}đ</small></div>`;
+  }).join('');
+  updateProgress();
+}
+
+// Startup validation: prevents a silent mismatch between the configured exam and UI.
+/* Fail early if the authored question bank no longer matches the 23-question scoring contract. */
+function validateQuestionBank() {
+  if (QUESTIONS.length !== 23) throw new Error('Bộ đề phải có đúng 23 câu.');
+  const trueFalseCount = QUESTIONS.filter(q => q.kind === 'tf').length;
+  const multipleChoiceCount = QUESTIONS.filter(q => q.kind === 'mc').length;
+  if (trueFalseCount !== 13 || multipleChoiceCount !== 10) throw new Error('Bộ đề phải gồm 13 câu đúng–sai và 10 câu trắc nghiệm.');
+  QUESTIONS.forEach((q, index) => {
+    if (q.kind === 'tf' && (!Array.isArray(q.statements) || q.statements.length !== 4 || q.statements.some(st => typeof st.answer !== 'boolean' || !st.why))) throw new Error(`Câu ${index + 1}: dữ liệu đúng–sai không hợp lệ.`);
+    if (q.kind === 'mc' && (!Array.isArray(q.options) || q.options.length !== 4 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3 || q.options.some(o => !o.rationale))) throw new Error(`Câu ${index + 1}: dữ liệu trắc nghiệm không hợp lệ.`);
+  });
+}
+
+validateQuestionBank();
+function markLiquid(el) { if (el && !el.classList.contains('liquid')) el.classList.add('liquid'); }
+document.querySelectorAll('button,.coin,.mc-option,.choice-btn').forEach(markLiquid);
+document.addEventListener('pointerdown', event => {
+  const el = event.target.closest('button,.coin,.mc-option,.choice-btn');
+  if (!el) return;
+  markLiquid(el);
+  const rect = el.getBoundingClientRect();
+  el.style.setProperty('--px', `${((event.clientX-rect.left)/Math.max(1,rect.width))*100}%`);
+  el.style.setProperty('--py', `${((event.clientY-rect.top)/Math.max(1,rect.height))*100}%`);
+  el.classList.add('is-pressed');
+}, {capture:true});
+['pointerup','pointercancel','pointerout'].forEach(type => document.addEventListener(type, event => {
+  const el = event.target.closest?.('.liquid.is-pressed');
+  if (el && (type !== 'pointerout' || !el.contains(event.relatedTarget))) el.classList.remove('is-pressed');
+}, {capture:true}));
+$('questionBody').addEventListener('click', handleTrueFalseClick);
+$('goRules').addEventListener('click', () => showScreen('rules'));
+$('startQuiz').addEventListener('click', startQuiz);
+$('restart').addEventListener('click', startQuiz);
+
+
+/* Keep the intro loader visible for five seconds, then enable the quiz interface. */
+function startInitialLoader() {
+  const loader = $('appLoader');
+  const appRoot = $('appRoot');
+  const fill = $('loaderFill');
+  const percent = $('loaderPercent');
+  const track = $('loaderTrack');
+  const comet = loader.querySelector('.loader-comet');
+  const status = $('loaderStatus');
+  const duration = 5000;
+  const startedAt = Date.now();
+  const timer = window.setInterval(() => {
+    const ratio = Math.min(1, (Date.now() - startedAt) / duration);
+    const value = Math.round(ratio * 100);
+    fill.style.width = `${value}%`;
+    if (comet) comet.style.left = `${value}%`;
+    percent.textContent = `${value}%`;
+    track.setAttribute('aria-valuenow', String(value));
+    if (ratio >= 1) {
+      window.clearInterval(timer);
+      status.textContent = 'THƯ TỊCH ĐÃ SẴN SÀNG';
+      appRoot.inert = false;
+      appRoot.removeAttribute('aria-hidden');
+      loader.classList.add('is-hidden');
+      window.setTimeout(() => loader.remove(), 500);
+    }
+  }, 80);
+}
+startInitialLoader();
+</script>
+</body>
+</html>
