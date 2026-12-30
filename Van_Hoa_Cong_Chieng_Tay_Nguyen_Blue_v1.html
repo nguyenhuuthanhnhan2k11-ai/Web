@@ -1,0 +1,1538 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071b31">
+<meta name="description" content="Thử thách chuyên sâu về Không gian văn hóa cồng chiêng Tây Nguyên.">
+<title>Âm vang đại ngàn · Văn hóa cồng chiêng Tây Nguyên</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#17120b;--surface:#251d11;--surface-2:#352817;--surface-3:#49371e;
+  --text:#fff4d9;--muted:#c4ad80;--teal:#e2b85f;--teal-dark:#352817;
+  --gold:#ffd27a;--green:#72d6a0;--red:#ff7881;--line:#6b512b;
+  --shadow:0 24px 80px rgba(0,0,0,.34);--radius:22px;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg);overflow-x:hidden}
+body{margin:0;min-height:100vh;min-height:100svh;padding:clamp(0px,2vw,24px);display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(circle at 88% 7%,rgba(166,107,39,.20),transparent 28%),radial-gradient(circle at 5% 92%,rgba(122,81,30,.16),transparent 27%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.app{width:min(100%,1480px);min-height:min(900px,calc(100vh - 36px));background:rgba(37,29,17,.96);border:1px solid rgba(196,173,128,.19);border-radius:28px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.topline{height:5px;flex:none;background:linear-gradient(90deg,var(--teal),#f3ca72 45%,var(--gold))}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:21px 28px 12px;border-bottom:1px solid rgba(196,173,128,.09)}
+.brand{font-size:12px;font-weight:950;letter-spacing:.16em;color:var(--teal)}
+.subject{font-size:11px;letter-spacing:.08em;color:var(--muted);text-align:right}
+main{padding:clamp(16px,2.5vw,36px);flex:1;display:flex;flex-direction:column;width:100%;min-width:0}
+.screen{display:none;flex:1;flex-direction:column;width:100%;min-width:0;animation:appear .28s ease both}.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.cover{justify-content:center;padding:16px 10px 28px}
+.cover-grid{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid rgba(226,184,95,.28);border-radius:999px;background:rgba(226,184,95,.08);color:var(--teal);font-size:10px;font-weight:950;letter-spacing:.13em}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 14px rgba(226,184,95,.8)}
+h1{margin:22px 0 12px;font-size:clamp(48px,8vw,88px);line-height:.91;letter-spacing:-.065em}
+h1 span{display:block;color:var(--teal)}
+.lead{max-width:690px;color:#e7d6b5;font-size:clamp(16px,2vw,19px);line-height:1.7;margin:0}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.meta span{border:1px solid var(--line);border-radius:999px;padding:8px 11px;font-size:11px;color:var(--muted);background:rgba(255,255,255,.025)}
+.coin{width:178px;aspect-ratio:1;border-radius:36px;border:1px solid rgba(255,210,122,.25);background:linear-gradient(145deg,#55320e,#2a210f);display:grid;place-items:center;box-shadow:inset 0 1px rgba(255,255,255,.07),0 18px 40px rgba(0,0,0,.22);transform:rotate(3deg)}
+.coin strong{display:block;font-size:74px;line-height:1;text-align:center;color:var(--gold)}.coin small{display:block;margin-top:8px;text-align:center;color:var(--teal);font-weight:950;letter-spacing:.18em;font-size:11px}
+.primary,.start,.next{border:0;border-radius:13px;padding:14px 19px;font-weight:950;transition:transform .18s ease,filter .18s ease}
+.start{margin-top:28px;background:var(--teal);color:var(--teal-dark);box-shadow:0 9px 28px rgba(226,184,95,.15)}
+.primary{background:var(--gold);color:#2a210f}.next{background:var(--teal);color:var(--teal-dark)}
+.start:hover,.primary:hover,.next:hover,.secondary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.rules{justify-content:center}.section-kicker{color:var(--teal);font-size:11px;font-weight:950;letter-spacing:.15em}
+.rule-title{font-size:clamp(27px,4.6vw,43px);line-height:1.05;letter-spacing:-.045em;margin:14px 0 22px}
+.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:24px}
+.rule{border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(69,49,22,.88),rgba(39,29,15,.9));padding:17px;min-height:125px}
+.rule b{display:block;color:var(--gold);font-size:11px;letter-spacing:.12em;margin-bottom:9px}.rule p{margin:0;color:#e7d6b5;font-size:14px;line-height:1.55}
+.quiz{gap:0;min-width:0}.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 14px}
+.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;width:100%;min-width:0;align-items:start}
+.quiz-prompt,.quiz-answer-panel{min-width:0;width:100%}
+.quiz-answer-panel{display:flex;flex-direction:column;gap:0}
+.question-body{display:grid;gap:12px;width:100%;min-width:0}
+#feedbackArea{width:100%;min-width:0}
+.tag{border:1px solid rgba(226,184,95,.25);background:rgba(226,184,95,.08);color:var(--teal);border-radius:999px;padding:8px 12px;font-size:10px;font-weight:950;letter-spacing:.12em}
+.qcount{font-size:12px;color:var(--muted);font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+.progress{height:7px;border-radius:99px;background:#30200e;overflow:hidden;margin-bottom:18px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),#f5d58a,var(--gold));transition:width .28s ease}
+.statsline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 16px;color:var(--muted);font-size:12px}.statsline strong{color:var(--text);font-variant-numeric:tabular-nums}
+.question-card{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(19px,3.4vw,30px);background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(29,20,10,.97));box-shadow:0 15px 38px rgba(0,0,0,.14)}
+.question-label{color:var(--gold);font-size:10px;font-weight:950;letter-spacing:.15em;margin-bottom:13px}.question-stem{margin:0;color:#fff4d9;font-size:clamp(18px,2.5vw,24px);line-height:1.55;font-weight:730;letter-spacing:-.015em}
+.instruction{margin:18px 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
+.question-body{display:grid;gap:12px}
+.tf-item{border:1px solid var(--line);background:rgba(39,29,15,.8);border-radius:16px;padding:15px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:13px;align-items:center}
+.tf-copy{display:flex;gap:12px;align-items:flex-start;min-width:0}.letter{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:rgba(255,210,122,.11);border:1px solid rgba(255,210,122,.2);color:var(--gold);font-size:12px;font-weight:950}.tf-text{margin:2px 0 0;line-height:1.55;color:#f0e1c2;font-size:14px}
+.tf-actions{display:flex;gap:7px}.choice-btn{min-width:82px;padding:10px 11px;border-radius:11px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font-size:12px;font-weight:900;transition:.16s}.choice-btn.true:hover{border-color:rgba(105,230,165,.65);background:rgba(105,230,165,.1)}.choice-btn.false:hover{border-color:rgba(255,120,129,.65);background:rgba(255,120,129,.1)}
+.tf-item.answered-correct{border-color:rgba(105,230,165,.37)}.tf-item.answered-wrong{border-color:rgba(255,120,129,.4)}.tf-item .choice-btn.selected{opacity:1}.tf-item .choice-btn:disabled{cursor:default;opacity:.35}.tf-item .choice-btn.selected.correct-pick{border-color:rgba(105,230,165,.65);background:rgba(105,230,165,.12);color:var(--green);opacity:1}.tf-item .choice-btn.selected.wrong-pick{border-color:rgba(255,120,129,.6);background:rgba(255,120,129,.12);color:var(--red);opacity:1}
+.statement-feedback{grid-column:1/-1;margin:0 0 0 42px;padding:12px 13px;border-radius:12px;background:rgba(255,255,255,.035);border-left:3px solid var(--line);color:#e7d6b5;font-size:13px;line-height:1.6}.statement-feedback.good{border-left-color:var(--green)}.statement-feedback.bad{border-left-color:var(--red)}.statement-feedback strong{display:block;margin-bottom:4px;color:var(--text);font-size:11px;letter-spacing:.06em}
+.tf-summary{border:1px solid rgba(226,184,95,.27);background:rgba(226,184,95,.07);padding:17px;border-radius:16px}.tf-summary h3{font-size:15px;margin:0 0 7px;color:var(--teal)}.tf-summary p{margin:0;color:#e7d6b5;font-size:13px;line-height:1.6}
+.mc-options{display:grid;grid-template-columns:1fr 1fr;gap:11px}.mc-option{min-height:72px;text-align:left;display:flex;gap:12px;align-items:flex-start;padding:15px;border:1px solid var(--line);border-radius:15px;background:rgba(39,29,15,.88);color:#fff4d9;line-height:1.5;font-size:14px;transition:transform .16s,border-color .16s,background .16s}.mc-option:hover:not(:disabled){transform:translateY(-2px);border-color:rgba(226,184,95,.6);background:rgba(91,63,27,.55)}.mc-option:disabled{cursor:default}.mc-option .letter{width:28px;height:28px}.mc-option.correct-option{border-color:rgba(105,230,165,.6);background:rgba(105,230,165,.1)}.mc-option.wrong-option{border-color:rgba(255,120,129,.55);background:rgba(255,120,129,.08)}.mc-option.muted-option{opacity:.55}
+.feedback{border:1px solid var(--line);border-radius:18px;background:rgba(37,29,17,.94);padding:19px;margin-top:16px}.feedback.good{border-color:rgba(105,230,165,.36)}.feedback.bad{border-color:rgba(255,120,129,.38)}.feedback h3{font-size:19px;margin:0 0 6px}.feedback.good h3{color:var(--green)}.feedback.bad h3{color:var(--red)}.answer-key{font-size:11px;color:var(--gold);font-weight:950;letter-spacing:.08em;margin:0 0 12px}.feedback-intro{color:#f0e1c2;font-size:14px;line-height:1.65;margin:0 0 13px}.rationale-list{display:grid;gap:8px}.rationale{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:10px 11px;border-radius:12px;background:rgba(255,255,255,.035);color:#e7d6b5;font-size:13px;line-height:1.58}.rationale .letter{width:27px;height:27px}.rationale.correct-rationale{border:1px solid rgba(105,230,165,.28)}.rationale strong{color:var(--text)}
+.action-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.secondary{border:1px solid var(--line);border-radius:12px;background:var(--surface-2);color:#f0e1c2;padding:12px 15px;font-weight:850;transition:.18s}
+.quiz-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(196,173,128,.1);color:var(--muted);font-size:11px}
+.result{justify-content:center}.result-title{margin:14px 0 8px;font-size:clamp(38px,7vw,62px);letter-spacing:-.055em;line-height:1}.result-title span{color:var(--teal)}.result-copy{max-width:760px;color:#e7d6b5;line-height:1.65}
+.score-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.stat{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:15px}.stat strong{display:block;color:var(--teal);font-size:27px;font-variant-numeric:tabular-nums}.stat span{display:block;margin-top:4px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.1em}
+.review{display:grid;gap:9px;margin-top:18px}.review-title{font-size:16px;margin:12px 0 0}.review-item{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:12px;color:#e7d6b5}.review-item strong{color:var(--green)}.review-item.wrong strong{color:var(--red)}.review-item small{color:var(--muted)}
+.source{margin-top:auto;padding-top:22px;color:#b09a72;font-size:10px;line-height:1.6}.source-notes{margin-top:10px;color:#cbb88f;font-size:11px;line-height:1.6}.source-notes summary{cursor:pointer;color:#e7bf70;font-weight:900;letter-spacing:.08em}.source-notes ul{padding-left:18px}.source-notes a{color:#f1d18a}
+[hidden]{display:none!important}
+/* Landscape/tablet/desktop: keep the long situation on the left and answers on the right. */
+@media (min-width:760px) and (orientation:landscape){
+  .quiz-layout{grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:clamp(18px,2.2vw,30px)}
+  .question-card{height:auto}
+  .tf-item{grid-template-columns:minmax(0,1fr) auto}
+}
+@media (min-width:1180px) and (orientation:landscape){
+  .quiz-layout{grid-template-columns:minmax(340px,.72fr) minmax(0,1.28fr);gap:30px}
+  .question-stem{font-size:clamp(21px,1.65vw,28px)}
+}
+@media(max-width:759px){
+  body{padding:0;place-items:stretch}
+  .app{width:100%;min-height:100vh;min-height:100svh;border:0;border-radius:0}
+  header{padding:16px 18px 11px;gap:10px}
+  .brand{font-size:11px;letter-spacing:.12em}
+  .subject{max-width:52%;font-size:10px;line-height:1.45}
+  main{padding:clamp(15px,4vw,22px)}
+  .cover-grid{grid-template-columns:1fr;gap:12px}
+  .coin{width:112px;border-radius:25px;margin-top:14px}
+  .coin strong{font-size:48px}
+  .cover{padding:12px 2px 20px}
+  .rule-grid{grid-template-columns:1fr}
+  .rule{min-height:0}
+  .quiz-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+  .tf-item{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tf-actions{display:flex;padding-left:0;width:100%}
+  .tf-actions .choice-btn{flex:1;min-height:44px}
+  .statement-feedback{margin-left:0}
+  .mc-options{grid-template-columns:1fr}
+  .score-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .review-item{grid-template-columns:65px minmax(0,1fr)}
+  .review-item small{grid-column:2}
+  .question-card{padding:clamp(16px,4vw,22px)}
+  .question-stem{font-size:clamp(18px,4.8vw,22px);line-height:1.5;overflow-wrap:anywhere}
+  .quiz-head{align-items:center}
+  .quiz-foot{align-items:flex-start}
+  .source{padding-top:18px}
+}
+@media(max-width:380px){
+  header{padding-inline:14px}
+  main{padding:14px}
+  .tag{font-size:9px;padding:7px 9px}
+  .qcount{font-size:11px}
+  .choice-btn{font-size:11px;padding:10px 7px}
+  .statsline{font-size:11px}
+  .review-item{grid-template-columns:1fr;gap:5px}
+  .review-item small{grid-column:1}
+}
+@media (max-height:520px) and (orientation:landscape){
+  body{padding:0;place-items:stretch}
+  .app{width:100%;min-height:100vh;min-height:100svh;border-radius:0}
+  header{padding:10px 18px 8px}
+  main{padding:12px 18px}
+  .quiz-head{margin-bottom:8px}
+  .progress{margin-bottom:10px}
+  .statsline{margin-bottom:10px}
+  .question-card{padding:15px}
+  .instruction{margin:10px 0}
+  .tf-item{padding:10px}
+  .quiz-foot{margin-top:10px;padding-top:8px}
+}
+
+/* Five-second, lightweight first-load screen. Only opacity/transform are animated. */
+.app-loader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));background:radial-gradient(circle at 50% 20%,rgba(226,184,95,.15),transparent 38%),radial-gradient(circle at 85% 90%,rgba(255,210,122,.10),transparent 32%),#17120b;opacity:1;visibility:visible;transition:opacity .45s ease,visibility .45s ease}
+.app-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-card{width:min(100%,480px);padding:clamp(24px,5vw,42px);border:1px solid rgba(196,173,128,.18);border-radius:26px;background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(29,20,10,.98));box-shadow:0 24px 80px rgba(0,0,0,.4);text-align:center}
+.loader-emblem{width:70px;height:70px;margin:0 auto 20px;display:grid;place-items:center;border-radius:22px;border:1px solid rgba(255,210,122,.36);background:linear-gradient(145deg,#73501e,#30200e);color:var(--gold);font-size:36px;font-weight:950;box-shadow:0 12px 34px rgba(0,0,0,.2);animation:loaderFloat 1.8s ease-in-out infinite}
+.loader-kicker{color:var(--teal);font-size:10px;font-weight:950;letter-spacing:.15em;line-height:1.6}
+.loader-title{margin-top:10px;color:var(--text);font-size:clamp(30px,7vw,46px);font-weight:950;letter-spacing:-.055em;line-height:1.05}
+.loader-title span{color:var(--teal)}
+.loader-caption{margin:13px 0 22px;color:var(--muted);font-size:14px;line-height:1.5}
+.loader-track{height:9px;width:100%;overflow:hidden;border-radius:99px;background:#49371e;border:1px solid rgba(255,255,255,.06)}
+.loader-track span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--teal),#f5d58a,var(--gold));box-shadow:0 0 18px rgba(226,184,95,.32);transition:width .12s linear}
+.loader-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;color:#c4ad80;font-size:10px;font-weight:900;letter-spacing:.1em}
+.loader-meta strong{color:var(--gold);font-size:13px;font-variant-numeric:tabular-nums}
+.loader-note{margin-top:24px;color:#b09a72;font-size:9px;font-weight:900;letter-spacing:.17em}
+@keyframes loaderFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* RESPONSIVE PATCH · portrait-safe, landscape-first, desktop-wide. */
+html, body { width:100%; max-width:100%; }
+body { overflow-x:clip; }
+.app, main, .screen, .quiz-layout, .quiz-prompt, .quiz-answer-panel,
+.question-card, .question-body, #feedbackArea, .tf-item, .tf-copy,
+.mc-options, .feedback, .review { min-width:0; max-width:100%; }
+.quiz-layout { grid-template-columns:minmax(0,1fr); }
+.question-stem, .tf-text, .mc-option, .feedback, .rationale,
+.instruction, .source { overflow-wrap:anywhere; word-break:normal; }
+.orientation-hint {
+  display:none; align-items:flex-start; gap:9px; margin:0 0 12px;
+  padding:10px 12px; border:1px solid rgba(226,184,95,.22);
+  border-radius:12px; background:rgba(226,184,95,.06);
+  color:#c4ad80; font-size:11px; line-height:1.5;
+}
+.orientation-hint span { flex:none; color:var(--teal); font-size:17px; line-height:1; }
+
+/* On touch devices in portrait, never let a desktop-site viewport force two narrow columns. */
+@media (pointer:coarse) and (orientation:portrait) {
+  body { display:block; padding:0; }
+  .app { width:100%; min-height:100vh; min-height:100svh; margin:0; border:0; border-radius:0; }
+  .quiz-layout { display:grid; grid-template-columns:minmax(0,1fr) !important; gap:14px; }
+  .quiz-prompt, .quiz-answer-panel { width:100%; }
+  .question-card { width:100%; padding:clamp(16px,4vw,24px); }
+  .question-stem { font-size:clamp(18px,3.2vw,24px); line-height:1.52; }
+  .tf-item { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .tf-actions { width:100%; }
+  .tf-actions .choice-btn { flex:1; min-height:44px; }
+  .statement-feedback { margin-left:0; }
+  .mc-options { grid-template-columns:minmax(0,1fr); }
+  .orientation-hint { display:flex; }
+}
+
+/* Phone held horizontally: scenario left, answers right, both columns allowed to shrink safely. */
+@media (pointer:coarse) and (orientation:landscape) and (min-width:600px) {
+  body { padding:0; display:block; }
+  .app { width:100%; min-height:100vh; min-height:100svh; margin:0; border:0; border-radius:0; }
+  .quiz-layout { grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr) !important; gap:clamp(12px,2vw,22px); }
+  .question-stem { font-size:clamp(16px,2.1vw,22px); }
+  .tf-item { grid-template-columns:minmax(0,1fr) auto; gap:9px; }
+  .choice-btn { min-width:64px; }
+  .mc-options { grid-template-columns:minmax(0,1fr); }
+  .orientation-hint { display:none; }
+}
+
+/* Laptop and desktop: balanced horizontal composition with readable minimum columns. */
+@media (min-width:900px) and (orientation:landscape) {
+  body { padding:clamp(10px,1.5vw,24px); }
+  .app { width:min(100%,1480px); min-height:min(920px,calc(100svh - 2 * clamp(10px,1.5vw,24px))); }
+  .quiz-layout { grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr) !important; gap:clamp(18px,2.4vw,34px); }
+  .question-stem { font-size:clamp(20px,1.7vw,28px); }
+  .mc-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+/* Horizontal loader on wide screens; portrait phones retain a compact vertical loader. */
+@media (min-width:620px) and (orientation:landscape) {
+  .loader-card { display:grid; grid-template-columns:82px minmax(0,1fr); column-gap:22px; row-gap:0; width:min(100%,680px); text-align:left; align-items:center; }
+  .loader-emblem { grid-column:1; grid-row:1 / span 5; width:70px; height:70px; margin:0; }
+  .loader-kicker, .loader-title, .loader-caption, .loader-track, .loader-meta, .loader-note { grid-column:2; }
+  .loader-title { font-size:clamp(32px,4vw,46px); }
+  .loader-caption { margin:10px 0 16px; }
+  .loader-meta { margin-top:10px; }
+  .loader-note { margin-top:15px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .app-loader, .loader-emblem, .screen, .progress span { animation:none !important; transition:none !important; }
+}
+
+
+/* ANCIENT GOLD THEME · keep the original responsive layout and reduced-motion contract. */
+:root{color-scheme:dark;--bg:#17120b;--surface:#251d11;--surface-2:#352817;--surface-3:#49371e;--text:#fff4d9;--muted:#c4ad80;--teal:#e2b85f;--teal-dark:#2b1c08;--gold:#f3ca72;--green:#72d6a0;--red:#e77c70;--line:#6b512b;--shadow:0 26px 90px rgba(0,0,0,.52)}
+body{background:radial-gradient(ellipse at 75% 8%,rgba(176,124,39,.22),transparent 34%),radial-gradient(ellipse at 12% 92%,rgba(104,63,20,.28),transparent 36%),#17120b}
+.app{background:rgba(30,22,12,.97);border-color:rgba(231,190,105,.28)}
+.topline{background:linear-gradient(90deg,#6f4718,#e0b45a,#fff0b3,#a86e23)}
+.brand,.section-kicker,.loader-kicker{color:#f0c66e}
+.eyebrow,.tag{border-color:rgba(230,186,94,.38);background:rgba(226,184,95,.1);color:#f2cb79}
+.dot{background:#e8bc63;box-shadow:0 0 14px rgba(232,188,99,.75)}
+h1 span,.loader-title span{color:#e8bb63}
+.coin{border-color:rgba(238,195,102,.4);background:radial-gradient(circle at 35% 28%,#73501e,#2c1d0c 72%);box-shadow:inset 0 1px rgba(255,255,255,.12),0 20px 55px rgba(0,0,0,.45)}
+.coin strong{color:#f8d88e;text-shadow:0 3px 22px rgba(245,192,91,.28)}
+.start{background:linear-gradient(135deg,#f7d98f,#c18a38);color:#2a1a08;box-shadow:0 10px 30px rgba(207,151,60,.22)}
+.primary,.next{background:linear-gradient(135deg,#f6d78b,#c18b3c);color:#2b1c08}
+.question-card,.rule{background:linear-gradient(145deg,rgba(69,49,22,.94),rgba(39,28,13,.98));border-color:rgba(224,182,94,.28)}
+.tf-item,.feedback,.mc-option,.stat,.review-item{background:rgba(39,29,15,.9);border-color:rgba(201,158,78,.25)}
+.letter{background:rgba(229,185,93,.12);border-color:rgba(229,185,93,.28);color:#f0ca79}
+.progress{background:#49371e}.progress span{background:linear-gradient(90deg,#9d6827,#f1ca75,#fff0b6)}
+.choice-btn,.secondary{background:#3a2b17;border-color:#73572c;color:#fff0cf}
+.loader-emblem{background:linear-gradient(145deg,#74501f,#2c1d0c);border-color:rgba(242,201,113,.55);color:#f5d58a}
+.loader-card{background:linear-gradient(145deg,rgba(70,49,21,.97),rgba(29,20,10,.99));border-color:rgba(230,188,104,.3)}
+.loader-track{background:#4b371b}.loader-track span{background:linear-gradient(90deg,#9d6827,#f1ca75,#fff0b6)}
+/* Press / hold: spring-like liquid response without continuous layout work. */
+button,.coin,.tf-item,.mc-option{ -webkit-tap-highlight-color:transparent; }
+.liquid{position:relative;isolation:isolate;overflow:hidden;transform:translateZ(0);transition:transform .34s cubic-bezier(.2,1.55,.35,1),box-shadow .3s ease,filter .25s ease}
+.liquid::after{content:"";position:absolute;inset:-35%;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.4),rgba(255,255,255,.08) 18%,transparent 42%);transition:opacity .22s ease;z-index:-1}
+.liquid:active,.liquid.is-pressed{transform:scale(1.045);filter:brightness(1.12);box-shadow:0 12px 32px rgba(235,190,98,.2)}
+.liquid:active::after,.liquid.is-pressed::after{opacity:1}
+/* Full-screen radial reveal: dark blurred surroundings clear as the gold reveal expands. */
+.myth-transition{position:fixed;inset:0;z-index:12000;pointer-events:none;visibility:hidden;overflow:hidden;--tx:50vw;--ty:50vh;--r:0px}
+.myth-transition.active{visibility:visible}
+.myth-transition .veil{position:absolute;inset:-24px;background:rgba(34,31,26,.84);backdrop-filter:blur(22px) saturate(.55);-webkit-backdrop-filter:blur(22px) saturate(.55);opacity:0;transition:opacity 1.05s cubic-bezier(.22,.72,.22,1)}
+.myth-transition .reveal{position:absolute;left:var(--tx);top:var(--ty);width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%) scale(.01);background:radial-gradient(circle at 34% 28%,#fff0b9 0,#f0ca78 30%,#a66b27 73%,#55320e 100%);box-shadow:0 0 0 2px rgba(255,229,163,.5),0 0 70px rgba(234,183,88,.42);will-change:transform}
+.myth-transition.active .veil{opacity:1}
+.myth-transition.active .reveal{animation:mythExpand 1.48s cubic-bezier(.22,.72,.18,1) forwards}
+.myth-transition.clearing .veil{opacity:0;transition:opacity .78s cubic-bezier(.22,.72,.22,1)}
+@keyframes mythExpand{0%{transform:translate(-50%,-50%) scale(.01);border-radius:50%}42%{transform:translate(-50%,-50%) scale(calc(var(--scale)*.56));border-radius:47%}76%{transform:translate(-50%,-50%) scale(calc(var(--scale)*.94));border-radius:49%}92%{transform:translate(-50%,-50%) scale(calc(var(--scale)*1.015));border-radius:48%}100%{transform:translate(-50%,-50%) scale(var(--scale));border-radius:50%}}
+
+
+
+/* DYNAMIC MOTION-INSPIRED GLASS: translucent surface, rim light, spring press and soft blur. */
+button,.coin,.mc-option,.choice-btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.liquid{
+  position:relative;isolation:isolate;overflow:hidden;transform:translateZ(0);
+  border:1px solid rgba(255,239,199,.25)!important;
+  background:linear-gradient(145deg,rgba(255,248,228,.15),rgba(124,87,34,.12))!important;
+  -webkit-backdrop-filter:blur(17px) saturate(1.28);
+  backdrop-filter:blur(17px) saturate(1.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 -1px 0 rgba(116,76,27,.18),0 7px 22px rgba(0,0,0,.16);
+  transition:transform .48s cubic-bezier(.2,1.35,.3,1),box-shadow .38s ease,border-color .3s ease,filter .3s ease,background .3s ease;
+  will-change:transform;
+}
+.liquid::before{
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:0;
+  background:linear-gradient(125deg,rgba(255,255,255,.23),transparent 34%,rgba(246,203,119,.08) 72%,rgba(255,255,255,.12));
+  opacity:.72;transition:opacity .3s ease;
+}
+.liquid::after{
+  content:"";position:absolute;inset:-45%;pointer-events:none;z-index:0;opacity:0;
+  background:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.48),rgba(255,224,160,.15) 18%,transparent 48%);
+  transition:opacity .35s ease;
+}
+.liquid>*{position:relative;z-index:1}
+.liquid:hover{border-color:rgba(255,231,178,.48)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 26px rgba(0,0,0,.22)}
+.liquid:active,.liquid.is-pressed{
+  transform:scale(1.055);
+  filter:brightness(1.09) saturate(1.08);
+  border-color:rgba(255,244,214,.62)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 14px 34px rgba(0,0,0,.27),0 0 0 3px rgba(230,185,91,.10);
+}
+.liquid:active::before,.liquid.is-pressed::before{opacity:1}
+.liquid:active::after,.liquid.is-pressed::after{opacity:1}
+.choice-btn.selected,.mc-option.correct-option,.mc-option.wrong-option{backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35)}
+.choice-btn.correct-pick,.mc-option.correct-option{
+  background:linear-gradient(135deg,rgba(45,142,82,.62),rgba(22,91,52,.46))!important;
+  border-color:rgba(135,242,170,.72)!important;color:#edfff2!important;
+}
+.choice-btn.wrong-pick,.mc-option.wrong-option{
+  background:linear-gradient(135deg,rgba(166,58,49,.62),rgba(105,35,31,.46))!important;
+  border-color:rgba(255,153,143,.72)!important;color:#fff1ee!important;
+}
+
+/* Feedback grows with its typewriter text; green for correct and red for incorrect. */
+.statement-feedback,.feedback-intro{
+  width:fit-content;max-width:100%;min-width:min(100%,180px);
+  padding:12px 14px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.14);
+  -webkit-backdrop-filter:blur(18px) saturate(1.25);
+  backdrop-filter:blur(18px) saturate(1.25);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 24px rgba(0,0,0,.14);
+  overflow-wrap:anywhere;
+}
+.statement-feedback.good,.feedback.good .feedback-intro{
+  color:#e5ffed;background:linear-gradient(135deg,rgba(35,128,76,.48),rgba(20,77,49,.35));
+  border-color:rgba(123,235,164,.42);
+}
+.statement-feedback.bad,.feedback.bad .feedback-intro{
+  color:#fff0ed;background:linear-gradient(135deg,rgba(153,55,48,.48),rgba(93,31,29,.36));
+  border-color:rgba(255,143,132,.42);
+}
+.feedback-intro{line-height:1.72;margin:0 0 13px}
+.feedback.good,.feedback.bad{background:rgba(40,30,17,.76);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2)}
+.typewriter-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(hover:none){.liquid:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 7px 22px rgba(0,0,0,.16)}}
+@media(prefers-reduced-motion:reduce){.myth-transition,.liquid,.feedback-intro,.statement-feedback{animation:none!important;transition:none!important}.myth-transition{display:none}}
+
+
+
+/* ================================================================
+   ANCIENT GOLD / CELESTIAL ARCHIVE — V3 VISUAL + MOTION SYSTEM
+   CSS-only decoration; animation work stays on transform and opacity.
+   ================================================================ */
+:root{
+  --bg:#100b06;--surface:#1d150b;--surface-2:#302211;--surface-3:#4a3417;
+  --text:#fff5df;--muted:#cbb58b;--teal:#e7bd67;--teal-dark:#281a08;
+  --gold:#ffe2a0;--line:rgba(224,184,105,.32);
+  --shadow:0 28px 100px rgba(0,0,0,.56);
+}
+html,body{background-color:#100b06}
+body{
+  background:
+    radial-gradient(ellipse at 50% -12%,rgba(192,135,48,.20),transparent 43%),
+    radial-gradient(ellipse at 100% 58%,rgba(113,67,20,.14),transparent 34%),
+    radial-gradient(ellipse at 0% 100%,rgba(87,52,15,.18),transparent 40%),#100b06;
+}
+.app{
+  background:linear-gradient(155deg,rgba(36,25,12,.985),rgba(19,13,7,.99));
+  border:1px solid rgba(224,184,105,.32);
+  box-shadow:0 30px 110px rgba(0,0,0,.58),inset 0 1px rgba(255,238,195,.08);
+}
+.topline{height:4px;background:linear-gradient(90deg,#704719 0%,#c18a39 23%,#fff0ba 50%,#c18a39 77%,#704719 100%);box-shadow:0 1px 18px rgba(236,190,102,.2)}
+header{padding:19px clamp(18px,3vw,34px) 15px;background:linear-gradient(180deg,rgba(255,225,160,.035),transparent);border-bottom-color:rgba(225,186,111,.13)}
+.brand{display:flex;align-items:center;gap:10px;color:#f6d38b}
+.brand::before{content:"✦";display:grid;place-items:center;width:24px;height:24px;border:1px solid rgba(242,203,126,.42);border-radius:8px;color:#ffe2a0;background:linear-gradient(145deg,rgba(242,198,111,.2),rgba(104,67,22,.12));box-shadow:0 0 18px rgba(234,185,90,.12)}
+.subject{color:#bda77d;line-height:1.55}
+main{padding:clamp(18px,3vw,42px)}
+.screen{animation:none}
+.screen.is-entering>*{animation:archiveMaterialize .72s cubic-bezier(.2,1.3,.32,1) both}
+.screen.is-entering>*:nth-child(1){animation-delay:0ms}
+.screen.is-entering>*:nth-child(2){animation-delay:65ms}
+.screen.is-entering>*:nth-child(3){animation-delay:120ms}
+.screen.is-entering>*:nth-child(4){animation-delay:175ms}
+@keyframes archiveMaterialize{
+  0%{opacity:0;transform:translateY(19px) scale(.955);filter:blur(6px)}
+  72%{opacity:1;transform:translateY(-2px) scale(1.012);filter:blur(0)}
+  100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+.cover{position:relative;isolation:isolate}
+.cover::before{content:"";position:absolute;z-index:-1;right:4%;top:12%;width:min(36vw,420px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(236,193,108,.11);box-shadow:0 0 0 22px rgba(236,193,108,.018),0 0 0 54px rgba(236,193,108,.014),inset 0 0 70px rgba(236,193,108,.045);pointer-events:none}
+.eyebrow,.tag{background:linear-gradient(120deg,rgba(243,202,119,.13),rgba(110,71,24,.1));border-color:rgba(241,202,124,.38);color:#f4d18b;box-shadow:inset 0 1px rgba(255,255,255,.09)}
+.dot{background:#ffe0a0;box-shadow:0 0 12px rgba(255,211,127,.95),0 0 24px rgba(240,181,75,.5)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,8.3vw,94px);letter-spacing:-.055em;text-shadow:0 10px 38px rgba(0,0,0,.22)}
+h1 span{color:#e7b85e;text-shadow:0 0 36px rgba(226,176,81,.12)}
+.lead{color:#dfcfad;max-width:760px;line-height:1.76}
+.meta span{background:linear-gradient(145deg,rgba(255,233,184,.055),rgba(111,75,28,.08));border-color:rgba(218,174,91,.26);color:#cdb88d}
+.coin{position:relative;background:radial-gradient(circle at 34% 25%,#76501d,#38230d 57%,#1e1409 100%);border-color:rgba(244,203,123,.5);box-shadow:inset 0 1px rgba(255,255,255,.22),inset 0 -18px 40px rgba(0,0,0,.22),0 24px 65px rgba(0,0,0,.42),0 0 48px rgba(221,169,75,.1)}
+.coin::before,.coin::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,225,160,.24);border-radius:28px;pointer-events:none}
+.coin::after{inset:20px;border-color:rgba(255,225,160,.13);border-radius:22px}
+.coin strong{font-family:Georgia,serif;color:#ffe3a2;text-shadow:0 0 26px rgba(255,207,117,.45)}
+.coin small{color:#e9bd68}
+.start,.primary,.next{
+  position:relative;overflow:hidden;border:1px solid rgba(255,238,194,.48);
+  background:linear-gradient(120deg,#ffe5a2 0%,#e5b65d 48%,#b87d2b 100%);
+  color:#2b1b08;box-shadow:inset 0 1px rgba(255,255,255,.48),0 10px 32px rgba(189,132,46,.22);
+  letter-spacing:.015em;
+}
+.start::after,.primary::after,.next::after{content:"";position:absolute;top:-80%;left:-35%;width:24%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);opacity:0;transition:transform .7s ease,opacity .3s ease}
+.start:hover::after,.primary:hover::after,.next:hover::after{opacity:1;transform:translateX(520%) rotate(25deg)}
+.rule{background:linear-gradient(145deg,rgba(80,56,23,.76),rgba(30,21,11,.92));border-color:rgba(221,179,97,.25);box-shadow:inset 0 1px rgba(255,255,255,.045),0 10px 30px rgba(0,0,0,.12)}
+.rule b{color:#f2cf86}
+.quiz-head{margin-bottom:13px}
+.qcount{padding:8px 11px;border:1px solid rgba(225,184,102,.23);border-radius:999px;background:rgba(255,228,175,.045);color:#ddc697;letter-spacing:.04em}
+.count-number{display:inline-block;color:#ffe2a0;font-variant-numeric:tabular-nums}
+.progress{
+  position:relative;height:11px;margin:2px 10px 18px;border-radius:999px;overflow:visible;
+  background:linear-gradient(180deg,rgba(255,239,205,.12),rgba(20,13,6,.7));
+  border:1px solid rgba(228,187,108,.26);box-shadow:inset 0 2px 5px rgba(0,0,0,.55),0 1px rgba(255,255,255,.04);
+  isolation:isolate;
+}
+.progress::before{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(4.3478% - 1px),rgba(255,229,174,.13) calc(4.3478% - 1px),rgba(255,229,174,.13) 4.3478%);pointer-events:none;z-index:2;opacity:.38}
+.progress > .progress-meteor{display:block;width:auto;height:auto;background:none;border:0;box-shadow:none}
+.progress > .progress-toggle{display:grid;width:23px;height:23px;background:radial-gradient(circle at 34% 25%,#fff8dc,#f0c66e 48%,#9e651e 100%);border:1px solid rgba(255,242,204,.9);box-shadow:0 0 0 3px rgba(230,184,95,.12),0 2px 10px rgba(0,0,0,.42),0 0 18px rgba(255,214,127,.52)}
+.progress > .progress-fill{display:block;position:absolute;left:0;top:0;height:100%;width:0;background:linear-gradient(90deg,#8f5b20 0%,#d69d43 32%,#f5d17e 72%,#fff0b8 100%);}border-radius:inherit;background:linear-gradient(90deg,#8f5b20 0%,#d69d43 32%,#f5d17e 72%,#fff0b8 100%);box-shadow:0 0 14px rgba(240,190,94,.55),0 0 28px rgba(218,156,58,.2);transition:width .95s cubic-bezier(.18,1.2,.28,1);z-index:1;overflow:hidden}
+.progress-fill::after{content:"";position:absolute;inset:-60% -20%;background:linear-gradient(90deg,transparent 35%,rgba(255,255,255,.78) 50%,transparent 65%);transform:translateX(-120%);animation:progressShimmer 2.6s ease-in-out infinite}
+@keyframes progressShimmer{0%,20%{transform:translateX(-120%)}78%,100%{transform:translateX(120%)}}
+.progress-meteor{position:absolute;z-index:4;left:0;top:50%;transform:translate(-50%,-50%);font-size:18px;line-height:1;color:#fff3c6;text-shadow:0 0 7px #fff,0 0 16px #f5c66f,0 0 28px #d18d2d;pointer-events:none;transition:left .95s cubic-bezier(.18,1.2,.28,1)}
+.progress-meteor::after{content:"";position:absolute;right:65%;top:50%;width:28px;height:2px;transform:translateY(-50%) rotate(-10deg);transform-origin:right center;background:linear-gradient(90deg,transparent,rgba(255,222,150,.9));filter:blur(.4px)}
+.progress-toggle{position:absolute;z-index:5;left:0;top:50%;width:23px;height:23px;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,242,204,.9);background:radial-gradient(circle at 34% 25%,#fff8dc,#f0c66e 48%,#9e651e 100%);box-shadow:0 0 0 3px rgba(230,184,95,.12),0 2px 10px rgba(0,0,0,.42),0 0 18px rgba(255,214,127,.52);transition:left .95s cubic-bezier(.18,1.2,.28,1),box-shadow .4s ease;pointer-events:none}
+.progress-toggle i{width:6px;height:6px;border-radius:50%;background:#805018;box-shadow:0 0 0 2px rgba(255,248,220,.5)}
+.progress.is-complete .progress-toggle{box-shadow:0 0 0 5px rgba(255,224,153,.16),0 0 28px rgba(255,212,123,.9);animation:completeOrb 1.2s cubic-bezier(.2,1.35,.32,1) both}
+.progress.is-complete .progress-meteor{color:#fff9df;text-shadow:0 0 10px white,0 0 24px #ffd77e,0 0 40px #d28c2b}
+@keyframes completeOrb{0%{transform:translate(-50%,-50%) scale(1)}45%{transform:translate(-50%,-50%) scale(1.5)}100%{transform:translate(-50%,-50%) scale(1)}}
+.statsline{align-items:center;margin-bottom:18px;color:#cbb58b}
+.score-chip{position:relative;display:inline-flex;align-items:center;gap:9px;padding:7px 12px 7px 11px;border:1px solid rgba(235,193,111,.28);border-radius:999px;background:linear-gradient(135deg,rgba(255,237,195,.09),rgba(94,61,20,.13));box-shadow:inset 0 1px rgba(255,255,255,.08),0 5px 18px rgba(0,0,0,.16)}
+.score-label{font-size:9px;font-weight:950;letter-spacing:.13em;color:#c9ae79}
+.score-chip strong{color:#ffe4a6;font-size:14px;letter-spacing:.015em;text-shadow:0 0 14px rgba(255,213,133,.16)}
+.score-spark{font-size:11px;color:#f5cf82;text-shadow:0 0 10px rgba(255,220,150,.6)}
+.question-card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(77,53,22,.94),rgba(31,21,10,.98));border-color:rgba(231,190,106,.34);box-shadow:inset 0 1px rgba(255,240,202,.075),0 18px 48px rgba(0,0,0,.24)}
+.question-card::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#e7bd67,#fff0bd,#b77d2c,transparent);opacity:.75}
+.question-label{color:#f2cd82}
+.question-stem{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.58;letter-spacing:-.012em;color:#fff2d4}
+.instruction{color:#cbb58b;line-height:1.68}
+.tf-item,.mc-option{background:linear-gradient(145deg,rgba(66,47,21,.8),rgba(31,22,12,.91));border-color:rgba(216,174,94,.27);box-shadow:inset 0 1px rgba(255,255,255,.04),0 8px 22px rgba(0,0,0,.12)}
+.tf-item{transition:border-color .28s ease,background .28s ease,box-shadow .28s ease}
+.tf-item.answered-correct{background:linear-gradient(145deg,rgba(38,99,60,.2),rgba(31,22,12,.92));border-color:rgba(132,218,157,.5)}
+.tf-item.answered-wrong{background:linear-gradient(145deg,rgba(119,48,40,.19),rgba(31,22,12,.92));border-color:rgba(240,130,118,.5)}
+.letter{background:linear-gradient(145deg,rgba(244,205,126,.18),rgba(108,71,24,.12));border-color:rgba(241,202,124,.32);color:#f6d58f}
+.choice-btn,.secondary{background:linear-gradient(145deg,rgba(255,240,207,.1),rgba(107,75,30,.17));border-color:rgba(228,187,108,.35);color:#fff0cf}
+.mc-option{border-radius:17px;padding:16px;line-height:1.6}
+.mc-option:hover:not(:disabled){border-color:rgba(255,223,155,.7);background:linear-gradient(145deg,rgba(104,75,31,.55),rgba(37,25,12,.94))}
+.feedback,.tf-summary{border-color:rgba(226,185,104,.28);background:linear-gradient(145deg,rgba(52,38,19,.9),rgba(28,20,11,.96));box-shadow:inset 0 1px rgba(255,255,255,.06),0 12px 34px rgba(0,0,0,.2)}
+.feedback-enter{animation:archiveMaterialize .62s cubic-bezier(.2,1.35,.32,1) both}
+.feedback h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.statement-feedback,.feedback-intro{border-radius:15px;box-shadow:inset 0 1px rgba(255,255,255,.15),0 8px 24px rgba(0,0,0,.18)}
+.feedback.good .feedback-intro,.statement-feedback.good{background:linear-gradient(135deg,rgba(28,112,65,.48),rgba(17,66,39,.34));border-color:rgba(128,226,157,.5)}
+.feedback.bad .feedback-intro,.statement-feedback.bad{background:linear-gradient(135deg,rgba(143,49,42,.48),rgba(79,27,24,.36));border-color:rgba(255,143,132,.48)}
+.quiz-foot{border-top:1px solid rgba(225,183,100,.14);padding-top:12px;color:#bca67d}
+/* Cinematic loader */
+.app-loader{z-index:10000;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,rgba(178,121,39,.2),transparent 38%),radial-gradient(circle at 10% 90%,rgba(123,76,21,.2),transparent 34%),#0d0905;transition:opacity .58s cubic-bezier(.2,.8,.2,1),visibility .58s}
+.app-loader::before,.app-loader::after{content:"";position:absolute;inset:8%;border:1px solid rgba(230,185,98,.075);border-radius:50%;transform:scale(.75);animation:loaderOrbit 12s linear infinite;pointer-events:none}
+.app-loader::after{inset:16%;transform:scale(.9) rotate(45deg);border-style:dashed;animation-duration:22s;animation-direction:reverse}
+@keyframes loaderOrbit{to{transform:rotate(360deg) scale(.95)}}
+.loader-aura{position:absolute;width:min(70vw,620px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(240,188,92,.13),rgba(166,103,30,.055) 38%,transparent 70%);filter:blur(8px);animation:auraBreathe 3.8s ease-in-out infinite}
+@keyframes auraBreathe{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.08);opacity:1}}
+.loader-card{position:relative;z-index:1;width:min(100%,510px);padding:clamp(27px,5vw,46px);border:1px solid rgba(239,198,117,.34);border-radius:30px;background:linear-gradient(150deg,rgba(60,42,19,.94),rgba(20,14,7,.98));box-shadow:inset 0 1px rgba(255,241,204,.12),0 32px 100px rgba(0,0,0,.62),0 0 70px rgba(198,135,43,.09);text-align:center;overflow:hidden}
+.loader-card::before{content:"";position:absolute;inset:0 12% auto;height:1px;background:linear-gradient(90deg,transparent,#fff0b8,transparent);opacity:.75}
+.loader-crest{position:relative;width:92px;height:92px;margin:0 auto 23px;display:grid;place-items:center}
+.crest-ring{position:absolute;inset:4px;border:1px solid rgba(246,207,130,.45);border-radius:28px;transform:rotate(45deg);box-shadow:0 0 24px rgba(225,171,78,.12),inset 0 0 18px rgba(225,171,78,.08)}
+.crest-ring-b{inset:13px;border-radius:23px;transform:rotate(0deg);border-color:rgba(255,232,177,.26)}
+.crest-star{font-size:48px;color:#ffe4a5;text-shadow:0 0 20px rgba(255,219,144,.72),0 0 48px rgba(208,143,48,.4);animation:crestPulse 2.2s ease-in-out infinite}
+.crest-orbit{position:absolute;right:6px;top:7px;color:#fff0bd;font-size:19px;text-shadow:0 0 12px #e8b85f;animation:orbitStar 4s linear infinite}
+@keyframes crestPulse{0%,100%{transform:scale(.94) rotate(-7deg)}50%{transform:scale(1.08) rotate(7deg)}}
+@keyframes orbitStar{to{transform:rotate(360deg) translateX(-5px) rotate(-360deg)}}
+.loader-kicker{color:#e9c477;font-size:10px;letter-spacing:.22em}
+.loader-title{margin-top:12px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,7vw,43px);font-weight:800;letter-spacing:.025em;line-height:1.1;color:#fff2d4}
+.loader-title span{display:block;color:#e6b85f;font-size:.9em;letter-spacing:.12em;margin-top:5px}
+.loader-caption{max-width:370px;margin:15px auto 26px;color:#cbb58b;font-size:13px;line-height:1.7}
+.loader-track-wrap{margin-top:4px}
+.loader-track{position:relative;height:8px;overflow:visible;border:1px solid rgba(255,226,164,.22);background:#211608;box-shadow:inset 0 2px 4px rgba(0,0,0,.55)}
+.loader-track span{position:relative;overflow:hidden;background:linear-gradient(90deg,#8d591e,#d49b43,#ffe6a1);box-shadow:0 0 16px rgba(238,186,90,.38);transition:width .16s linear}
+.loader-track > .loader-comet{display:block;width:auto;height:auto;background:none;border:0;box-shadow:none}
+.loader-comet{position:absolute;left:0;top:50%;transform:translate(-50%,-50%);font-style:normal;color:#fff6d7;font-size:17px;text-shadow:0 0 9px #fff,0 0 18px #f4c36c;transition:left .16s linear}
+.loader-meta{margin-top:13px;color:#bfa97c;font-size:9px;letter-spacing:.15em}
+.loader-meta strong{color:#ffe2a0;font-size:14px}
+.loader-seal-row{display:flex;align-items:center;justify-content:center;gap:13px;margin:24px auto 0;color:#e6bd70}
+.loader-seal-row span{width:52px;height:1px;background:linear-gradient(90deg,transparent,rgba(230,189,112,.6))}
+.loader-seal-row span:last-child{transform:scaleX(-1)}
+.loader-seal-row b{font-size:12px;font-weight:400;text-shadow:0 0 12px #e7b85e}
+.loader-note{margin-top:13px;color:#9e885e;font-size:8px;letter-spacing:.2em}
+/* Small iOS-26-inspired materialization bounce after the radial reveal has cleared. */
+@media(prefers-reduced-motion:no-preference){
+  .question-stem{transform-origin:50% 60%}
+  .tf-item,.mc-option,.rule,.feedback{transform-origin:50% 50%}
+  .tf-item:active,.mc-option:active,.choice-btn:active,.start:active,.primary:active,.next:active{transition:transform .12s cubic-bezier(.2,1.5,.3,1)}
+}
+@media(max-width:560px){
+  header{padding:15px 17px 12px}.brand{font-size:10px;letter-spacing:.13em}.subject{font-size:9px;max-width:52%;}
+  main{padding:17px 16px 22px}.cover{padding:18px 1px 22px}.cover-grid{gap:18px}.cover::before{right:-16%;top:10%;width:74vw}
+  .quiz-head{align-items:center}.tag{font-size:9px;padding:8px 10px}.qcount{font-size:10px;padding:7px 9px}
+  .progress{margin-left:9px;margin-right:9px;margin-bottom:15px}.progress-toggle{width:21px;height:21px}.progress-meteor{font-size:16px}
+  .statsline{font-size:10px}.score-chip{gap:6px;padding:6px 9px}.score-label{font-size:8px}.score-chip strong{font-size:12px}
+  .question-card{border-radius:21px}.question-stem{font-size:clamp(18px,4.7vw,22px);line-height:1.62}
+  .loader-card{border-radius:25px}.loader-crest{width:78px;height:78px;margin-bottom:18px}.crest-star{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  .screen.is-entering>*{animation:none!important}.progress-fill,.progress-toggle,.progress-meteor{transition:none!important}
+  .progress-fill::after,.app-loader::before,.app-loader::after,.loader-aura,.crest-star,.crest-orbit{animation:none!important}
+}
+
+
+/* Preserve the warm gold action hierarchy above the generic glass interaction surface. */
+.start.liquid,.primary.liquid,.next.liquid{
+  background:linear-gradient(120deg,#ffe5a2 0%,#e5b65d 48%,#b87d2b 100%)!important;
+  color:#2b1b08!important;border-color:rgba(255,238,194,.62)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.5),0 10px 32px rgba(189,132,46,.25)!important;
+}
+.start.liquid::before,.primary.liquid::before,.next.liquid::before{opacity:.45}
+.start.liquid:active,.primary.liquid:active,.next.liquid:active{filter:brightness(1.08) saturate(1.06)}
+
+
+/* iOS 27-inspired shooting-star progress: no toggle/orb. The white-hot head leads a warm golden particle trail. */
+.progress{
+  position:relative; height:4px; margin:3px 12px 18px; border:0; border-radius:999px;
+  overflow:visible; background:rgba(255,255,255,.12);
+  box-shadow:0 1px 2px rgba(0,0,0,.35), inset 0 1px 1px rgba(255,255,255,.08);
+  isolation:isolate;
+}
+.progress::before{display:none!important;content:none!important}
+.progress > .progress-fill{
+  position:absolute;left:0;top:0;height:100%;width:0;display:block;border-radius:999px;
+  overflow:visible;z-index:1;
+  background:linear-gradient(90deg,#9b6728 0%,#d39a3d 42%,#f2cf82 78%,#fff 100%);
+  box-shadow:0 0 5px rgba(246,205,126,.35),0 0 12px rgba(255,228,174,.22);
+  transition:width 1.05s cubic-bezier(.2,.78,.22,1);
+}
+.progress-fill::after{
+  content:"";position:absolute;right:0;top:50%;width:clamp(42px,9vw,74px);height:3px;
+  transform:translate(0,-50%);border-radius:999px;
+  background:linear-gradient(90deg,transparent 0%,rgba(202,139,43,.08) 12%,rgba(225,171,76,.5) 52%,rgba(255,237,193,.9) 88%,#fff 100%);
+  filter:blur(1px);opacity:.9;pointer-events:none;
+}
+.progress-meteor{
+  position:absolute;z-index:4;left:0;top:50%;width:1px;height:1px;display:block;
+  transform:translate(-50%,-50%);pointer-events:none;
+  transition:left 1.05s cubic-bezier(.2,.78,.22,1);
+  color:transparent;font-size:0;line-height:0;
+}
+.progress-meteor::before{
+  content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle,#fff 0 24%,#fffdf2 36%,#fff0c4 58%,rgba(255,222,151,.25) 76%,transparent 100%);
+  box-shadow:0 0 4px 2px rgba(255,255,255,.95),0 0 10px 4px rgba(255,239,202,.8),0 0 19px 7px rgba(255,204,111,.52);
+}
+.progress-meteor::after{
+  content:"";position:absolute;right:1px;top:50%;width:clamp(44px,10vw,82px);height:3px;
+  transform:translateY(-50%);transform-origin:right center;border-radius:100%;
+  background:linear-gradient(90deg,transparent 0%,rgba(182,115,32,.02) 10%,rgba(209,146,52,.24) 42%,rgba(246,205,128,.78) 76%,#fff 100%);
+  filter:blur(.75px);box-shadow:0 0 7px rgba(245,199,111,.45);
+}
+.meteor-spark{position:absolute;display:block;border-radius:50%;pointer-events:none}
+.meteor-spark-a{left:-23px;top:-7px;width:2px;height:2px;background:#fff7df;box-shadow:0 0 5px 2px rgba(255,235,185,.75);animation:meteorTwinkle 1.25s ease-in-out infinite}
+.meteor-spark-b{left:-43px;top:5px;width:1.5px;height:1.5px;background:#ffe6ad;box-shadow:0 0 5px 2px rgba(255,212,135,.65);animation:meteorTwinkle .9s .22s ease-in-out infinite}
+.meteor-spark-c{left:-61px;top:-4px;width:1px;height:1px;background:#fff;box-shadow:0 0 4px 1px rgba(255,239,204,.65);animation:meteorTwinkle 1.5s .4s ease-in-out infinite}
+@keyframes meteorTwinkle{0%,100%{opacity:.28;transform:scale(.65)}45%{opacity:1;transform:scale(1.55)}}
+.progress.is-complete .progress-meteor::before{box-shadow:0 0 7px 3px #fff,0 0 15px 7px rgba(255,241,205,.95),0 0 28px 12px rgba(255,203,105,.75)}
+.progress.is-complete .progress-fill{box-shadow:0 0 8px rgba(255,238,196,.65),0 0 20px rgba(239,185,88,.42)}
+.progress.is-complete .progress-meteor{animation:meteorFinish 1.05s cubic-bezier(.2,1.35,.32,1) both}
+@keyframes meteorFinish{0%{filter:brightness(1);transform:translate(-50%,-50%) scale(1)}42%{filter:brightness(1.65);transform:translate(-50%,-50%) scale(1.55)}100%{filter:brightness(1);transform:translate(-50%,-50%) scale(1)}}
+.progress-toggle,#progressToggle{display:none!important}
+@media(prefers-reduced-motion:reduce){.progress > .progress-fill,.progress-meteor{transition:none!important}.meteor-spark{animation:none!important}}
+
+
+/* OCEAN BLUE THEME — complete replacement of the previous warm palette. */
+:root{
+ color-scheme:dark;
+ --bg:#061525;--surface:#0b2138;--surface-2:#102d49;--surface-3:#163d60;
+ --text:#eaf7ff;--muted:#a9c9dc;--teal:#42bdf0;--teal-dark:#06243a;
+ --gold:#9de8ff;--green:#72d6a0;--red:#ff7881;--line:rgba(92,183,225,.28);
+ --shadow:0 24px 80px rgba(0,0,0,.42);--radius:22px;
+}
+html,body{background-color:var(--bg)!important;color:var(--text)}
+body{background:radial-gradient(circle at 88% 7%,rgba(24,129,190,.24),transparent 31%),radial-gradient(circle at 5% 92%,rgba(14,73,122,.22),transparent 30%),linear-gradient(145deg,#061525,#081d33 58%,#07172a)!important}
+.app{background:rgba(8,28,49,.97)!important;border-color:rgba(91,177,220,.23)!important}
+.topline{background:linear-gradient(90deg,#0879bd,#42c7f4 48%,#d8f7ff)!important}
+header{border-bottom-color:rgba(109,191,228,.13)!important}
+.brand,.section-kicker,.question-label,.rule b,.coin strong,.coin small,.answer-key,.loader-kicker,.loader-note{color:#8cddff!important}
+.subject,.lead,.rule p,.source,.instruction,.tf-text,.feedback-intro,.statement-feedback,.rationale{color:#c4ddeb!important}
+.eyebrow,.tag{color:#9de8ff!important;border-color:rgba(79,190,238,.34)!important;background:rgba(27,139,197,.13)!important}
+.dot{background:#62d7ff!important;box-shadow:0 0 14px rgba(75,199,247,.9)!important}
+h1 span,.rule-title,.result-title span{color:#62cdf8!important}
+.app,.rule,.question-card,.tf-item,.mc-option,.feedback,.tf-summary,.score-chip,.review-item,.source-notes{
+ background-color:#0b223b!important;border-color:rgba(79,171,215,.3)!important;
+}
+.rule,.question-card{background:linear-gradient(145deg,rgba(17,54,83,.96),rgba(7,27,48,.98))!important}
+.question-card{box-shadow:inset 0 1px rgba(211,245,255,.08),0 18px 48px rgba(0,0,0,.3)!important}
+.question-card::before{background:linear-gradient(90deg,transparent,#1a9bd7,#d5f7ff,#167eb9,transparent)!important}
+.coin{background:linear-gradient(145deg,#14517b,#0a2743)!important;border-color:rgba(104,211,249,.36)!important}
+.start,.primary,.next{background:linear-gradient(120deg,#3cb9ec,#a5eaff)!important;color:#05233a!important;box-shadow:0 9px 28px rgba(32,164,221,.2)!important}
+.choice-btn,.mc-option{background:rgba(12,43,70,.94)!important;color:#eaf8ff!important;border-color:rgba(91,179,220,.3)!important}
+.choice-btn.true:hover,.choice-btn.false:hover{background:rgba(26,101,145,.25)!important}
+.mc-option:hover:not(:disabled){border-color:rgba(115,218,255,.75)!important;background:linear-gradient(145deg,rgba(23,100,145,.58),rgba(8,34,58,.96))!important}
+.letter{background:rgba(53,168,218,.13)!important;border-color:rgba(97,199,239,.3)!important;color:#a5eaff!important}
+.tf-summary,.feedback{background:linear-gradient(145deg,rgba(13,48,77,.96),rgba(7,27,47,.98))!important}
+.source-notes{background:rgba(9,34,58,.8)!important}
+.source-notes a{color:#81d9ff!important}
+.progress{background:rgba(114,184,216,.18)!important}
+.progress>.progress-fill{background:linear-gradient(90deg,#126ca6 0%,#168fc9 38%,#63d5ff 75%,#fff 100%)!important;box-shadow:0 0 6px rgba(88,207,255,.45),0 0 15px rgba(74,185,239,.3)!important}
+.progress-fill::after{background:linear-gradient(90deg,transparent 0%,rgba(34,151,210,.05) 12%,rgba(77,190,238,.48) 52%,rgba(199,244,255,.94) 88%,#fff 100%)!important}
+.progress-meteor::before{background:radial-gradient(circle,#fff 0 24%,#f4fdff 36%,#bcefff 58%,rgba(80,194,245,.25) 76%,transparent 100%)!important;box-shadow:0 0 4px 2px rgba(255,255,255,.98),0 0 10px 4px rgba(188,239,255,.85),0 0 20px 8px rgba(54,174,230,.55)!important}
+.progress-meteor::after{background:linear-gradient(90deg,transparent 0%,rgba(28,130,190,.02) 10%,rgba(50,163,218,.28) 42%,rgba(141,224,255,.82) 76%,#fff 100%)!important;box-shadow:0 0 8px rgba(91,205,250,.5)!important}
+.meteor-spark-a,.meteor-spark-b,.meteor-spark-c{background:#e5faff!important;box-shadow:0 0 5px 2px rgba(139,224,255,.82)!important}
+.progress.is-complete .progress-meteor::before{box-shadow:0 0 7px 3px #fff,0 0 15px 7px rgba(215,248,255,.98),0 0 28px 12px rgba(73,189,245,.78)!important}
+.progress.is-complete .progress-fill{box-shadow:0 0 8px rgba(206,246,255,.75),0 0 20px rgba(59,176,232,.5)!important}
+.app-loader{background:radial-gradient(ellipse at 50% 45%,rgba(25,137,197,.22),transparent 38%),radial-gradient(circle at 10% 90%,rgba(15,76,130,.23),transparent 34%),#04111f!important}
+.loader-card{background:linear-gradient(150deg,rgba(12,52,82,.96),rgba(4,20,37,.99))!important;border-color:rgba(105,204,241,.35)!important;box-shadow:inset 0 1px rgba(231,250,255,.12),0 32px 100px rgba(0,0,0,.62),0 0 70px rgba(45,162,219,.12)!important}
+.loader-emblem,.loader-crest{color:#9de8ff!important}
+.loader-track span{background:linear-gradient(90deg,#075b91,#159bd5,#8ce3ff)!important;box-shadow:0 0 16px rgba(70,186,235,.42)!important}
+.loader-seal-row span{background:linear-gradient(90deg,transparent,rgba(117,213,248,.7))!important}
+.crest-ring,.crest-ring-a,.crest-ring-b{border-color:rgba(112,211,246,.3)!important}
+.score-chip{border-color:rgba(94,188,231,.3)!important;background:linear-gradient(135deg,rgba(166,233,255,.08),rgba(13,83,124,.18))!important}
+.progress-toggle,#progressToggle{display:none!important}
+@media(prefers-reduced-motion:reduce){.progress>.progress-fill,.progress-meteor{transition:none!important}}
+
+
+/* Final blue overrides for decorative layers and glass interactions. */
+.brand::before{color:#b9efff!important;border-color:rgba(110,211,247,.42)!important;background:linear-gradient(145deg,rgba(69,182,229,.2),rgba(12,72,112,.16))!important;box-shadow:0 0 18px rgba(60,174,226,.16)!important}
+.cover::before{border-color:rgba(92,195,238,.15)!important;box-shadow:0 0 0 22px rgba(72,171,220,.025),0 0 0 54px rgba(72,171,220,.018),inset 0 0 70px rgba(72,171,220,.055)!important}
+.meta span,.qcount{background:linear-gradient(145deg,rgba(137,219,250,.06),rgba(14,91,137,.12))!important;border-color:rgba(91,182,224,.28)!important;color:#b8d9e9!important}
+.myth-transition .reveal{background:radial-gradient(circle at 34% 28%,#e8faff 0,#8ddfff 30%,#147fba 73%,#082b49 100%)!important;box-shadow:0 0 0 2px rgba(175,237,255,.52),0 0 70px rgba(58,177,231,.46)!important}
+.myth-transition .veil{background:rgba(5,18,31,.86)!important}
+.liquid{border-color:rgba(174,232,255,.25)!important;background:linear-gradient(145deg,rgba(205,244,255,.14),rgba(23,116,163,.14))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 -1px 0 rgba(18,92,137,.2),0 7px 22px rgba(0,0,0,.2)!important}
+.liquid::before{background:linear-gradient(125deg,rgba(255,255,255,.24),transparent 34%,rgba(88,201,244,.12) 72%,rgba(255,255,255,.12))!important}
+.liquid::after{background:radial-gradient(circle at var(--px,50%) var(--py,50%),rgba(255,255,255,.5),rgba(115,215,251,.18) 18%,transparent 48%)!important}
+.liquid:hover{border-color:rgba(180,238,255,.52)!important}
+.liquid:active,.liquid.is-pressed{border-color:rgba(214,248,255,.72)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 34px rgba(0,0,0,.28),0 0 0 3px rgba(80,190,236,.14)!important}
+.loader-aura{background:radial-gradient(circle,rgba(68,184,236,.16),rgba(23,111,169,.07) 38%,transparent 70%)!important}
+.loader-card::before{background:linear-gradient(90deg,transparent,#bdefff,transparent)!important}
+.crest-star{color:#b9efff!important;text-shadow:0 0 20px rgba(160,231,255,.78),0 0 48px rgba(42,160,218,.45)!important}
+.crest-orbit{color:#e6faff!important;text-shadow:0 0 12px #71d2f6!important}
+.loader-title span{color:#75d5fb!important}
+.loader-meta{color:#a9cadb!important}.loader-meta strong{color:#b9efff!important}
+.loader-seal-row{color:#8bdcff!important}.loader-seal-row b{text-shadow:0 0 12px #66c8ef!important}
+.quiz-foot{border-top-color:rgba(91,182,224,.16)!important;color:#a9c9dc!important}
+
+
+/* Specificity pass: neutralize remaining legacy amber declarations. */
+.start.liquid,.primary.liquid,.next.liquid{background:linear-gradient(120deg,#2d9fd7 0%,#63d1f5 52%,#b8f0ff 100%)!important;color:#05243b!important;border-color:rgba(207,246,255,.72)!important;box-shadow:inset 0 1px rgba(255,255,255,.52),0 10px 32px rgba(36,158,214,.25)!important}
+.coin::before,.coin::after{border-color:rgba(163,229,255,.28)!important}
+.score-chip strong,.score-label,.score-spark{color:#bcefff!important;text-shadow:0 0 14px rgba(101,204,245,.2)!important}
+.app-loader::before,.app-loader::after{border-color:rgba(105,200,239,.12)!important}
+.loader-card::before{background:linear-gradient(90deg,transparent,#d9f7ff,transparent)!important}
+.loader-track{border-color:rgba(116,210,246,.3)!important;background:#08213a!important}
+.loader-comet{color:#e9fbff!important;text-shadow:0 0 9px #fff,0 0 18px #65d2ff!important}
+.loader-seal-row{color:#a8eaff!important}
+.loader-seal-row b{text-shadow:0 0 12px #69cef3!important}
+
+</style>
+</head>
+<body>
+<div class="app-loader" id="appLoader" role="status" aria-live="polite" aria-label="Đang mở không gian văn hóa cồng chiêng Tây Nguyên">
+  <div class="loader-aura" aria-hidden="true"></div>
+  <div class="loader-card">
+    <div class="loader-crest" aria-hidden="true">
+      <span class="crest-ring crest-ring-a"></span><span class="crest-ring crest-ring-b"></span>
+      <span class="crest-star">✦</span><span class="crest-orbit">✧</span>
+    </div>
+    <div class="loader-kicker">DI SẢN · ÂM THANH · ĐẠI NGÀN</div>
+    <div class="loader-title">ÂM VANG <span>ĐẠI NGÀN</span></div>
+    <p class="loader-caption">Đang mở không gian âm thanh, nghi lễ và ký ức cộng đồng Tây Nguyên.</p>
+    <div class="loader-track-wrap">
+      <div class="loader-track" role="progressbar" aria-label="Tiến độ tải" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loaderTrack"><span id="loaderFill"></span><i class="loader-comet" aria-hidden="true">✦</i></div>
+      <div class="loader-meta"><span id="loaderStatus">ĐANG KẾT NỐI KHÔNG GIAN DI SẢN</span><strong id="loaderPercent">0%</strong></div>
+    </div>
+    <div class="loader-seal-row"><span></span><b>✧</b><span></span></div>
+    <div class="loader-note">MỖI NHỊP CHIÊNG · MỘT MẠCH NGUỒN DI SẢN</div>
+  </div>
+</div>
+<noscript><p style="position:fixed;z-index:10001;inset:auto 16px 16px;background:#0b2945;color:#eaf7ff;padding:14px;border-radius:12px">Vui lòng bật JavaScript để sử dụng bài trắc nghiệm.</p></noscript>
+<div class="app" id="appRoot" aria-hidden="true" inert>
+  <div class="topline" aria-hidden="true"></div>
+  <header>
+    <div class="brand">ÂM VANG ĐẠI NGÀN</div>
+    <div class="subject">GIÁO DỤC ĐỊA PHƯƠNG · DI SẢN TÂY NGUYÊN</div>
+  </header>
+  <main>
+    <section class="screen cover active" id="welcome" aria-labelledby="mainTitle">
+      <div class="cover-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> KHÔNG GIAN DI SẢN · 10 CÂU</div>
+          <h1 id="mainTitle">KHÁM PHÁ <span>VĂN HÓA CỒNG CHIÊNG.</span></h1>
+          <p class="lead">Khám phá Không gian văn hóa cồng chiêng Tây Nguyên qua âm nhạc, nghi lễ, tín ngưỡng và đời sống cộng đồng. Mỗi câu hỏi yêu cầu phân tích ngữ cảnh, đánh giá tư liệu và suy luận về trách nhiệm bảo tồn di sản.</p>
+          <div class="meta"><span>5 câu đúng – sai</span><span>5 câu chọn đáp án</span><span>Chuyên sâu học sinh giỏi</span></div>
+          <button class="start" id="goRules" type="button">BẮT ĐẦU THỬ THÁCH <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="coin" aria-label="Biểu tượng âm vang đại ngàn"><div><strong>✧</strong><small>TÂY NGUYÊN</small></div></div>
+      </div>
+      <div class="source">Chủ đề: Không gian văn hóa cồng chiêng Tây Nguyên · Giáo dục địa phương. Bộ đề gồm 5 câu đúng–sai và 5 câu trắc nghiệm chọn đáp án; nội dung tập trung vào ngữ cảnh thực hành, tín ngưỡng, cấu trúc diễn tấu và bảo tồn di sản.</div>
+      <details class="source-notes"><summary>TƯ LIỆU NGHIÊN CỨU &amp; GHI CHÚ NGUỒN</summary><p>Nội dung được biên soạn dựa trên hồ sơ Không gian văn hóa cồng chiêng Tây Nguyên của UNESCO và tư liệu giới thiệu di sản; câu hỏi phân biệt dữ kiện được ghi nhận với cách diễn giải, đồng thời nhấn mạnh sự đa dạng giữa các cộng đồng.</p><ul><li><a href="https://ich.unesco.org/en/RL/space-of-gong-culture-00120" target="_blank" rel="noopener">UNESCO: Space of Gong Culture · Representative List</a></li><li><a href="https://ich.unesco.org/en/projects/-safeguarding-the-space-of-gong-culture-in-dak-nong-province-00064" target="_blank" rel="noopener">UNESCO: Dự án bảo vệ Không gian văn hóa cồng chiêng tại Đắk Nông</a></li><li><a href="https://www.unesco.org/archives/multimedia/document-642" target="_blank" rel="noopener">UNESCO Archives: The Space of Gong Culture</a></li></ul><p><strong>Ghi chú:</strong> Thực hành cồng chiêng có khác biệt giữa các cộng đồng và buôn làng. Không nên xem một mô tả khái quát là quy tắc đồng nhất cho toàn bộ Tây Nguyên.</p></details>
+    </section>
+
+    <section class="screen rules" id="rules" aria-labelledby="rulesTitle">
+      <div class="section-kicker">CẤU TRÚC THỬ THÁCH</div>
+      <h2 class="rule-title" id="rulesTitle">LẮNG NGHE DI SẢN. ĐỌC ĐÚNG NGỮ CẢNH. LẬP LUẬN CÓ CĂN CỨ.</h2>
+      <div class="rule-grid">
+        <article class="rule"><b>01 · 5 CÂU ĐÚNG – SAI</b><p>Mỗi câu có bốn nhận định A–D; thứ tự nhận định được xáo trộn để tránh học thuộc vị trí đáp án.</p></article>
+        <article class="rule"><b>02 · 5 CÂU CHỌN ĐÁP ÁN</b><p>Mỗi câu có bốn phương án được thiết kế gần nhau về độ dài và mức độ khái quát; hệ thống giải thích cả bốn lựa chọn.</p></article>
+        <article class="rule"><b>03 · THANG ĐIỂM 10</b><p>5 điểm cho 20 nhận định đúng–sai và 5 điểm cho 5 câu chọn đáp án. Tổng điểm được chuẩn hóa trên thang 10.</p></article>
+        <article class="rule"><b>04 · PHẢN HỒI LẬP LUẬN</b><p>Mỗi lựa chọn được giải thích trực tiếp, giúp đối chiếu dữ kiện, ngữ cảnh và cách diễn giải di sản.</p></article>
+      </div>
+      <button class="primary" id="startQuiz" type="button">VÀO CÂU 1 <span aria-hidden="true">→</span></button>
+      <div class="source">Bộ đề gồm đúng 5 câu đúng–sai và 5 câu trắc nghiệm. Nội dung yêu cầu vận dụng kiến thức về chủ thể di sản, thực hành nghi lễ, âm nhạc cộng đồng và bảo tồn có trách nhiệm.</div>
+    </section>
+
+    <section class="screen quiz" id="quiz" aria-label="Phần làm bài">
+      <div class="orientation-hint" role="note" aria-label="Gợi ý hiển thị">
+        <span aria-hidden="true">↻</span> Xoay ngang điện thoại để xem tình huống và phần trả lời cạnh nhau. Nếu giữ máy dọc, nội dung sẽ tự xếp thành một cột rộng.
+      </div>
+      <div class="quiz-head">
+        <div class="tag" id="topicTag">ĐÚNG – SAI · KHÔNG GIAN CỒNG CHIÊNG</div>
+        <div class="qcount" id="qCount">CÂU 01 / 10</div>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Tiến độ làm bài" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressTrack" style="--progress-pct:0%">
+        <span id="progressBar" class="progress-fill"></span>
+        <span class="progress-meteor" id="progressMeteor" aria-hidden="true">
+          <i class="meteor-spark meteor-spark-a"></i>
+          <i class="meteor-spark meteor-spark-b"></i>
+          <i class="meteor-spark meteor-spark-c"></i>
+        </span>
+      </div>
+      <div class="statsline"><span id="typeHint">PHẦN I · ĐÚNG – SAI</span><span class="score-chip"><span class="score-label">ĐIỂM SỐ</span><strong id="scoreNow" data-numeric-value="0">0 / 10</strong><span class="score-spark" aria-hidden="true">✦</span></span></div>
+      <div class="quiz-layout">
+        <section class="quiz-prompt" aria-label="Tình huống và câu hỏi">
+          <article class="question-card">
+            <div class="question-label" id="questionLabel">NGỮ CẢNH DI SẢN</div>
+            <p class="question-stem" id="questionText"></p>
+          </article>
+          <p class="instruction" id="instructionText"></p>
+        </section>
+        <section class="quiz-answer-panel" aria-label="Phần trả lời">
+          <div class="question-body" id="questionBody"></div>
+          <div id="feedbackArea" aria-live="polite"></div>
+        </section>
+      </div>
+      <div class="quiz-foot"><span id="subProgress">Đã hoàn thành 0/10 câu</span><span>Đọc giải thích trước khi sang câu kế tiếp</span></div>
+    </section>
+
+    <section class="screen result" id="result" aria-labelledby="resultTitle">
+      <div class="section-kicker">HOÀN THÀNH THỬ THÁCH</div>
+      <h2 class="result-title" id="resultTitle">KẾT QUẢ <span>CỦA BẠN.</span></h2>
+      <p class="result-copy" id="resultCopy"></p>
+      <div class="score-grid">
+        <div class="stat"><strong id="finalScore">0/10</strong><span>TỔNG ĐIỂM</span></div>
+        <div class="stat"><strong id="tfCorrect">0/20</strong><span>NHẬN ĐỊNH ĐÚNG</span></div>
+        <div class="stat"><strong id="mcCorrect">0/5</strong><span>CÂU CHỌN ĐÁP ÁN ĐÚNG</span></div>
+      </div>
+      <h3 class="review-title">TỔNG KẾT TỪNG CÂU</h3>
+      <div class="review" id="reviewList"></div>
+      <div class="action-row"><button class="secondary" id="restart" type="button">LÀM LẠI TỪ ĐẦU ↻</button></div>
+      <div class="source">Mục tiêu là đọc hiểu di sản, nhận diện mô-típ, đánh giá nguồn tư liệu và lập luận có căn cứ. Kết quả dùng để tự ôn tập, không thay thế đánh giá chính thức của giáo viên.</div>
+    </section>
+  </main>
+</div>
+
+<div class="myth-transition" id="mythTransition" aria-hidden="true"><div class="veil"></div><div class="reveal"></div></div>
+<script>
+'use strict';
+
+/*
+ * DATA CONTRACT
+ * - kind: 'tf' => một tình huống gồm đúng 4 nhận định A-D.
+ * - kind: 'mc' => một câu có đúng 4 lựa chọn A-D và một đáp án đúng.
+ * - Mỗi nhận định TF có answer (boolean) + why (giải thích riêng).
+ * - Mỗi phương án MC có rationale để giải thích cả phương án đúng và sai.
+ */
+const TF_POINTS_PER_STATEMENT = 5 / 20;
+const MC_POINTS = 1;
+const QUESTIONS = [
+  {
+    "id": "tf-gong-01",
+    "kind": "tf",
+    "tag": "KHÔNG GIAN VĂN HÓA · DI SẢN UNESCO",
+    "label": "TƯ LIỆU 01 · KHÔNG GIAN CỒNG CHIÊNG",
+    "q": "Tư liệu UNESCO giới thiệu Không gian văn hóa cồng chiêng Tây Nguyên như một di sản gắn với đời sống và chu kỳ mùa vụ của nhiều cộng đồng cư dân. Cồng chiêng không chỉ được nhìn nhận như nhạc cụ tạo âm thanh mà còn hiện diện trong những quan niệm tâm linh và sinh hoạt nghi lễ.",
+    "statements": [
+      {
+        "text": "Tên gọi di sản nhấn mạnh “không gian văn hóa”, vì giá trị của cồng chiêng gắn với cộng đồng thực hành, nghi lễ và môi trường sinh hoạt chứ không chỉ nằm ở bản thân nhạc cụ.",
+        "answer": true,
+        "why": "Đúng. Cách gọi “không gian văn hóa” cho thấy di sản bao gồm cả chủ thể thực hành, tri thức, nghi lễ, âm nhạc và bối cảnh xã hội nơi cồng chiêng có ý nghĩa."
+      },
+      {
+        "text": "Có thể tách riêng bộ cồng chiêng khỏi cộng đồng sử dụng mà vẫn bảo tồn đầy đủ toàn bộ giá trị phi vật thể của di sản.",
+        "answer": false,
+        "why": "Sai. Bảo quản hiện vật là cần thiết nhưng chưa đủ. Kỹ năng diễn tấu, cách chỉnh âm, ý nghĩa nghi lễ và con đường truyền dạy chỉ được duy trì khi cộng đồng tiếp tục thực hành."
+      },
+      {
+        "text": "Mối liên hệ giữa cồng chiêng với chu kỳ mùa vụ cho thấy âm nhạc có thể tham gia tổ chức đời sống tinh thần và sinh hoạt cộng đồng.",
+        "answer": true,
+        "why": "Đúng. Tư liệu UNESCO đặt cồng chiêng trong nhịp sống thường nhật và chu kỳ mùa vụ, cho thấy âm nhạc không tách rời các hoạt động xã hội, tín ngưỡng."
+      },
+      {
+        "text": "Nếu một buổi biểu diễn có đủ số lượng nhạc cụ thì mặc nhiên có thể xem đó là toàn bộ không gian văn hóa cồng chiêng truyền thống.",
+        "answer": false,
+        "why": "Sai. Số lượng nhạc cụ không thể thay thế bối cảnh, chức năng, người thực hành, quy tắc diễn tấu và ý nghĩa mà cộng đồng trao truyền."
+      }
+    ]
+  },
+  {
+    "id": "tf-gong-02",
+    "kind": "tf",
+    "tag": "CỘNG ĐỒNG · TÍN NGƯỠNG · NGHI LỄ",
+    "label": "TƯ LIỆU 02 · Ý NGHĨA CỦA NHẠC CỤ",
+    "q": "Trong tư liệu giới thiệu di sản, một số cộng đồng Tây Nguyên quan niệm mỗi chiếc chiêng có mối liên hệ với thần linh. Chiêng có thể biểu thị vị thế, tài sản và sự bảo hộ của gia đình; âm thanh của dàn chiêng được sử dụng trong nhiều nghi lễ khác nhau.",
+    "statements": [
+      {
+        "text": "Quan niệm về thần linh gắn với từng chiếc chiêng cho thấy nhạc cụ có thể mang ý nghĩa thiêng, vượt ra ngoài chức năng biểu diễn âm nhạc.",
+        "answer": true,
+        "why": "Đúng. Đây là lớp ý nghĩa tín ngưỡng được tư liệu ghi nhận. Cần trình bày như quan niệm của cộng đồng, không áp đặt thành niềm tin giống hệt cho mọi nhóm cư dân."
+      },
+      {
+        "text": "Khi một gia đình sở hữu nhiều chiêng, điều đó trong một số bối cảnh có thể liên quan đến tài sản, uy tín và vị thế xã hội.",
+        "answer": true,
+        "why": "Đúng. Tư liệu UNESCO nêu số lượng và chất lượng chiêng có thể biểu thị của cải, quyền uy và uy tín của gia đình trong cộng đồng."
+      },
+      {
+        "text": "Ý nghĩa thiêng của cồng chiêng đồng nhất ở mọi dân tộc, mọi buôn làng và không có biến thể theo hoàn cảnh sử dụng.",
+        "answer": false,
+        "why": "Sai. Cách diễn tấu, tổ chức dàn chiêng và ý nghĩa nghi lễ có khác biệt theo từng cộng đồng, làng và hoàn cảnh."
+      },
+      {
+        "text": "Việc chiêng hiện diện trong nhiều nghi lễ cho thấy nó có chức năng nghi lễ trong đời sống cộng đồng, dù cách thực hành có thể khác nhau theo từng nơi.",
+        "answer": true,
+        "why": "Đúng. Tư liệu UNESCO cho biết cồng chiêng hiện diện trong các nghi lễ cộng đồng; cách diễn tấu và sắp xếp nhịp điệu vẫn thay đổi theo làng và hoàn cảnh."
+      }
+    ]
+  },
+  {
+    "id": "tf-gong-03",
+    "kind": "tf",
+    "tag": "DIỄN TẤU · CẤU TRÚC ÂM NHẠC",
+    "label": "TƯ LIỆU 03 · DÀN CHIÊNG VÀ NHỊP ĐIỆU",
+    "q": "Tư liệu UNESCO mô tả các dàn chiêng ở Tây Nguyên thường gồm nhiều người chơi, mỗi người đảm nhiệm một chiếc chiêng. Cách sắp xếp và nhịp điệu có thể thay đổi theo từng nghi lễ, chẳng hạn nghi lễ cầu mùa, mừng lúa hoặc nghi thức tang ma.",
+    "statements": [
+      {
+        "text": "Trong mọi dàn chiêng ở Tây Nguyên, mỗi người chơi luôn đảm nhiệm một cao độ cố định giống hệt nhau và không thay đổi giữa các cộng đồng.",
+        "answer": false,
+        "why": "Sai. Khẳng định tuyệt đối “mọi dàn chiêng” và “giống hệt nhau” xóa bỏ khác biệt giữa cộng đồng, làng và cấu trúc dàn chiêng; tư liệu UNESCO nhấn mạnh cách chơi thay đổi theo từng nơi."
+      },
+      {
+        "text": "Sự khác nhau về nhịp điệu giữa các nghi lễ chứng minh mọi cộng đồng Tây Nguyên đều sử dụng cùng một hệ thống tiết tấu và cùng quy tắc diễn tấu.",
+        "answer": false,
+        "why": "Sai. Sự khác nhau theo ngữ cảnh không chứng minh có một hệ thống thống nhất áp dụng cho mọi cộng đồng; ngược lại, nó nhắc người nghiên cứu phải chú ý biến thể địa phương."
+      },
+      {
+        "text": "Sự khác nhau về nhịp điệu giữa nghi lễ mừng mùa và nghi thức tang ma có thể phản ánh chức năng, cảm xúc và quan niệm riêng của từng hoàn cảnh.",
+        "answer": true,
+        "why": "Đúng. Âm nhạc nghi lễ không chỉ tạo giai điệu mà còn biểu đạt sắc thái và chức năng xã hội khác nhau."
+      },
+      {
+        "text": "Chỉ cần ghi lại âm thanh một lần là có thể thay thế hoàn toàn việc học cách phối hợp, lắng nghe và thực hành trong dàn chiêng.",
+        "answer": false,
+        "why": "Sai. Bản ghi âm lưu giữ một lần trình diễn nhưng không truyền tải đầy đủ kỹ năng, tương tác tập thể, tri thức chỉnh âm và ngữ cảnh thực hành."
+      }
+    ]
+  },
+  {
+    "id": "tf-gong-04",
+    "kind": "tf",
+    "tag": "BẢO TỒN · TRUYỀN DẠY · CHỦ THỂ DI SẢN",
+    "label": "TƯ LIỆU 04 · SỨC SỐNG DI SẢN",
+    "q": "Một địa phương tổ chức chương trình giới thiệu cồng chiêng cho học sinh. Ban tổ chức dự định mời nghệ nhân hướng dẫn, ghi lại câu chuyện về từng bài chiêng và để học sinh tìm hiểu hoàn cảnh sử dụng trước khi tham gia trải nghiệm.",
+    "statements": [
+      {
+        "text": "Đưa nghệ nhân và người nắm giữ tri thức vào quá trình hướng dẫn giúp việc giới thiệu di sản gắn với chủ thể thực hành.",
+        "answer": true,
+        "why": "Đúng. Nghệ nhân và cộng đồng nắm giữ kỹ năng, ký ức và quy tắc thực hành. Vai trò của họ cần được tôn trọng trong hoạt động giáo dục di sản."
+      },
+      {
+        "text": "Muốn di sản sống lâu dài, chỉ cần tổ chức sân khấu biểu diễn thường xuyên; không cần duy trì môi trường thực hành trong cộng đồng.",
+        "answer": false,
+        "why": "Sai. Biểu diễn sân khấu có thể hỗ trợ quảng bá nhưng không thay thế toàn bộ thực hành nghi lễ, sinh hoạt và truyền dạy tại cộng đồng."
+      },
+      {
+        "text": "Tìm hiểu hoàn cảnh sử dụng từng bài chiêng giúp học sinh tránh xem mọi bản nhạc chiêng như tiết mục giải trí có chức năng giống nhau.",
+        "answer": true,
+        "why": "Đúng. Đặt âm nhạc vào ngữ cảnh giúp nhận diện chức năng và sắc thái khác nhau giữa các nghi lễ, dịp sinh hoạt."
+      },
+      {
+        "text": "Ghi hình và đăng tải mọi nghi thức lên mạng mà không cần hỏi ý kiến cộng đồng là cách quảng bá di sản phù hợp trong mọi trường hợp.",
+        "answer": false,
+        "why": "Sai. Việc ghi hình, sử dụng và phổ biến tư liệu cần tôn trọng quy ước, quyền lợi và sự đồng thuận của cộng đồng, nhất là với thực hành có tính thiêng."
+      }
+    ]
+  },
+  {
+    "id": "tf-gong-05",
+    "kind": "tf",
+    "tag": "BIẾN ĐỔI XÃ HỘI · THÁCH THỨC BẢO TỒN",
+    "label": "TƯ LIỆU 05 · DI SẢN TRONG ĐỜI SỐNG HIỆN ĐẠI",
+    "q": "Tư liệu UNESCO từng cảnh báo những biến đổi kinh tế – xã hội, sự suy giảm môi trường thực hành truyền thống và nguy cơ đứt gãy truyền dạy có thể ảnh hưởng đến sức sống của văn hóa cồng chiêng. Một kế hoạch bảo tồn vì thế cần kết hợp lưu giữ tư liệu với hỗ trợ cộng đồng tiếp tục thực hành.",
+    "statements": [
+      {
+        "text": "Sự thay đổi sinh kế và môi trường sống có thể làm suy giảm những dịp thực hành cồng chiêng vốn gắn với chu kỳ mùa vụ và nghi lễ.",
+        "answer": true,
+        "why": "Đúng. Khi bối cảnh xã hội thay đổi, những dịp và chức năng truyền thống của cồng chiêng cũng có thể biến đổi hoặc thu hẹp."
+      },
+      {
+        "text": "Số hóa toàn bộ âm thanh và hình ảnh là giải pháp đủ để thay thế việc truyền dạy trực tiếp giữa nghệ nhân với thế hệ trẻ.",
+        "answer": false,
+        "why": "Sai. Số hóa hỗ trợ lưu trữ và tiếp cận nhưng không thể thay thế kỹ năng thực hành, quan hệ thầy – trò và môi trường văn hóa sống."
+      },
+      {
+        "text": "Một chương trình bảo tồn có trách nhiệm cần để cộng đồng tham gia quyết định nội dung, cách ghi chép và hình thức giới thiệu di sản.",
+        "answer": true,
+        "why": "Đúng. Cộng đồng là chủ thể nắm giữ và tiếp tục sáng tạo di sản; hoạt động bảo tồn cần tôn trọng tiếng nói và quyền chủ động của họ."
+      },
+      {
+        "text": "Hoạt động giới thiệu cồng chiêng có tham vấn cộng đồng, ghi rõ ngữ cảnh và tôn trọng quy ước thực hành có thể hỗ trợ nâng cao nhận thức về di sản.",
+        "answer": true,
+        "why": "Đúng. Khi cộng đồng chủ động tham gia, ngữ cảnh được giải thích rõ và quy ước được tôn trọng, hoạt động giới thiệu có thể góp phần giáo dục và quảng bá di sản có trách nhiệm."
+      }
+    ]
+  },
+  {
+    "id": "mc-gong-01",
+    "kind": "mc",
+    "tag": "UNESCO · MỐC GHI DANH DI SẢN",
+    "label": "PHÂN TÍCH 01 · ĐỌC ĐÚNG MỐC DI SẢN",
+    "q": "Hồ sơ UNESCO ghi nhận Không gian văn hóa cồng chiêng Tây Nguyên được tuyên dương năm 2005 và được ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại năm 2008. Cách diễn giải nào phân biệt đúng hai mốc này?",
+    "options": [
+      {
+        "text": "Năm 2005 là mốc tuyên dương ban đầu; năm 2008 là mốc ghi danh vào Danh sách đại diện của UNESCO.",
+        "rationale": "Đúng. Hồ sơ UNESCO nêu di sản được tuyên dương năm 2005 và được ghi danh vào Representative List năm 2008."
+      },
+      {
+        "text": "Năm 2005 là mốc ghi danh vào Danh sách đại diện; năm 2008 là mốc UNESCO lần đầu phát hiện di sản.",
+        "rationale": "Sai. UNESCO không mô tả năm 2008 là thời điểm phát hiện; hồ sơ phân biệt tuyên dương năm 2005 và ghi danh năm 2008."
+      },
+      {
+        "text": "Hai mốc đều chỉ cùng một quyết định trong cùng năm; khác biệt là do cách dịch tên danh sách.",
+        "rationale": "Sai. Hồ sơ UNESCO nêu rõ hai mốc thời gian và hai bước ghi nhận khác nhau."
+      },
+      {
+        "text": "Năm 2008 là mốc công nhận cồng chiêng thành di sản vật thể; năm 2005 là mốc công nhận nhạc cụ đồng.",
+        "rationale": "Sai. Đây là di sản văn hóa phi vật thể; đối tượng được ghi nhận là không gian văn hóa gắn với thực hành cồng chiêng."
+      }
+    ],
+    "answer": 0,
+    "explanation": "Cần phân biệt mốc tuyên dương năm 2005 với việc ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại năm 2008. Đối tượng được ghi nhận là không gian văn hóa cồng chiêng, không chỉ là các nhạc cụ riêng lẻ."
+  },
+  {
+    "id": "mc-gong-02",
+    "kind": "mc",
+    "tag": "DIỄN TẤU · PHỐI HỢP TẬP THỂ",
+    "label": "PHÂN TÍCH 02 · CẤU TRÚC CỦA DÀN CHIÊNG",
+    "q": "Khi quan sát một dàn cồng chiêng, học sinh nhận thấy mỗi người chơi đảm nhiệm một chiếc chiêng và các âm thanh nối tiếp, đan xen để tạo thành tổng thể. Cách giải thích nào nắm đúng nhất đặc điểm này?",
+    "options": [
+      {
+        "text": "Giá trị chính nằm ở tiếng chiêng của người chơi nổi bật nhất; những phần còn lại chỉ giữ vai trò trang trí cho tiết mục.",
+        "rationale": "Sai. Cách nhìn này bỏ qua tính phối hợp và cấu trúc tập thể của dàn chiêng."
+      },
+      {
+        "text": "Mỗi người chơi tạo một phần âm thanh; sự lắng nghe và phối hợp giữa các thành viên góp phần hình thành chỉnh thể âm nhạc.",
+        "rationale": "Đúng. Dàn chiêng là hình thức phối hợp tập thể: mỗi người đảm nhiệm một phần âm thanh, còn chỉnh thể được hình thành nhờ lắng nghe, giữ nhịp và tương tác giữa các thành viên."
+      },
+      {
+        "text": "Các thành viên phải đánh cùng một nhịp và cùng một cao độ thì mới tạo được âm thanh có tổ chức.",
+        "rationale": "Sai. Các phần chiêng có thể đảm nhiệm vai trò và nhịp khác nhau; sự phối hợp không đồng nghĩa với việc mọi người chơi giống nhau."
+      },
+      {
+        "text": "Dàn chiêng chỉ là tập hợp nhiều nhạc cụ cùng loại, không đòi hỏi quy tắc phối hợp hay tri thức được truyền dạy.",
+        "rationale": "Sai. Việc tham gia dàn chiêng đòi hỏi kỹ năng, khả năng nghe – đáp và hiểu cấu trúc diễn tấu trong từng cộng đồng."
+      }
+    ],
+    "answer": 1,
+    "explanation": "Điểm cốt lõi là quan hệ phối hợp. Mỗi phần âm thanh có chức năng riêng và chỉ trở thành chỉnh thể khi người chơi biết lắng nghe, giữ nhịp và tương tác."
+  },
+  {
+    "id": "mc-gong-03",
+    "kind": "mc",
+    "tag": "NGHI LỄ · NGỮ CẢNH VÀ CHỨC NĂNG",
+    "label": "PHÂN TÍCH 03 · ĐỌC ÂM NHẠC TRONG NGỮ CẢNH",
+    "q": "Một đoạn phim ghép nhạc cồng chiêng từ nghi lễ mừng lúa mới vào cảnh tái hiện nghi thức tiễn biệt người đã khuất, nhưng không chú thích nguồn âm thanh. Nhận xét nào có cơ sở nhất?",
+    "options": [
+      {
+        "text": "Có thể sử dụng tùy ý vì mọi âm thanh cồng chiêng đều mang cùng một ý nghĩa thiêng và có thể thay thế lẫn nhau.",
+        "rationale": "Sai. Tư liệu cho thấy cách sắp xếp và nhịp điệu thay đổi theo hoàn cảnh nghi lễ; không nên giả định mọi bản chiêng đồng nghĩa."
+      },
+      {
+        "text": "Cần kiểm tra xuất xứ bản ghi và chức năng nghi lễ, bởi việc tách âm thanh khỏi ngữ cảnh có thể làm sai lệch ý nghĩa.",
+        "rationale": "Đúng. Âm thanh cần được đặt trong hoàn cảnh thực hành và có chú thích nguồn, đặc biệt khi liên quan đến nghi lễ."
+      },
+      {
+        "text": "Chỉ cần âm thanh được thu ở Tây Nguyên thì có thể gắn với bất kỳ nghi lễ nào trong khu vực.",
+        "rationale": "Sai. Cùng một khu vực không có nghĩa mọi cộng đồng và nghi lễ có thực hành giống nhau."
+      },
+      {
+        "text": "Nên loại bỏ hoàn toàn âm thanh cồng chiêng khỏi phim tài liệu vì không thể ghi lại di sản phi vật thể bằng công nghệ.",
+        "rationale": "Sai. Ghi âm có thể là tư liệu hữu ích nếu được thực hiện có trách nhiệm và ghi rõ bối cảnh, chủ thể, nguồn gốc."
+      }
+    ],
+    "answer": 1,
+    "explanation": "Di sản âm nhạc gắn với chức năng và bối cảnh. Sử dụng âm thanh cần tôn trọng nguồn, cộng đồng và ý nghĩa của nghi lễ, tránh ghép tùy tiện để tạo hiệu ứng."
+  },
+  {
+    "id": "mc-gong-04",
+    "kind": "mc",
+    "tag": "TRUYỀN DẠY · GIÁO DỤC DI SẢN",
+    "label": "PHÂN TÍCH 04 · THIẾT KẾ HOẠT ĐỘNG HỌC TẬP",
+    "q": "Trường học muốn tổ chức một buổi học về văn hóa cồng chiêng. Phương án nào vừa tạo cơ hội trải nghiệm, vừa tránh biến di sản thành hoạt động minh họa đơn giản?",
+    "options": [
+      {
+        "text": "Mời nghệ nhân hoặc người thực hành chia sẻ, giới thiệu bối cảnh bài chiêng, hướng dẫn trải nghiệm phù hợp và thống nhất trước việc ghi hình.",
+        "rationale": "Đúng. Phương án kết hợp tri thức của chủ thể di sản, ngữ cảnh, trải nghiệm và sự đồng thuận khi sử dụng tư liệu."
+      },
+      {
+        "text": "Phát một video ngắn rồi yêu cầu học sinh bắt chước tiết tấu bất kỳ, không cần giới thiệu cộng đồng thực hành.",
+        "rationale": "Chưa đủ. Video có thể mở đầu bài học nhưng bắt chước tiết tấu không thay thế việc tìm hiểu nguồn gốc, chức năng và người nắm giữ tri thức."
+      },
+      {
+        "text": "Chỉ mời người dẫn chương trình sân khấu hóa kể lại, vì nghệ nhân không cần tham gia hoạt động giáo dục phổ thông.",
+        "rationale": "Sai. Nghệ nhân và người thực hành là nguồn tri thức quan trọng; loại họ khỏi quá trình truyền dạy làm giảm tính xác thực và chiều sâu."
+      },
+      {
+        "text": "Tổ chức cuộc thi xem nhóm nào đánh thật to và nhanh, vì kỹ thuật biểu diễn là tiêu chí duy nhất đánh giá hiểu biết di sản.",
+        "rationale": "Sai. Âm lượng và tốc độ không phản ánh đầy đủ kỹ năng, ý nghĩa nghi lễ hay hiểu biết văn hóa."
+      }
+    ],
+    "answer": 0,
+    "explanation": "Giáo dục di sản cần đặt người nắm giữ di sản ở vị trí trung tâm, cung cấp ngữ cảnh và tạo trải nghiệm có trách nhiệm thay vì chỉ mô phỏng âm thanh."
+  },
+  {
+    "id": "mc-gong-05",
+    "kind": "mc",
+    "tag": "BẢO TỒN · PHÁT TRIỂN BỀN VỮNG",
+    "label": "PHÂN TÍCH 05 · ĐÁNH GIÁ GIẢI PHÁP BẢO TỒN",
+    "q": "Một huyện muốn phát triển du lịch dựa trên cồng chiêng. Đề án hiện tại yêu cầu các đội chiêng biểu diễn cùng một tiết mục cố định mỗi tối, bất kể lịch sinh hoạt và quy ước của từng buôn. Điều chỉnh nào hợp lý nhất?",
+    "options": [
+      {
+        "text": "Giữ nguyên lịch diễn vì tần suất xuất hiện càng cao thì di sản càng được bảo tồn hiệu quả, không cần thay đổi cách tổ chức.",
+        "rationale": "Sai. Tần suất biểu diễn không tự động đồng nghĩa với sức sống di sản; cần quan tâm quyền chủ động và môi trường thực hành của cộng đồng."
+      },
+      {
+        "text": "Chuẩn hóa tất cả đội chiêng thành một phong cách chung để du khách dễ nhận diện, đồng thời bỏ khác biệt giữa các cộng đồng.",
+        "rationale": "Sai. Cách làm này có nguy cơ làm phẳng tính đa dạng và xóa bỏ khác biệt văn hóa có ý nghĩa."
+      },
+      {
+        "text": "Để cộng đồng quyết định nội dung và thời điểm phù hợp, phân biệt thực hành nghi lễ với chương trình giới thiệu, đồng thời chia sẻ lợi ích minh bạch.",
+        "rationale": "Đúng. Đây là cách tiếp cận tôn trọng chủ thể di sản, ngữ cảnh thực hành, tính đa dạng và quyền lợi của cộng đồng."
+      },
+      {
+        "text": "Chuyển toàn bộ nhạc cụ sang bảo tàng để tránh hao mòn, không cần duy trì người chơi hay hoạt động truyền dạy.",
+        "rationale": "Sai. Bảo quản hiện vật quan trọng nhưng nếu thiếu người thực hành và truyền dạy thì phần di sản sống có thể suy yếu."
+      }
+    ],
+    "answer": 2,
+    "explanation": "Bảo tồn gắn với phát triển cần đặt cộng đồng ở vị trí quyết định. Hoạt động du lịch nên hỗ trợ, không áp đặt lịch diễn, chuẩn hóa hoặc làm biến dạng thực hành truyền thống."
+  }
+];
+const TOTAL_QUESTIONS = QUESTIONS.length;
+const TF_QUESTION_COUNT = QUESTIONS.filter(q => q.kind === 'tf').length;
+const MC_QUESTION_COUNT = QUESTIONS.filter(q => q.kind === 'mc').length;
+const TF_STATEMENT_COUNT = QUESTIONS.filter(q => q.kind === 'tf').reduce((n,q)=>n+q.statements.length,0);
+
+const $ = id => document.getElementById(id);
+const state = {
+  index: 0,
+  score: 0,
+  tfCorrect: 0,
+  mcCorrect: 0,
+  answers: [],
+  locked: false
+};
+
+/* Eight answer-key layouts supplied for the four-statement true/false questions.
+   A pattern is only eligible when its number of TRUE slots matches the authored facts. */
+const TF_PATTERN_TEMPLATES = [
+  [true, false, false, true],   // Đúng – Sai – Sai – Đúng
+  [true, true, false, true],    // Đúng – Đúng – Sai – Đúng
+  [false, true, true, true],    // Sai – Đúng – Đúng – Đúng
+  [false, false, true, true],   // Sai – Sai – Đúng – Đúng
+  [false, false, true, false],  // Sai – Sai – Đúng – Sai
+  [false, true, false, false],  // Sai – Đúng – Sai – Sai
+  [true, false, false, false],  // Đúng – Sai – Sai – Sai
+  [true, false, true, true]     // Đúng – Sai – Đúng – Đúng
+];
+function randomIndex(max) {
+  if (max <= 1) return 0;
+  if (window.crypto?.getRandomValues) {
+    const value = new Uint32Array(1);
+    window.crypto.getRandomValues(value);
+    return value[0] % max;
+  }
+  return Math.floor(Math.random() * max);
+}
+function shuffledCopy(items) {
+  const copy = items.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = randomIndex(i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+/* Reorder whole statements, never flip their truth value or detach their explanation. */
+function randomizeTrueFalsePatterns() {
+  let previousPattern = null;
+  QUESTIONS.filter(question => question.kind === 'tf').forEach(question => {
+    const trueStatements = shuffledCopy(question.statements.filter(statement => statement.answer === true));
+    const falseStatements = shuffledCopy(question.statements.filter(statement => statement.answer === false));
+    const trueCount = trueStatements.length;
+    const compatible = TF_PATTERN_TEMPLATES.filter(pattern => pattern.filter(Boolean).length === trueCount);
+    const withoutImmediateRepeat = compatible.filter(pattern => pattern.join('') !== previousPattern);
+    const choices = withoutImmediateRepeat.length ? withoutImmediateRepeat : compatible;
+    const pattern = choices[randomIndex(choices.length)];
+    let trueIndex = 0;
+    let falseIndex = 0;
+    question.runtimeStatements = pattern.map(isTrue => isTrue
+      ? trueStatements[trueIndex++]
+      : falseStatements[falseIndex++]);
+    previousPattern = pattern.join('');
+  });
+}
+
+/* Shuffle MC choices each run; keep the correct option and its rationale attached. */
+function randomizeMultipleChoiceOptions() {
+  QUESTIONS.filter(question => question.kind === 'mc').forEach(question => {
+    const correctOption = question.options[question.answer];
+    question.options = shuffledCopy(question.options);
+    question.answer = question.options.indexOf(correctOption);
+  });
+}
+
+/* Escape content before inserting question text or explanations into HTML. */
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[ch]);
+}
+/* Keep quarter-point scores readable and avoid floating-point noise such as 0.749999. */
+function formatScore(value) {
+  const normalized = Number(value.toFixed(2));
+  return normalized.toLocaleString('vi-VN', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+}
+/* Switch between the welcome, rules, quiz and result screens without reloading the page. */
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(screen => {
+    screen.classList.toggle('active', screen.id === id);
+    screen.classList.remove('is-entering');
+  });
+  const active = $(id);
+  if (active && id !== 'quiz' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    active.classList.add('is-entering');
+    window.setTimeout(() => active.classList.remove('is-entering'), 980);
+  }
+}
+
+let transitionBusy = false;
+function runMetaballTransition(action, sourceElement) {
+  const overlay = $('mythTransition');
+  if (!overlay || matchMedia('(prefers-reduced-motion: reduce)').matches) { action(); return; }
+  if (transitionBusy) return;
+  transitionBusy = true;
+  const rect = sourceElement?.getBoundingClientRect?.();
+  const x = rect ? rect.left + rect.width / 2 : innerWidth / 2;
+  const y = rect ? rect.top + rect.height / 2 : innerHeight / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth-x), Math.max(y, innerHeight-y)) * 1.25;
+  overlay.style.setProperty('--tx', `${x}px`);
+  overlay.style.setProperty('--ty', `${y}px`);
+  overlay.style.setProperty('--scale', String(radius / 6));
+  overlay.classList.remove('clearing');
+  overlay.classList.add('active');
+  window.setTimeout(() => { action(); overlay.classList.add('clearing'); }, 1480);
+  window.setTimeout(() => { overlay.classList.remove('active','clearing'); transitionBusy = false; }, 2260);
+}
+
+
+
+/* Type feedback gradually. Text nodes are appended in small batches to keep layout work bounded. */
+function typeFeedback(target, message) {
+  if (!target) return;
+  const text = String(message);
+  target.textContent = '';
+  target.classList.add('typewriter-copy');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    target.textContent = text;
+    return;
+  }
+  let index = 0;
+  let pending = 0;
+  const step = () => {
+    const char = text[index] || '';
+    const next = Math.min(text.length, index + 1);
+    target.textContent += text.slice(index, next);
+    index = next;
+    if (index < text.length) {
+      const pause = /[.!?;:]/.test(char) ? 155 : /[,，]/.test(char) ? 82 : char === ' ' ? 16 : 27;
+      pending = window.setTimeout(step, pause);
+    }
+  };
+  step();
+}
+
+const praiseLines = ['Chính xác! Bạn đã nhìn ra mối liên hệ mà nhiều người dễ bỏ sót.','Lập luận tốt. Bạn đã phân biệt được dữ kiện và tầng ý nghĩa biểu tượng.','Rất sắc! Cách đọc của bạn bám sát tư liệu, không suy diễn quá mức.','Tốt lắm! Bạn đã nhận ra điểm then chốt trong cấu trúc lập luận.','Chuẩn xác. Đây là kiểu tư duy cần có khi nghiên cứu văn hóa dân gian.'];
+
+let scoreFrame = 0;
+function updateScore() {
+  const output = $('scoreNow');
+  if (!output) return;
+  const from = Number(output.dataset.numericValue || 0);
+  const to = Number(state.score || 0);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  cancelAnimationFrame(scoreFrame);
+  if (reduce || Math.abs(to - from) < 0.0001) {
+    output.textContent = `${formatScore(to)} / 10`;
+    output.dataset.numericValue = String(to);
+    return;
+  }
+  const started = performance.now();
+  const duration = 680;
+  const tick = now => {
+    const t = Math.min(1, (now - started) / duration);
+    const eased = 1 - Math.pow(1 - t, 4);
+    const value = from + (to - from) * eased;
+    output.textContent = `${formatScore(value)} / 10`;
+    output.dataset.numericValue = String(value);
+    if (t < 1) scoreFrame = requestAnimationFrame(tick);
+    else output.dataset.numericValue = String(to);
+  };
+  output.animate([
+    { transform: 'translateY(7px) scale(.94)', opacity: .35, filter: 'blur(3px)' },
+    { transform: 'translateY(-2px) scale(1.055)', opacity: 1, filter: 'blur(0)' },
+    { transform: 'translateY(0) scale(1)', opacity: 1, filter: 'blur(0)' }
+  ], { duration: 620, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  scoreFrame = requestAnimationFrame(tick);
+}
+/* Progress counts completed questions, not partial clicks inside a four-statement TF question. */
+function updateProgress() {
+  const done = state.answers.reduce((count, answer, index) => {
+    if (!answer) return count;
+    const q = QUESTIONS[index];
+    const completed = q.kind === 'tf' ? answer.items.every(Boolean) : true;
+    return count + (completed ? 1 : 0);
+  }, 0);
+  const percent = done / TOTAL_QUESTIONS * 100;
+  const track = $('progressTrack');
+  track.style.setProperty('--progress-pct', `${percent}%`);
+  $('progressBar').style.width = `${percent}%`;
+  $('progressMeteor').style.left = `${percent}%`;
+  track.setAttribute('aria-valuenow', String(done));
+  $('subProgress').textContent = `Đã hoàn thành ${done}/${TOTAL_QUESTIONS} câu`;
+  track.classList.toggle('is-complete', done === TOTAL_QUESTIONS);
+  const previous = Number(track.dataset.completed || 0);
+  if (done > previous && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const meteor = $('progressMeteor');
+    meteor.animate([
+      { transform: 'translate(-50%,-50%) scale(.72)', opacity: .55, filter: 'brightness(1)' },
+      { transform: 'translate(-50%,-50%) scale(1.22)', opacity: 1, filter: 'brightness(1.5)' },
+      { transform: 'translate(-50%,-50%) scale(1)', opacity: 1, filter: 'brightness(1)' }
+    ], { duration: 720, easing: 'cubic-bezier(.18,1.35,.28,1)' });
+  }
+  track.dataset.completed = String(done);
+}
+/* Reset all session state so a restart begins with a clean score and empty answer history. */
+function startQuiz() {
+  state.index = 0; state.score = 0; state.tfCorrect = 0; state.mcCorrect = 0;
+  state.answers = Array(TOTAL_QUESTIONS).fill(null); state.locked = false;
+  randomizeTrueFalsePatterns();
+  randomizeMultipleChoiceOptions();
+  updateScore(); updateProgress();
+  runMetaballTransition(() => { showScreen('quiz'); renderQuestion();  }, document.activeElement);
+}
+/* Render one question according to its data type; the question bank remains separate from UI logic. */
+function renderQuestion() {
+  const q = QUESTIONS[state.index];
+  state.locked = false;
+  $('topicTag').textContent = q.kind === 'tf' ? 'ĐÚNG – SAI · KHÔNG GIAN CỒNG CHIÊNG' : 'NHIỀU LỰA CHỌN · PHÂN TÍCH';
+  $('qCount').innerHTML = `CÂU <span class="count-number">${String(state.index + 1).padStart(2, '0')}</span> / ${TOTAL_QUESTIONS}`;
+  const counterNumber = $('qCount').querySelector('.count-number');
+  if (counterNumber && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    counterNumber.animate([
+      { opacity: 0, transform: 'translateY(8px) scale(.82)', filter: 'blur(4px)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.08)', filter: 'blur(0)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)', filter: 'blur(0)' }
+    ], { duration: 560, easing: 'cubic-bezier(.2,1.4,.32,1)' });
+  }
+  const tfIndex = QUESTIONS.slice(0, state.index + 1).filter(item => item.kind === 'tf').length;
+  const mcIndex = QUESTIONS.slice(0, state.index + 1).filter(item => item.kind === 'mc').length;
+  $('typeHint').textContent = q.kind === 'tf' ? `PHẦN I · CÂU ${tfIndex}/${TF_QUESTION_COUNT} · ĐÚNG – SAI` : `PHẦN II · CÂU ${mcIndex}/${MC_QUESTION_COUNT} · TRẮC NGHIỆM`;
+  $('questionLabel').textContent = q.label;
+  $('questionText').textContent = q.q;
+  $('instructionText').textContent = q.kind === 'tf'
+    ? 'Đánh giá riêng từng nhận định A–D. Thứ tự nhận định và mẫu đáp án được xáo trộn theo từng lượt làm bài; sau mỗi lựa chọn, hệ thống hiện đáp án chuẩn và giải thích riêng.'
+    : 'Chọn một phương án chính xác nhất. Sau khi trả lời, hãy đọc phần phân tích cả bốn phương án để hiểu vì sao các lựa chọn còn lại chưa phù hợp.';
+  $('feedbackArea').innerHTML = '';
+  const body = $('questionBody');
+  body.innerHTML = '';
+  if (q.kind === 'tf') renderTrueFalse(q, body);
+  else renderMultipleChoice(q, body);
+  updateScore();
+  updateProgress();
+  animateQuestionEntry();
+}
+function animateQuestionEntry() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const sequence = [
+    ['.quiz-head', 0], ['.progress', 45], ['.statsline', 85],
+    ['.question-card', 125], ['.instruction', 175]
+  ];
+  sequence.forEach(([selector, delay]) => {
+    const el = document.querySelector(`#quiz ${selector}`);
+    if (!el) return;
+    el.animate([
+      { opacity: 0, transform: 'translateY(17px) scale(.975)', filter: 'blur(5px)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.012)', filter: 'blur(0)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)', filter: 'blur(0)' }
+    ], { duration: 660, delay, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  });
+  const stem = $('questionText');
+  if (stem) stem.animate([
+    { opacity: 0, transform: 'translateY(9px) scale(.988)' },
+    { opacity: 1, transform: 'translateY(-2px) scale(1.014)' },
+    { opacity: 1, transform: 'translateY(0) scale(1)' }
+  ], { duration: 590, delay: 205, easing: 'cubic-bezier(.2,1.38,.32,1)' });
+  document.querySelectorAll('#questionBody .tf-item, #questionBody .mc-option').forEach((el, index) => {
+    el.animate([
+      { opacity: 0, transform: 'translateY(14px) scale(.975)' },
+      { opacity: 1, transform: 'translateY(-2px) scale(1.012)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)' }
+    ], { duration: 570, delay: 210 + index * 48, easing: 'cubic-bezier(.2,1.35,.32,1)' });
+  });
+}
+/* Build four independent A-D rows; the shared delegated click listener handles all of them. */
+function renderTrueFalse(q, container) {
+  (q.runtimeStatements || q.statements).forEach((statement, statementIndex) => {
+    const row = document.createElement('article');
+    row.className = 'tf-item';
+    row.dataset.statement = String(statementIndex);
+    row.innerHTML = `
+      <div class="tf-copy">
+        <span class="letter" aria-hidden="true">${'ABCD'[statementIndex]}</span>
+        <p class="tf-text">${escapeHTML(statement.text)}</p>
+      </div>
+      <div class="tf-actions" role="group" aria-label="Đánh giá nhận định ${'ABCD'[statementIndex]}">
+        <button type="button" class="choice-btn true" data-value="true">✓ ĐÚNG</button>
+        <button type="button" class="choice-btn false" data-value="false">✕ SAI</button>
+      </div>
+      <div class="statement-feedback" aria-live="polite" hidden></div>`;
+    container.appendChild(row);
+  });
+}
+/* Score each statement once, lock its two buttons, then show the answer and its own explanation. */
+function handleTrueFalseClick(event) {
+  const button = event.target.closest('button[data-value]');
+  if (!button || state.locked) return;
+  const row = button.closest('.tf-item');
+  if (!row || row.dataset.answered === 'true') return;
+  const q = QUESTIONS[state.index];
+  const statementIndex = Number(row.dataset.statement);
+  const statement = (q.runtimeStatements || q.statements)[statementIndex];
+  const chosen = button.dataset.value === 'true';
+  const correct = chosen === statement.answer;
+  const answerRecord = state.answers[state.index] || {kind: 'tf', items: Array(4).fill(null), earned: 0};
+  answerRecord.items[statementIndex] = {chosen, correct, expected: statement.answer};
+  if (correct) {
+    answerRecord.earned += TF_POINTS_PER_STATEMENT;
+    state.score += TF_POINTS_PER_STATEMENT;
+    state.tfCorrect += 1;
+  }
+  state.answers[state.index] = answerRecord;
+  row.dataset.answered = 'true';
+  row.classList.add(correct ? 'answered-correct' : 'answered-wrong');
+  row.querySelectorAll('button').forEach(optionButton => {
+    optionButton.disabled = true;
+    if (optionButton === button) {
+      optionButton.classList.add('selected', correct ? 'correct-pick' : 'wrong-pick');
+    }
+    if (optionButton.dataset.value === String(statement.answer)) {
+      optionButton.classList.add('selected');
+      if (correct) optionButton.classList.add('correct-pick');
+    }
+  });
+  const feedback = row.querySelector('.statement-feedback');
+  feedback.hidden = false;
+  feedback.classList.add(correct ? 'good' : 'bad', 'feedback-enter');
+  feedback.innerHTML = `<strong>${correct ? '✓ BẠN ĐÃ ĐÁNH GIÁ ĐÚNG' : '✕ CHƯA CHÍNH XÁC'} · ĐÁP ÁN: ${statement.answer ? 'ĐÚNG' : 'SAI'}</strong><div class="feedback-intro typewriter-copy"></div>`;
+  typeFeedback(feedback.querySelector('.feedback-intro'), (correct ? praiseLines[Math.floor(Math.random()*praiseLines.length)] + ' ' : 'Chưa chính xác. ') + statement.why);
+  updateScore();
+  updateProgress();
+  const completed = answerRecord.items.every(Boolean);
+  if (completed) showTrueFalseSummary(q, answerRecord);
+}
+/* Show the per-question score only after all four statements have been classified. */
+function showTrueFalseSummary(q, answerRecord) {
+  if ($('tfSummary')) return;
+  const summary = document.createElement('section');
+  summary.id = 'tfSummary';
+  summary.className = 'tf-summary';
+  const correctCount = answerRecord.items.filter(item => item.correct).length;
+  summary.innerHTML = `<h3>ĐÃ HOÀN THÀNH 4/4 NHẬN ĐỊNH</h3>
+    <p>Bạn làm đúng <strong>${correctCount}/4</strong> nhận định, nhận được <strong>${formatScore(answerRecord.earned)} điểm</strong> ở câu này. Hãy đối chiếu lại từng lời giải ở trên trước khi chuyển tiếp.</p>
+    <div class="action-row"><span></span><button class="next" id="nextQuestion" type="button">${state.index === TOTAL_QUESTIONS - 1 ? 'XEM KẾT QUẢ →' : 'CÂU TIẾP THEO →'}</button></div>`;
+  $('questionBody').appendChild(summary);
+  $('nextQuestion').addEventListener('click', nextQuestion, {once: true});
+}
+/* Render four MC options in source order so the answer key and A-D rationales stay aligned. */
+function renderMultipleChoice(q, container) {
+  const options = document.createElement('div');
+  options.className = 'mc-options';
+  q.options.forEach((option, optionIndex) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'mc-option';
+    button.dataset.option = String(optionIndex);
+    button.innerHTML = `<span class="letter" aria-hidden="true">${'ABCD'[optionIndex]}</span><span>${escapeHTML(option.text)}</span>`;
+    options.appendChild(button);
+  });
+  container.appendChild(options);
+  options.addEventListener('click', event => {
+    const button = event.target.closest('button[data-option]');
+    if (!button || state.locked) return;
+    answerMultipleChoice(q, Number(button.dataset.option), options);
+  }, {once: true});
+}
+/* Lock the MC question, award one point at most, and explain all four options immediately. */
+function answerMultipleChoice(q, selectedIndex, optionsContainer) {
+  if (state.locked) return;
+  state.locked = true;
+  const correct = selectedIndex === q.answer;
+  const earned = correct ? MC_POINTS : 0;
+  state.score += earned;
+  if (correct) state.mcCorrect += 1;
+  state.answers[state.index] = {kind: 'mc', selected: selectedIndex, correct, earned};
+  optionsContainer.querySelectorAll('.mc-option').forEach((button, index) => {
+    button.disabled = true;
+    if (index === q.answer) button.classList.add('correct-option');
+    else if (index === selectedIndex) button.classList.add('wrong-option');
+    else button.classList.add('muted-option');
+  });
+  updateScore();
+  updateProgress();
+  const panel = document.createElement('section');
+  panel.className = `feedback ${correct ? 'good' : 'bad'} feedback-enter`;
+  panel.innerHTML = `
+    <h3>${correct ? '✓ CHÍNH XÁC!' : '✕ CHƯA CHÍNH XÁC!'}</h3>
+    <p class="answer-key">ĐÁP ÁN ĐÚNG: ${'ABCD'[q.answer]} · ${earned ? '+1 ĐIỂM' : '+0 ĐIỂM'}</p>
+    <p class="feedback-intro">${escapeHTML(q.explanation)}</p>
+    <div class="rationale-list">${q.options.map((option, index) => `
+      <div class="rationale ${index === q.answer ? 'correct-rationale' : ''}">
+        <span class="letter">${'ABCD'[index]}</span>
+        <div><strong>${index === q.answer ? 'Phương án đúng. ' : 'Phương án chưa phù hợp. '}</strong>${escapeHTML(option.rationale)}</div>
+      </div>`).join('')}
+    </div>
+    <div class="action-row"><span></span><button class="next" id="nextQuestion" type="button">${state.index === TOTAL_QUESTIONS - 1 ? 'XEM KẾT QUẢ →' : 'CÂU TIẾP THEO →'}</button></div>`;
+  $('feedbackArea').appendChild(panel);
+  typeFeedback(panel.querySelector('.feedback-intro'), (correct ? praiseLines[Math.floor(Math.random()*praiseLines.length)] + ' ' : 'Hãy đối chiếu lập luận. ') + q.explanation);
+  $('nextQuestion').addEventListener('click', nextQuestion, {once: true});
+}
+/* Navigation is allowed only after the current question has a complete answer record. */
+function nextQuestion() {
+  if (!state.answers[state.index] || transitionBusy) return;
+  runMetaballTransition(() => {
+    if (state.index < TOTAL_QUESTIONS - 1) { state.index += 1; state.locked = false; renderQuestion();  }
+    else finishQuiz();
+  }, document.activeElement);
+}
+/* Aggregate all TF statements and MC questions, then build the complete review. */
+function finishQuiz() {
+  showScreen('result');
+  $('finalScore').textContent = `${formatScore(state.score)}/10`;
+  $('tfCorrect').textContent = `${state.tfCorrect}/${TF_STATEMENT_COUNT}`;
+  $('mcCorrect').textContent = `${state.mcCorrect}/${MC_QUESTION_COUNT}`;
+  const title = state.score >= 9 ? 'Xuất sắc!' : state.score >= 8 ? 'Rất tốt!' : state.score >= 6.5 ? 'Nền tảng vững!' : state.score >= 5 ? 'Có tiến bộ!' : 'Hãy ôn lại từng lời giải!';
+  $('resultCopy').textContent = `${title} Bạn đạt ${formatScore(state.score)} trên 10 điểm. Phần đúng – sai có ${state.tfCorrect}/${TF_STATEMENT_COUNT} nhận định chính xác; phần trắc nghiệm có ${state.mcCorrect}/${MC_QUESTION_COUNT} câu đúng. Hãy xem bảng tổng kết để biết nội dung nào cần củng cố.`;
+  $('reviewList').innerHTML = QUESTIONS.map((q, index) => {
+    const answer = state.answers[index];
+    const correct = q.kind === 'tf' ? answer.items.every(item => item && item.correct) : answer.correct;
+    const summary = q.kind === 'tf'
+      ? `Đúng ${answer.items.filter(item => item.correct).length}/4 nhận định · đáp án chuẩn ${answer.items.map((item, i) => `${'ABCD'[i]}:${item.expected ? 'Đ' : 'S'}`).join(' / ')}`
+      : `Bạn chọn ${'ABCD'[answer.selected]} · đáp án đúng ${'ABCD'[q.answer]}`;
+    return `<div class="review-item ${correct ? '' : 'wrong'}"><strong>${correct ? '✓ ĐẠT' : '✕ ÔN LẠI'}</strong><span>Câu ${String(index + 1).padStart(2, '0')} · ${escapeHTML(q.tag)}</span><small>${escapeHTML(summary)} · ${formatScore(answer.earned)}/${formatScore(q.kind === 'tf' ? 4*TF_POINTS_PER_STATEMENT : MC_POINTS)}đ</small></div>`;
+  }).join('');
+  updateProgress();
+}
+
+// Startup validation: prevents a silent mismatch between the configured exam and UI.
+/* Fail early if the authored question bank no longer matches the 10-question scoring contract. */
+function validateQuestionBank() {
+  if (TF_PATTERN_TEMPLATES.length !== 8 || TF_PATTERN_TEMPLATES.some(pattern => pattern.length !== 4 || pattern.some(value => typeof value !== 'boolean'))) {
+    throw new Error('Bộ mẫu đáp án đúng–sai phải có đúng 8 mẫu, mỗi mẫu gồm 4 giá trị.');
+  }
+  if (QUESTIONS.length !== 10) throw new Error('Bộ đề phải có đúng 10 câu.');
+  const trueFalseCount = QUESTIONS.filter(q => q.kind === 'tf').length;
+  const multipleChoiceCount = QUESTIONS.filter(q => q.kind === 'mc').length;
+  if (trueFalseCount !== 5 || multipleChoiceCount !== 5) throw new Error('Bộ đề phải gồm 5 câu đúng–sai và 5 câu trắc nghiệm.');
+  QUESTIONS.forEach((q, index) => {
+    if (q.kind === 'tf' && (!Array.isArray(q.statements) || q.statements.length !== 4 || q.statements.some(st => typeof st.answer !== 'boolean' || !st.why))) throw new Error(`Câu ${index + 1}: dữ liệu đúng–sai không hợp lệ.`);
+    if (q.kind === 'mc' && (!Array.isArray(q.options) || q.options.length !== 4 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3 || q.options.some(o => !o.rationale))) throw new Error(`Câu ${index + 1}: dữ liệu trắc nghiệm không hợp lệ.`);
+  });
+}
+
+validateQuestionBank();
+function markLiquid(el) { if (el && !el.classList.contains('liquid')) el.classList.add('liquid'); }
+document.querySelectorAll('button,.coin,.mc-option,.choice-btn').forEach(markLiquid);
+document.addEventListener('pointerdown', event => {
+  const el = event.target.closest('button,.coin,.mc-option,.choice-btn');
+  if (!el) return;
+  markLiquid(el);
+  const rect = el.getBoundingClientRect();
+  el.style.setProperty('--px', `${((event.clientX-rect.left)/Math.max(1,rect.width))*100}%`);
+  el.style.setProperty('--py', `${((event.clientY-rect.top)/Math.max(1,rect.height))*100}%`);
+  el.classList.add('is-pressed');
+}, {capture:true});
+['pointerup','pointercancel','pointerout'].forEach(type => document.addEventListener(type, event => {
+  const el = event.target.closest?.('.liquid.is-pressed');
+  if (el && (type !== 'pointerout' || !el.contains(event.relatedTarget))) el.classList.remove('is-pressed');
+}, {capture:true}));
+$('questionBody').addEventListener('click', handleTrueFalseClick);
+$('goRules').addEventListener('click', () => showScreen('rules'));
+$('startQuiz').addEventListener('click', startQuiz);
+$('restart').addEventListener('click', startQuiz);
+
+
+/* Keep the intro loader visible for five seconds, then enable the quiz interface. */
+function startInitialLoader() {
+  const loader = $('appLoader');
+  const appRoot = $('appRoot');
+  const fill = $('loaderFill');
+  const percent = $('loaderPercent');
+  const track = $('loaderTrack');
+  const comet = loader.querySelector('.loader-comet');
+  const status = $('loaderStatus');
+  const duration = 5000;
+  const startedAt = Date.now();
+  const timer = window.setInterval(() => {
+    const ratio = Math.min(1, (Date.now() - startedAt) / duration);
+    const value = Math.round(ratio * 100);
+    fill.style.width = `${value}%`;
+    if (comet) comet.style.left = `${value}%`;
+    percent.textContent = `${value}%`;
+    track.setAttribute('aria-valuenow', String(value));
+    if (ratio >= 1) {
+      window.clearInterval(timer);
+      status.textContent = 'THƯ TỊCH ĐÃ SẴN SÀNG';
+      appRoot.inert = false;
+      appRoot.removeAttribute('aria-hidden');
+      loader.classList.add('is-hidden');
+      window.setTimeout(() => loader.remove(), 500);
+    }
+  }, 80);
+}
+startInitialLoader();
+</script>
+</body>
+</html>
